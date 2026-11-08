@@ -1,5 +1,149 @@
 [
   {
+    "category": "setting",
+    "date_added": "2026-11-09",
+    "level": "intermediate",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.318)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+    "summary": "v2.1.318で`claude auth status`や`claude -p`のJSON出力に、保存されたclaude.aiログインの失効日時(loginExpiresAt/credential_expires_at)が追加された。失効10日前からは`claude -p`のテキスト出力にも警告が出るため、ヘッドレス実行中に突然ログイン切れで止まる事故を事前に察知できる。",
+    "tags": [
+      "auth",
+      "headless",
+      "v2.1.318"
+    ],
+    "title": "claude auth statusにログイン期限表示",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-auth-status-expiry"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-09",
+    "level": "advanced",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.318)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+    "summary": "v2.1.318で、バックグラウンド実行されたサブエージェントが動かすシェルコマンドが、全プロバイダーで3分経過すると自動的にバックグラウンド化される挙動に変更された。長時間コマンドの実行待ちでプロンプトキャッシュが切れてしまい、再処理コストが跳ね上がる事態を防げる。",
+    "tags": [
+      "subagent",
+      "prompt-cache",
+      "v2.1.318"
+    ],
+    "title": "バックグラウンドのシェルは3分でキャッシュ保護",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-background-shell-cache-protect"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-09",
+    "level": "intermediate",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.317)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+    "summary": "v2.1.317で、WebツールやShellツールの呼び出しがユーザーのアカウントメールアドレスをネットワーク越しに送信しようとする場合、実行前に確認を求めるチェックが追加された。外部サービスへ意図せずメールアドレスが渡ってしまう事故を防げる。",
+    "tags": [
+      "privacy",
+      "security",
+      "v2.1.317"
+    ],
+    "title": "メールアドレス送信前に確認を求める機能",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-email-send-confirmation"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-09",
+    "level": "beginner",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.318)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+    "summary": "v2.1.318から、IDEの内蔵ターミナルでClaude Codeを起動した場合に拡張機能の自動インストール・更新を行わなくなった。拡張機能を導入・更新したい場合は外部ターミナルから`/ide`コマンドを実行するか、エディタ側の拡張機能ビューから手動で操作する必要がある。",
+    "tags": [
+      "IDE",
+      "/ide",
+      "v2.1.318"
+    ],
+    "title": "IDEターミナル起動時の拡張機能自動更新が停止",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-ide-terminal-no-autoupdate"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-09",
+    "level": "beginner",
+    "source_name": "SmartScope Blog",
+    "source_url": "https://smartscope.blog/en/blog/claude-max-20x-renamed-ultra-5-hour-limit-2026/",
+    "summary": "10月31日、Anthropicは個人向けプランのMax 20x($200/月)を「Ultra」に、Max 5x($100/月)を「Max」に改称したと発表した。価格は変わらないが、本人確認済みのUltraアカウントのみ5時間ごとの利用上限が撤廃され(週次上限はPro比10倍で変更なし)、未確認アカウントには一時的な上限がかかり確認完了後に自動解除・メール通知される。",
+    "tags": [
+      "Ultra",
+      "usage-limit",
+      "料金プラン"
+    ],
+    "title": "Max 20xが「Ultra」に改称、5時間枠撤廃",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-max-ultra-rename"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-09",
+    "level": "advanced",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.318)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+    "summary": "v2.1.318で、mod機能が使う$.model.forkにeffortパラメータが追加され、セッション全体のeffortレベルに関わらずちょっとした下請けタスクを常にlow effortで実行できるようになった。結果にはどのeffortで実行されたかも返るため、重い処理の最中に安く済ませたい軽量チェックをmodに組み込みやすくなる。",
+    "tags": [
+      "mod",
+      "effort",
+      "v2.1.318"
+    ],
+    "title": "modのmodel.forkにeffortオプション追加",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-mod-fork-effort"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-09",
+    "level": "intermediate",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks",
+    "summary": "Anthropic社員の説明によると10月30日頃、Claude CodeのOpus 5.5向けシステムプロンプトに『名前を変えても既存の特定ゲームの再現は作らない』という文言が追加され、著作権侵害目的の利用規約違反を防ぐ狙いだという。オリジナル作品やジャンルものの開発は引き続き問題なく動くとされる一方、一部ユーザーからは正当なリバースエンジニアリング作業まで拒否されたとの報告もあり、Anthropicは調整を続けるとしている。",
+    "tags": [
+      "Opus 5.5",
+      "usage policy",
+      "game cloning"
+    ],
+    "title": "Opus 5.5、既存ゲーム再現の拒否を強化",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-opus-game-clone-block"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-09",
+    "level": "intermediate",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.317)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+    "summary": "v2.1.317で、クラウドの定期タスク(Routines/scheduled tasks)を新規作成した際、ユーザーが明示的に要求していないコネクタが自動的に付与されていた場合、/scheduleがその旨と削除方法を警告するようになった。意図しないデータアクセス権限の付与に気付きやすくなる。",
+    "tags": [
+      "scheduled tasks",
+      "connectors",
+      "v2.1.317"
+    ],
+    "title": "/scheduleが想定外のコネクタ追加を警告",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-schedule-connector-warning"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-09",
+    "level": "advanced",
+    "source_name": "Claude Code Changelog (GitHub Releases v2.1.317)",
+    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+    "summary": "v2.1.317で、Agent SDKのフックコールバックにonFailure:\"block\"を指定できるようになった。コールバック自体がエラーで失敗した場合に処理を素通りさせるのではなく、対象のアクションを確実にブロックできる。Claude Code本体のフックにある同名オプション(v2.1.295)のSDK版。",
+    "tags": [
+      "Agent SDK",
+      "hooks",
+      "v2.1.317"
+    ],
+    "title": "Agent SDKフックに失敗時ブロックオプション",
+    "week_of": "2026-11-09",
+    "id": "2026-11-09-sdk-hook-onfailure-block"
+  },
+  {
     "category": "other",
     "date_added": "2026-11-02",
     "level": "beginner",
