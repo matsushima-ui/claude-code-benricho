@@ -1,6 +1,224 @@
 [
   {
     "category": "setting",
+    "date_added": "2026-11-16",
+    "level": "advanced",
+    "source_name": "Claude Code公式changelog",
+    "source_url": "https://code.claude.com/docs/en/changelog",
+    "summary": "v2.1.319で、テレメトリや機能フラグが無効な環境(LLMゲートウェイの裏など)でAuto Modeがサーバー側の分類器に照会できない場合、これまでは組み込みの分類器にフォールバックしていたが、今後は確認または拒否されるようになった。元の挙動を維持するにはCLAUDE_CODE_AUTO_MODE_SERVER=0を設定する(Bedrock/Vertex/Foundryは対象外)。Auto Modeをゲートウェイ経由で使っている場合は挙動の変化に注意。",
+    "tags": [
+      "auto mode",
+      "gateway",
+      "v2.1.319"
+    ],
+    "title": "LLMゲートウェイ経由のAuto Modeがサーバー判定不可で拒否に変更",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-auto-mode-gateway-change"
+  },
+  {
+    "category": "prompting",
+    "date_added": "2026-11-16",
+    "level": "advanced",
+    "source_name": "Anthropic Blog",
+    "source_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+    "summary": "Anthropicが公開した、Fable 5.2でリードエージェント1体+ヘルパー999体を28.7時間動かしてFermatの最終定理のLean証明を再現した事例では、エージェント間のチャットを一切使わず、共有Postgresの『未割当タスクを最初に掴んだエージェントがそのタスクの担当になる』方式のテーブルだけで調整していた。自分のサブエージェント構成でも、チャットの代わりに共有ファイルやDBのタスクテーブルを『唯一の正』として使い、担当者なしのタスクをUPDATE ... WHERE status='open' LIMIT 1のようなクエリで原子的に奪い合わせると、重複作業を防ぎやすい。",
+    "tags": [
+      "マルチエージェント",
+      "subagent",
+      "Fable 5.2",
+      "タスクキュー"
+    ],
+    "title": "共有DBの『claim方式』タスクキューで大規模マルチエージェントを調整",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-claim-based-task-queue-multiagent"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-16",
+    "level": "advanced",
+    "source_name": "havoptic.com",
+    "source_url": "https://www.havoptic.com/releases/claude-code/2026/11",
+    "summary": "v2.1.323で、ClaudeがツールをAPI呼び出し形式ではなくJavaScriptコードを書いて呼び出す実験的な『Code Mode』が追加された。多数のツール呼び出しをスクリプトとしてまとめて実行できるため、繰り返しの多いタスクでレイテンシとトークン消費を減らせる可能性がある。v2.1.325でもworktree連携やパーミッション周りの修正が複数入っているため、今後の挙動変化に注意しながら試すとよい。",
+    "tags": [
+      "Code Mode",
+      "実験的機能",
+      "v2.1.323"
+    ],
+    "title": "実験的Code Mode:ClaudeがJSコードでツールを呼び出す新方式",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-code-mode-experimental"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-16",
+    "level": "advanced",
+    "source_name": "Developers Digest",
+    "source_url": "https://www.developersdigest.tech/blog/claude-code-deny-instead-of-prompting-2026",
+    "summary": "v2.1.319で追加されたpermissions.denyInsteadOfPromptingをsettings.jsonで有効にすると、本来なら確認プロンプトで止まるツール呼び出しが自動的に拒否され、ターンが止まらずに続行する。許可は一切与えず拒否のみを行う設定なので、必要なコマンドは別途allowルールに登録しておく必要がある。スケジュールタスクやバックグラウンドのサブエージェント・チームメイトなど、承認者がいない無人実行に向く。",
+    "tags": [
+      "permissions",
+      "denyInsteadOfPrompting",
+      "headless",
+      "v2.1.319"
+    ],
+    "title": "denyInsteadOfPromptingで無人実行時の権限待ちを解消",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-deny-instead-of-prompting"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-16",
+    "level": "beginner",
+    "source_name": "labmemo.com",
+    "source_url": "https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/",
+    "summary": "11月9日発表のClaude Fable 5.2(コンテキスト100万トークン、価格は5.1比で入出力ともに約20%安い)が、v2.1.321でClaude Codeの既定Fableモデルになった。Pro/Maxでは即時切替、Team/Enterpriseは組織の許可後に切替。以前のFable 5.1を使い続けたい場合は/model claude-fable-5-1で戻せる。",
+    "tags": [
+      "Fable 5.2",
+      "モデル",
+      "v2.1.321"
+    ],
+    "title": "Claude Fable 5.2が既定のFableモデルに",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-fable-5-2-default"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "Claude Code公式changelog",
+    "source_url": "https://code.claude.com/docs/en/changelog",
+    "summary": "v2.1.319から、自分でペースを決めて繰り返す/loopは、1ターンが『次を予約せず』に終わるとそこでループ自体が終了するようになった。以前のように毎ターン必ず次を予約し続けたい場合はCLAUDE_CODE_LOOP_KEEPALIVE=1を設定すると元の挙動に戻せる。",
+    "tags": [
+      "/loop",
+      "v2.1.319"
+    ],
+    "title": "/loopが再スケジュールなしで終了する挙動に変更",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-loop-keepalive"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "Claude Code公式changelog",
+    "source_url": "https://code.claude.com/docs/en/changelog",
+    "summary": "v2.1.319から、時間のかかるMCPタスクの呼び出しは自動的にバックグラウンドに回され、完了するとClaudeに通知が入るようになった。これまでのように呼び出しが完了するまで応答をブロックされずに他の作業を並行して進められる。元の『完了まで待つ』挙動に戻すにはCLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUNDを設定する。",
+    "tags": [
+      "MCP",
+      "background",
+      "v2.1.319"
+    ],
+    "title": "長時間のMCPタスクが自動でバックグラウンド化",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-mcp-tasks-background"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "PyPI Blog",
+    "source_url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
+    "summary": "PyPIが11月6日に追加したSecurityタブでは、各配布ファイルを公開したGitHub Actionsワークフローと元のソースコミットを確認できる。MCPサーバーやその依存パッケージをpip経由で導入する前にこのタブを見て、出自(provenance)の有無や警告の表示をチェックしておくと、サプライチェーンリスクを減らせる。",
+    "tags": [
+      "PyPI",
+      "MCP",
+      "セキュリティ",
+      "サプライチェーン"
+    ],
+    "title": "MCPサーバー導入前にPyPIのSecurityタブで出自を確認",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-pypi-provenance-check"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "Claude Code公式changelog",
+    "source_url": "https://code.claude.com/docs/en/changelog",
+    "summary": "v2.1.325から、プロジェクト自身のディレクトリでも事前に信頼していないディレクトリでもない場所にある読み取り専用のgitコマンド(例:別リポジトリの調査)は、実行前に確認を求められるようになった。確認なしで実行したい場合は、additionalDirectories設定ではなく--add-dirでそのディレクトリを明示的に指定する必要がある。",
+    "tags": [
+      "git",
+      "permissions",
+      "--add-dir",
+      "v2.1.325"
+    ],
+    "title": "信頼済み外ディレクトリでは読み取り専用gitコマンドも確認が必要に",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-readonly-git-outside-trusted"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-16",
+    "level": "advanced",
+    "source_name": "Claude Code公式changelog",
+    "source_url": "https://code.claude.com/docs/en/changelog",
+    "summary": "v2.1.325で、sandbox.enabledが有効な環境でもこれまで権限確認なしで実行されていたBashコマンドが、今後は既定で通常の権限フロー(allow/ask/deny)を通るようになった。確認なしで動かし続けたい場合はsandbox.autoAllowBashIfSandboxed: trueを設定する必要がある。sandboxを有効にして無人実行させている場合、この変更で確認待ちが増える可能性があるため要確認。",
+    "tags": [
+      "sandbox",
+      "Bash",
+      "permissions",
+      "破壊的変更",
+      "v2.1.325"
+    ],
+    "title": "sandbox化されたBashが既定で通常の権限確認を通るように変更(破壊的変更)",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-sandbox-bash-default-permission"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "havoptic.com",
+    "source_url": "https://www.havoptic.com/releases/claude-code/2026/11",
+    "summary": "v2.1.325から、スケジュールタスク(Routines)や/loopがallowed-toolsやhooksを宣言したスキルを実行しようとすると、無人実行中でも確認を求められるようになった。確認なしで動かし続けるには、permissions.allowにSkill(name)を追加してそのスキルを明示的に許可しておく必要がある。定期実行ルーティンでスキルを使っている場合は設定を見直したい。",
+    "tags": [
+      "scheduled tasks",
+      "/loop",
+      "skills",
+      "permissions",
+      "v2.1.325"
+    ],
+    "title": "スケジュールタスク/loopでallowed-tools付きスキル実行時に確認が入るように",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-scheduled-skill-permission-ask"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "Classmethod (dev.classmethod.jp)",
+    "source_url": "https://dev.classmethod.jp/en/articles/20261108-cc-updates-v2-1-319/",
+    "summary": "v2.1.319で、特定のプレフィックスを付けた環境変数を使ったBash権限チェックの回避、accept-editsおよびauto modeでsedが権限チェックなしに実行できてしまう問題、worktree作成時のsandbox脱出という3つの脆弱性が修正された。公式のまとめ記事は早めの適用を推奨している。",
+    "tags": [
+      "security",
+      "sandbox",
+      "permissions",
+      "v2.1.319"
+    ],
+    "title": "v2.1.319でBash権限回避・sandbox脱出の脆弱性を修正",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-v2-1-319-security-fixes"
+  },
+  {
+    "category": "other",
+    "date_added": "2026-11-16",
+    "level": "intermediate",
+    "source_name": "labmemo.com",
+    "source_url": "https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/",
+    "summary": "v2.1.321で、MCPサーバーのOAuthリダイレクト先が異なるホストだった場合にリフレッシュトークン等の秘密情報が送られてしまう漏洩、cpやmvコマンド経由でのdenyルール・保護ファイルチェックの回避、他ディレクトリへのBash書き込みを誤判定して確認を素通りさせてしまう問題などが修正された。細かいdenyルールや保護ファイル設定を使っている場合は更新しておきたい。",
+    "tags": [
+      "security",
+      "MCP",
+      "OAuth",
+      "permissions",
+      "v2.1.321"
+    ],
+    "title": "v2.1.321でMCP OAuth漏洩・cp/mvのdeny回避などを修正",
+    "week_of": "2026-11-16",
+    "id": "2026-11-16-v2-1-321-security-fixes"
+  },
+  {
+    "category": "setting",
     "date_added": "2026-11-09",
     "level": "intermediate",
     "source_name": "Claude Code Changelog (GitHub Releases v2.1.318)",
