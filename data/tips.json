@@ -1,5 +1,184 @@
 [
   {
+    "category": "combo",
+    "date_added": "2026-11-23",
+    "level": "advanced",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.326",
+    "summary": "v2.1.326(11/16)で、agent teams機能を有効にした状態でもCode Mode(ClaudeがAPI呼び出しの代わりにJavaScriptコードでツールを呼び出す実験的機能)をオンにできるようになった。両方が有効な既存セッションは自動的にCode Modeで開始されるようになり、今後agent teamsは既定でCode Modeから始まる方向になった。",
+    "tags": [
+      "Code Mode",
+      "agent teams",
+      "v2.1.326"
+    ],
+    "title": "Code Modeがエージェントチーム有効時にも利用可能に",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-code-mode-agent-teams"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.329",
+    "summary": "v2.1.329(11/19)で、対象を指定せずに/code-reviewを実行した場合、多くのモデルでデフォルトブランチとの差分全体をレビューするようになった(複数コミットのブランチで差分を見失う不具合も修正)。また/code-review <PR番号> --fixやPR URLでgh pr diffが失敗・拒否された場合は、レビューを中断して黙って誤った対象をレビューしないよう修正された。",
+    "tags": [
+      "code-review",
+      "v2.1.329"
+    ],
+    "title": "/code-reviewが対象未指定時にブランチ全体をレビュー",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-code-review-whole-branch"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-23",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.330",
+    "summary": "v2.1.330(11/20)で、求められた時やMCPの集計結果に対して自動でチャートを描く組み込みmod「easel」が追加された。Pro/MaxおよびTeam/Enterprise(環境により)のmacOS/Linuxで動作し、自動チャート表示は/configでオフにできる。",
+    "tags": [
+      "easel",
+      "mod",
+      "chart",
+      "v2.1.330"
+    ],
+    "title": "easelでMCP結果等をチャート化するmodが標準搭載",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-easel-chart-mod"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.327",
+    "summary": "v2.1.327(11/17)で、ExitWorktreeツールが、コミットされていない変更が残っている可能性のあるworktreeを削除する前に確認を求めるよう変更された。don't-askモードや承認者がいない場合は削除自体が拒否されるため、並列作業中の変更を誤って失うリスクが減る(allowルール・auto mode・bypass permissionsモードでは従来通り許可可能)。",
+    "tags": [
+      "worktree",
+      "ExitWorktree",
+      "v2.1.327"
+    ],
+    "title": "ExitWorktreeが未保存の変更があるworktree削除前に確認",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-exitworktree-unsaved-warning"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.326",
+    "summary": "v2.1.326(11/16)で、--allowedTools・--disallowedTools・--toolsの指定に完全なルールとして認識できないエントリが含まれていた場合、起動時に警告が表示されるようになった。意図した権限設定が実は効いていなかった、という事故に早く気付けるようになる。",
+    "tags": [
+      "permissions",
+      "CLI",
+      "v2.1.326"
+    ],
+    "title": "権限ルールの記述ミスを起動時に警告表示",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-malformed-permission-rule-warning"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "advanced",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.328",
+    "summary": "v2.1.328(11/18)で、コマンド/HTTPフックやAgent SDKフックに続き、MCPツールフックにも失敗時に処理を素通りさせず確実にブロックするonFailure:\"block\"オプションが追加された。MCP経由のセキュリティ用フックを組んでいる場合、タイムアウトやエラー時の安全性が高まる。",
+    "tags": [
+      "MCP",
+      "hooks",
+      "onFailure",
+      "v2.1.328"
+    ],
+    "title": "MCPツールフックにもonFailure:block対応",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-mcp-hook-onfailure-block"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.330",
+    "summary": "v2.1.330(11/20)で、ルートディレクトリやホーム、トップレベルフォルダ、作業フォルダを対象にしたrmコマンドの実行に承認が必須になった。無人実行で承認者がいない場合は拒否されるため、自動化中の誤削除事故を防ぎやすくなる。",
+    "tags": [
+      "rm",
+      "safety",
+      "v2.1.330"
+    ],
+    "title": "ルート直下等へのrmコマンドに承認が必須化",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-root-rm-approval"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "advanced",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.328",
+    "summary": "v2.1.328(11/18)で、GitHubツールを名前で個別に制限する設定を使っている場合、組み込みのgh apiコマンドが既定でオフになった。使いたい場合は--use-anthropic-gh trueを明示的に指定する必要がある。あわせて--repository-folderでcapacity 1実行時のリポジトリ用フォルダ名を指定できるようになった。",
+    "tags": [
+      "self-hosted runner",
+      "gh",
+      "v2.1.328"
+    ],
+    "title": "セルフホストランナーのgh apiが既定で無効に変更",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-runner-gh-api-off-default"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.330",
+    "summary": "v2.1.330(11/20)で、繰り返し実行される定期タスク(Routines)と/loopの最大実行期間が7日から30日に延長された。ただしこのリリース以前に作成済みのタスクは引き続き7日で終了するため、長期運用したい場合は再作成が必要になる。",
+    "tags": [
+      "scheduled tasks",
+      "loop",
+      "v2.1.330"
+    ],
+    "title": "定期タスク/loopの実行期間が最大30日に延長",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-scheduled-tasks-30-days"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.329",
+    "summary": "v2.1.329(11/19)で、/tasksコマンドがこのセッションの定期タスク・/loopの次回実行・ゴール・会話内のforkまで一覧表示するようになった。xキーで確認の上いずれかを停止できるほか、ヘッダーとフッターの実行中カウントもシェル・モニター・MCP呼び出し・エージェント・ワークフロー・定期タスクを合算した1つの数字にまとめられた。",
+    "tags": [
+      "/tasks",
+      "scheduled tasks",
+      "fork",
+      "v2.1.329"
+    ],
+    "title": "/tasksが定期タスク・loop・forkも一覧表示するように",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-tasks-command-expanded"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-23",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.329",
+    "summary": "v2.1.329(11/19)で、新しいディレクトリを信頼するかどうかの確認ダイアログに、そのフォルダのhooksがどこで宣言されているかを示す警告が追加された。外部から渡されたリポジトリに仕込まれた不審なフックに気付きやすくなる。",
+    "tags": [
+      "hooks",
+      "trust",
+      "security",
+      "v2.1.329"
+    ],
+    "title": "信頼確認ダイアログがフックの宣言元を警告表示",
+    "week_of": "2026-11-23",
+    "id": "2026-11-23-trust-dialog-hook-warning"
+  },
+  {
     "category": "setting",
     "date_added": "2026-11-16",
     "level": "advanced",
