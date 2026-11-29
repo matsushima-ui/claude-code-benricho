@@ -1,5 +1,205 @@
 [
   {
+    "category": "setting",
+    "date_added": "2026-11-30",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.332",
+    "summary": "v2.1.332で、Bedrock Mantle・Agent Platform・FoundryでSonnet 5または5.5に切り替えたターミナル/VS Codeセッションは、モード未設定の場合に既定でAuto Modeとして起動するようになった。元の挙動を維持したい場合はdisableAutoModeを設定しておく必要がある。",
+    "tags": [
+      "auto mode",
+      "Bedrock",
+      "Foundry",
+      "v2.1.332"
+    ],
+    "title": "クラウド経由のSonnet 5/5.5セッションが既定でAuto Mode起動に",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-auto-mode-default-sonnet-cloud"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-30",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331で、claude doctorコマンドがAPIに到達できるかどうかをHTTPステータスやエラー内容とともに報告する新セクションを表示するようになった。ネットワークやプロキシ経由の接続トラブルを疑ったときに、まず確認すべき場所が一つ増える。",
+    "tags": [
+      "claude doctor",
+      "diagnostics",
+      "v2.1.331"
+    ],
+    "title": "claude doctorにAPI接続確認セクションが追加",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-claude-doctor-api-check"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-30",
+    "level": "advanced",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331で、JavaScriptコードでツールをまとめて呼び出す実験的なCode Modeが、Amazon Bedrock・Google Cloud Agent Platform・Microsoft Foundry・AWS版Claude Platformのターミナルセッションでも使えるようになった。Anthropic直接契約以外の環境でも、繰り返しの多いツール呼び出しをスクリプト化してレイテンシとトークン消費を抑えられる。",
+    "tags": [
+      "Code Mode",
+      "Bedrock",
+      "Agent Platform",
+      "Foundry",
+      "v2.1.331"
+    ],
+    "title": "Code ModeがBedrock/Agent Platform/Foundryのターミナルでも利用可能に",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-code-mode-cloud-providers"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-30",
+    "level": "intermediate",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.332",
+    "summary": "v2.1.332で、Code Modeはgit worktreeの変更を破棄する操作の前に確認を求めるようになり、Artifactを公開する際も既存ファイルを読んでから重複作成せず更新するようになった。スクリプトの自動実行中に未保存の変更が消えたり、同じArtifactが複製されたりする事故を防げる。",
+    "tags": [
+      "Code Mode",
+      "worktree",
+      "Artifact",
+      "v2.1.332"
+    ],
+    "title": "Code Modeがworktree変更の破棄前に確認、Artifactも重複作成せず更新",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-code-mode-worktree-artifact-safety"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-30",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.332",
+    "summary": "v2.1.332で、tap-modeの音声入力が自動停止するまでの時間が、無音15秒→60秒、合計上限2分→10分へと延長された。考えながら話しても途中で入力が打ち切られにくくなる。",
+    "tags": [
+      "dictation",
+      "音声入力",
+      "v2.1.332"
+    ],
+    "title": "音声入力(tap-mode)のタイムアウトが60秒/10分に延長",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-dictation-timeout-extended"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-30",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331の告知通り、2026年11月30日以降、管理設定(managed settings)のextraKnownMarketplacesに登録したプラグインマーケットプレイスは既定で自動更新されるようになる。社内/サードパーティのマーケットプレイスを意図せず自動更新させたくない場合は、該当エントリに\"autoUpdate\": falseを設定しておく必要がある。",
+    "tags": [
+      "plugin",
+      "marketplace",
+      "autoUpdate",
+      "v2.1.331"
+    ],
+    "title": "管理対象プラグインマーケットプレイスが11/30から自動更新に",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-marketplace-autoupdate-default"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-30",
+    "level": "intermediate",
+    "source_name": "Claude Code Changelog (GitHub)",
+    "source_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21332",
+    "summary": "v2.1.332で、MCPサーバー自身がスキルを同梱して配布できるbeta機能が追加された。/メニューには「サーバー名:スキル名」の形式で表示され、通常のスキルと区別しつつ併用できる。MCPサーバーを一つ導入するだけで、専用ツールとその使い方の説明(スキル)がセットで手に入るようになる。",
+    "tags": [
+      "MCP",
+      "skills",
+      "beta",
+      "v2.1.332"
+    ],
+    "title": "MCPサーバーが独自スキルを配布可能に(beta)",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-mcp-server-skills-beta"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-30",
+    "level": "advanced",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331で、プラグインのマニフェストにoptionalDependenciesを指定できるようになった。この方法で導入された依存プラグインは親プラグインとは独立して個別に無効化・アンインストールできるため、任意機能だけを切り離して配布・管理しやすくなる。",
+    "tags": [
+      "plugin",
+      "manifest",
+      "v2.1.331"
+    ],
+    "title": "プラグインマニフェストにoptionalDependenciesが追加",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-plugin-optional-dependencies"
+  },
+  {
+    "category": "setting",
+    "date_added": "2026-11-30",
+    "level": "advanced",
+    "source_name": "Claude Code Changelog (GitHub)",
+    "source_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21332",
+    "summary": "v2.1.332で追加されたPreSkillShellCommandフックは、スキルやカスタムコマンドが読み込み時に埋め込むインラインのシェルコマンドを、実行前にブロックできる新しいフックイベント。配布元が不明なスキルを使う際、起動直後に仕込まれたコマンドの実行を機械的に止められる。",
+    "tags": [
+      "hooks",
+      "security",
+      "skills",
+      "v2.1.332"
+    ],
+    "title": "PreSkillShellCommandフックでスキル起動時のコマンドを検査",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-preskillshellcommand-hook"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-30",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331のVS Code拡張に、エラー・警告・失敗したテストに対するクイックフィックス「Fix with Claude Code」が追加された。該当箇所の情報がそのままチャット欄に投げ込まれるため、エラーメッセージをコピペして説明する手間が省ける。",
+    "tags": [
+      "VS Code",
+      "quick fix",
+      "v2.1.331"
+    ],
+    "title": "VS Codeの「Fix with Claude Code」でエラーをワンクリック相談",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-vscode-fix-with-claude-code"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-30",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331で、ノートブックのセルメニューに「Add Cell to Chat」が追加され、出力やエラーを含むセルをそのままチャットへ添付できるようになった。Jupyter Notebookでのデバッグ依頼が、セル内容をコピペせずに済む分スムーズになる。",
+    "tags": [
+      "VS Code",
+      "notebook",
+      "v2.1.331"
+    ],
+    "title": "VS Codeノートブックのセルをワンクリックでチャットに追加",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-vscode-notebook-add-cell-chat"
+  },
+  {
+    "category": "combo",
+    "date_added": "2026-11-30",
+    "level": "beginner",
+    "source_name": "Havoptic (Claude Code changelog)",
+    "source_url": "https://www.havoptic.com/r/claude-code-2.1.331",
+    "summary": "v2.1.331で、コンフリクトのあるファイルのエディタタイトルやMerge Changesグループに「Resolve Merge Conflicts」ボタンが表示されるようになった。クリックするとそのファイルのコンフリクト解消をClaude Codeに直接依頼できる。",
+    "tags": [
+      "VS Code",
+      "git",
+      "merge conflict",
+      "v2.1.331"
+    ],
+    "title": "VS Codeにマージコンフリクト解消のショートカットが追加",
+    "week_of": "2026-11-30",
+    "id": "2026-11-30-vscode-resolve-merge-conflicts"
+  },
+  {
     "category": "combo",
     "date_added": "2026-11-23",
     "level": "advanced",
