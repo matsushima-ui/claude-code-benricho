@@ -1,48 +1,50 @@
-# Claude Code 便利帳
+# AI活用定点観測(旧: Claude Code 便利帳)
 
-Claude Code(Anthropicのコーディング用CLIツール)を使う上で役立つ「便利な設定」「ツール・機能の組み合わせ」「効果的な指示(プロンプト)の出し方」を集めたTips集です。
+Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方までを毎朝自動で集める「AI活用定点観測」の静的ミラーです。2026年12月に「Claude Code 便利帳」から作り替えました。
 
-- 閲覧サイト: GitHub Pagesで公開(リポジトリの Settings → Pages → Source: `Deploy from a branch` / `main` / `/(root)` を有効にすると `https://matsushima-ui.github.io/claude-code-benricho/` で見られます)
-- ライブ版(自動で毎週更新される元データ): [claude.ai上のArtifact](https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672)
+- 閲覧サイト: GitHub Pages(`https://matsushima-ui.github.io/claude-code-benricho/`)
+- ライブ版(元データ・評価・分野の管理): [claude.ai上のArtifact](https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672)
+- 姉妹サイト: [ニュース定点観測(matsushima-ui/news-desk)](https://github.com/matsushima-ui/news-desk) — 同じ仕組みで動いています
 
 ## 構成
 
-- `index.html` — 静的サイト本体。`data/tips.json` を読み込んで表示するだけのシンプルな1ファイル構成
-- `data/tips.json` — Tips本体のデータ。1件が1オブジェクトの配列
+- `data.json` — Artifactのデータベースから同期したスナップショット(categories + articles)
+- `generate.py` — `data.json` を読み込み、`index.html` を静的に書き出すスクリプト
+- `index.html` — 生成された静的サイト本体(ブラウザ側での読み込み処理なし)
+- `data/tips.json` — 旧「Claude Code 便利帳」時代のデータ(今後は更新しません)
 
-## データ形式
+## データ形式(data.json)
 
 ```json
 {
-  "id": "2026-09-09-desktop-notifications",
-  "title": "短いタイトル",
-  "summary": "2〜3文の要約",
-  "category": "setting | combo | prompting | other",
-  "level": "beginner | intermediate | advanced",
-  "source_name": "出典名",
-  "source_url": "出典URL",
-  "date_added": "2026-09-09",
-  "week_of": "2026-09-07",
-  "tags": ["キーワード"]
+  "syncedAt": "2026-12-05T23:05:00.000Z",
+  "categories": [
+    { "id": "cat-claude-code", "name": "Claude Code", "order": 1 }
+  ],
+  "articles": [
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips | news | concept",
+      "title": "見出し",
+      "url": "https://...",
+      "source": "発信元",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "summary": "1〜2文の要約"
+    }
+  ]
 }
 ```
 
+- `kind`: `tips` = 実用Tips、`news` = ニュース、`concept` = 考え方・論考
+- Artifact上で ✕(興味なし)評価された記事は同期時に除外されます
+
 ## 更新方法(自動)
 
-このリポジトリは、以下の2つの定期ルーティンによって完全自動で更新されています。
+1. **毎朝の自動収集**(UTC 22:00 頃) — 分野ごとに最新情報を検索し、Artifactのデータベースに追加します。
+2. **毎日のGitHub同期**(UTC 23:00 頃) — Artifactから全件を取得して `data.json` を書き出し、`python3 generate.py` で `index.html` を再生成し、差分があれば自動でcommit・pushします。
 
-1. **週次Tips調査ルーティン** — 毎週、Claude Codeに関する新しい情報を調査し、claude.ai上のArtifact(ライブ版)のデータベースに追記します。
-2. **週次同期ルーティン** — その数時間後、Artifactのデータベースから最新データを取得して `data/tips.json` を再生成し、GitHub App経由で自動的にcommit・pushします。
-
-通常は手動での作業は不要です。手動で介入したい場合は、以下のいずれかで行ってください。
-
-- **Claudeに頼む** — 「GitHubのclaude-code-benrichoを最新のTipsに同期して」と頼むと、同期ルーティンを手動実行できます(ただし単発のClaude Codeセッションにはこのリポジトリへのpush権限が付与されていない場合があります。その場合はGitHub Appのアクセス権を持つ定期ルーティンか、ご自身のローカル環境からpushしてください)。
-- **手動で編集** — `data/tips.json` に新しいTipsオブジェクトを追記してpushするだけで、サイトに反映されます(ビルド不要)。
-
-## ローカルでの確認
+手動で再生成したい場合は、`data.json` を編集してから次を実行してください。
 
 ```bash
-cd claude-code-benricho
-python3 -m http.server 8000
-# http://localhost:8000 を開く
+python3 generate.py
 ```
