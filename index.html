@@ -61,13 +61,58 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/04 18:21</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/05 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>145</span></button><button class="ktab" data-kind="tips">実用Tips <span>145</span></button><button class="ktab" data-kind="news">ニュース <span>0</span></button><button class="ktab" data-kind="concept">考え方 <span>0</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>166</span></button><button class="ktab" data-kind="tips">実用Tips <span>145</span></button><button class="ktab" data-kind="news">ニュース <span>18</span></button><button class="ktab" data-kind="concept">考え方 <span>3</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">145件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">150件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/4</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">claude -p/SDKがauto mode未確認時にis_error:trueで終了するように</a></h3>
+          <p>v2.1.337(12/4)で、claude -pやSDK実行時にauto modeがアクションの安全性を確認できなかった場合、終了コード1とis_error:trueを返すようになった。元の挙動に戻すにはCLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1を設定する。無人実行でのサイレントな見落としを防げる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/4</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/plugin installがgitアドレスに対応、スキルのバックグラウンド実行も追加</a></h3>
+          <p>v2.1.337(12/4)で、ターミナルの/plugin installがgit@・https://・owner/repo形式のgitアドレスを直接指定してインストールできるようになった。あわせて、デスクトップ・クラウド・Remote Controlセッションでスキル実行を『バックグラウンドで実行』できる機能が追加され、スキルのfrontmatterでbackground: falseを指定すれば従来通り会話内に留めることもできる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/3</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Enterprise Admin Consoleの組織管理設定にHooks・ステータスラインが追加</a></h3>
+          <p>v2.1.336(12/3)で、Enterprise Admin Consoleから組織全体に配布する設定にHooksとステータスラインが追加された。/modelは使用中のものを除き廃止予定モデルを一覧から除外するようになり、WebFetchはデータが30秒届かないと打ち切るよう改善された(CLAUDE_CODE_WEBFETCH_SILENCE_MSで調整可能)。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/3</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">claude mcp add --webや/access、Interruptフックなど追加</a></h3>
+          <p>v2.1.335(12/3)で、claude mcp add --webによりリモートMCPサーバーをclaude.aiコネクタとして追加できるようになり、/model・/effort・/mcp等の引数がTab補完に対応、ターンが中断された際に発火するInterruptフックイベントが追加された。/accessでアカウントの検証プログラムを確認できるようにもなり、Computer useの承認は2時間(クリップボード・システムショートカットは30分)で失効するよう変更された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/modelに検索ボックス、auto-compactの既定値が400K付近に変更</a></h3>
+          <p>v2.1.334(12/1)で、/modelの一覧が25モデルを超えると検索ボックスが表示されるようになった。/configにAuto-compactウィンドウの行が追加され、1Mトークン対応モデルの多くでauto-compactの既定しきい値が40万トークン付近に変更された(順次展開中)。</p>
+        </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
@@ -1376,24 +1421,168 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">0件</span></h2>
-      <div class="feed"></div>
-      <p class="empty">まだ記事がありません</p>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">4件</span></h2>
+      <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">labmemo.com</span>
+            <time>2026/12/4</time>
+          </div>
+          <h3><a href="https://labmemo.com/github-copilot-cli-updates-2026-12/" target="_blank" rel="noopener noreferrer">GitHub Copilot CLIが12月前半にv1.0.118〜120を連続リリース</a></h3>
+          <p>12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Gemini CLI公式changelog(Havoptic経由)</span>
+            <time>2026/11/24</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/releases/gemini-cli/2026/11" target="_blank" rel="noopener noreferrer">Gemini CLI v0.71でPowerShellコマンドのスピナー停止不具合を修正</a></h3>
+          <p>Gemini CLI v0.71.0/v0.71.1(11/24)で、PowerShellコマンド実行時にスピナー表示が固まる不具合が修正された。直前のv0.70.0ではUnicodeプロンプトや${VAR:-default}構文の扱い、シェルコマンドのポリシー照合精度も改善されている。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic(OpenAI Codex CLI changelog)</span>
+            <time>2026/11/20</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.171.0" target="_blank" rel="noopener noreferrer">Codex CLIでGPT-6.2 Solが既定モデルに、TUIワークスペースも標準化</a></h3>
+          <p>OpenAI Codex CLIのrust-v0.171.0(11/20)で、軽量モデルGPT-6.2 Solが既定の使用モデルになり、TUIワークスペースが標準で有効化された。プロンプト入力のUndo/Redoや、リモートセッション・ステータスライン関連のオプションも追加されている。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Cursor公式リリースノート</span>
+            <time>2026/11/20</time>
+          </div>
+          <h3><a href="https://cursor.com/docs/release-notes/ide" target="_blank" rel="noopener noreferrer">Cursor 3.31でサインイントークンをOSのシークレット管理に暗号化保存</a></h3>
+          <p>Cursor 3.31(11/20)で、不正な形式の引数によるエージェントのツール呼び出し失敗が減り、プランエディタのSave AsやCursor Dark/Lightテーマが改善された。サインイン用トークンがOSのシークレットマネージャーに暗号化して保存されるようになり、セキュリティが向上した。</p>
+        </article></div>
+      <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-products">
-      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">0件</span></h2>
-      <div class="feed"></div>
-      <p class="empty">まだ記事がありません</p>
+      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">6件</span></h2>
+      <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">ChatGPTのプロアクティブアシスタント「dots」が全世界のPlusに展開</a></h3>
+          <p>ChatGPTの常駐型プロアクティブアシスタント「dots」が、請求書の追跡や約束事のフォローアップ、連携アプリ・サイトを横断したメッセージ下書き作成などを行う機能として、Plusプラン全世界・Pro/Businessプランへ展開され、Enterpriseでは既定で有効になる。承認制のチェックアウトやSlack/iMessage経由でのアクセス、アクティビティ表示なども追加された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://openai.com/index/expanding-our-salesforce-partnership/" target="_blank" rel="noopener noreferrer">OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合</a></h3>
+          <p>OpenAIとSalesforceが提携を拡大し、営業・マーケティング・収益管理のワークフローをChatGPTに統合する強化版Salesforceプラグイン(ベータ)や音声機能、プロアクティブエージェント「dots」を導入する。Salesforceは自社の全従業員にChatGPT EnterpriseとCodexを提供し、OpenAIのセキュリティパートナープログラム「Daybreak」にも参加する。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">ClaudeがApple Watchに対応、全プランで利用可能に</a></h3>
+          <p>12/1付で、ClaudeアプリがApple Watchに対応し、全プランで利用できるようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude DesignがClaude本体に統合、単体サイトは12/14終了</a></h3>
+          <p>12/1付で、スタンドアロンだったClaude DesignがClaude本体の機能として統合された。単体サイト(claude.ai/design)は12月14日に終了する。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude Managed Agents for Amazon Bedrockがベータ公開</a></h3>
+          <p>12/1付で、Amazon Bedrock上でClaudeのManaged Agents(マネージド型エージェント)がベータ公開された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank" rel="noopener noreferrer">OpenAIとAWSがサイバーセキュリティで提携拡大、Bedrockにモデル提供</a></h3>
+          <p>OpenAIとAWSが提携を拡大し、Amazon Bedrock上でOpenAIのサイバーセキュリティ向けモデルを提供するほか、対象顧客向けに最大2,500万ドル相当のAWSクレジットを用意し、共同のフォワードデプロイ型エンジニアリングプログラムも実施する。</p>
+        </article></div>
+      <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">0件</span></h2>
-      <div class="feed"></div>
-      <p class="empty">まだ記事がありません</p>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">3件</span></h2>
+      <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI Economic Research</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://openai.com/index/the-demand-for-frontier-intelligence/" target="_blank" rel="noopener noreferrer">企業のフロンティアモデル利用、7か月で3.5倍に増加(OpenAI調査)</a></h3>
+          <p>OpenAIの調査によると、アクティブな法人ユーザー1人あたりの週次フロンティア推論モデル利用は4月20日から11月22日の間に3.5倍に増加し、全体のリクエスト増加(1.4倍)を大きく上回った。エンジニアリングやITなど技術系部門ほど利用頻度が高く、GDPvalベンチマークでの性能向上が大きい部門ほど利用の伸びも速い傾向が見られたが、19部門間の相関係数は0.34にとどまり、ベンチマークだけでは説明しきれない面もあるという。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/11/23</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/november-2026" target="_blank" rel="noopener noreferrer">2026年11月のAI資金調達、OpenAIの110億ドルなど大型ラウンドが相次ぐ</a></h3>
+          <p>2026年11月のAI業界資金調達まとめによると、OpenAIが11月6日に110億ドル(ステージ非公表)を調達し月間最大規模に。創薬AIのIsomorphic Labsが11月17日に50億ドルのシリーズCを、AIエージェント企業Sierraが11月23日に評価額300億ドルで18億ドルのシリーズFを調達するなど、記録された175件のラウンド合計で322億ドル規模の資金調達があった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Anthropic公式ニュース</span>
+            <time>2026/11/20</time>
+          </div>
+          <h3><a href="https://anthropic.com/news/ipo-close" target="_blank" rel="noopener noreferrer">AnthropicがIPOを完了、私募込みの調達総額は約1195億ドル</a></h3>
+          <p>Anthropicは2026年11月20日、IPOの完了を発表した。クラスA株約11.27億株を1株83.00ドルで売り出し、株式は11月19日からNasdaqで「ANT」として取引開始。IPOの総調達額は約935億ドル(Anthropic取得分は約916億ドル)で、半導体・テック企業向けの私募増資を合わせると総調達額は約1195億ドルに達した。</p>
+        </article></div>
+      <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">0件</span></h2>
-      <div class="feed"></div>
-      <p class="empty">まだ記事がありません</p>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">3件</span></h2>
+      <div class="feed">
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/3</time>
+          </div>
+          <h3><a href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI、AIの「アラインメント」を測る3つの手法を解説</a></h3>
+          <p>OpenAIは、既知の失敗パターンに対する静的評価、学習中・実運用中のモニタリング(実際の会話を匿名化して行う擬似デプロイを含む)、まれな問題行動を引き出そうとするAIエージェントによる敵対的監査という3つの手法でアラインメントを測定していると説明した。モデルがテストされていることを察知してしまうなど各手法に限界があるとしつつ、組み合わせることで単独より強い裏付けが得られるとしている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/11/30</time>
+          </div>
+          <h3><a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案</a></h3>
+          <p>OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Fortune</span>
+            <time>2026/11/21</time>
+          </div>
+          <h3><a href="https://fortune.com/2026/11/21/ai-consciousness-debate-why-google-deepmind-and-anthropic-are-turning-to-philosophers/" target="_blank" rel="noopener noreferrer">AIの『意識』と権利をめぐる論争、哲学者を巻き込み激化</a></h3>
+          <p>AIシステムが意識を持ちうるか、持つ場合にどのような道徳的地位や権利を認めるべきかという論争が広がっている。Google DeepMindやAnthropicに所属する哲学者、Eleos AIのような研究団体は、将来の『デジタルマインド』の規模の大きさから議論の緊急性を訴える一方、Microsoft AIのCEOムスタファ・スレイマン氏はAIの意識について誤った信念を広げかねずAIの制御を難しくする危険な議論だと批判しており、双方ともAIの進歩とともに論点の重要性が増すとみている。</p>
+        </article></div>
+      <p class="empty" hidden>まだ記事がありません</p>
     </section></main>
   <footer>AI活用定点観測 ・ 静的ミラー ・ <a href="https://github.com/matsushima-ui/claude-code-benricho" target="_blank" rel="noopener">matsushima-ui/claude-code-benricho</a></footer>
 </div>
