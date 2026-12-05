@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T23:06:03.703Z",
+  "syncedAt": "2026-12-05T23:06:16.236Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -38,6 +38,15 @@
       "summary": "12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。"
     },
     {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Inference hooksがclaude.aiへのファイルアップロードを事前チェック可能に(beta)",
+      "url": "https://support.claude.com/en/articles/16059458-inference-hooks-overview",
+      "source": "Claude公式サポート / Claude公式changelog",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "12月4日、組織のエンドポイントが対象ファイルのアップロードをClaudeが保存する前に拒否できるよう、Inference hooksのチェック対象がアップロードファイルにも拡張された(beta)。Claude Enterprise向けのインラインDLP(データ漏洩防止)機能の一部。"
+    },
+    {
       "categoryId": "cat-claude-code",
       "kind": "news",
       "title": "claude -p/SDKがauto mode未確認時にis_error:trueで終了するように",
@@ -65,6 +74,24 @@
       "summary": "OpenAIは、既知の失敗パターンに対する静的評価、学習中・実運用中のモニタリング(実際の会話を匿名化して行う擬似デプロイを含む)、まれな問題行動を引き出そうとするAIエージェントによる敵対的監査という3つの手法でアラインメントを測定していると説明した。モデルがテストされていることを察知してしまうなど各手法に限界があるとしつつ、組み合わせることで単独より強い裏付けが得られるとしている。"
     },
     {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達",
+      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Anthropic TerraformプロバイダーでClaude Platformをコード管理可能に(beta)",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+      "source": "Claude Platform Docs / Claude公式changelog",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "12月3日、Claude PlatformのリソースをTerraformでコードとして管理できる公式プロバイダーがベータ公開された。インフラのコード管理(IaC)の流れでAPIキーやワークスペースなどの設定をバージョン管理・自動化しやすくなる。"
+    },
+    {
       "categoryId": "cat-claude-code",
       "kind": "news",
       "title": "Enterprise Admin Consoleの組織管理設定にHooks・ステータスラインが追加",
@@ -83,6 +110,33 @@
       "summary": "v2.1.335(12/3)で、claude mcp add --webによりリモートMCPサーバーをclaude.aiコネクタとして追加できるようになり、/model・/effort・/mcp等の引数がTab補完に対応、ターンが中断された際に発火するInterruptフックイベントが追加された。/accessでアカウントの検証プログラムを確認できるようにもなり、Computer useの承認は2時間(クリップボード・システムショートカットは30分)で失効するよう変更された。"
     },
     {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Codex CLI rust-v0.173.0でブロッキングフックとMCP接続共有に対応",
+      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.173.0",
+      "source": "Havoptic (OpenAI Codex CLI changelog)",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "12月2日リリースのrust-v0.173.0で、同期的なPreToolUseフックの失敗でツール実行を止められるブロッキングフックが追加され、MCP接続が既定で共有されるようになった。カスタムステータスラインの左寄せ・中央・右寄せ配置や、config serverからのOAuthエンドポイント自動検出にも対応した。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "GitHub Copilot CLI v1.0.119でセッションのディレクトリ移動とプロンプト再呼び出しに対応",
+      "url": "https://www.havoptic.com/r/github-copilot-v1.0.119",
+      "source": "Havoptic (GitHub Copilot CLI changelog)",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "12月2日リリースのv1.0.119で、セッション途中からツールの対象ディレクトリを別の既存ディレクトリへ移せる設定や、送信済み・キャンセル済みプロンプトを新しい順にUpキーで呼び出せる機能が追加。Assisted PermissionsはCopilotへの回答を考慮し、明示的なenterprise「ask」ルールに合致する操作は自動承認しないよう改善された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Gemini CLI v0.72.0でgitignoreネスト否定パターンやWindowsパス展開の不具合を修正",
+      "url": "https://www.havoptic.com/releases/gemini-cli/2026/12",
+      "source": "Gemini CLI公式changelog(Havoptic経由)",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "12月2日リリースのv0.72.0は修正中心のリリースで、dir/配下のネストした.gitignore否定パターン、Windowsのチルダ付き相対パス展開、セッション再開時に最新アクティブなセッションを選ぶよう修正。a2a-serverにはbearerトークン認証と入力検証も追加された。"
+    },
+    {
       "categoryId": "cat-ai-industry",
       "kind": "news",
       "title": "企業のフロンティアモデル利用、7か月で3.5倍に増加(OpenAI調査)",
@@ -90,6 +144,24 @@
       "source": "OpenAI Economic Research",
       "publishedAt": "2026-12-02T00:00:00Z",
       "summary": "OpenAIの調査によると、アクティブな法人ユーザー1人あたりの週次フロンティア推論モデル利用は4月20日から11月22日の間に3.5倍に増加し、全体のリクエスト増加(1.4倍)を大きく上回った。エンジニアリングやITなど技術系部門ほど利用頻度が高く、GDPvalベンチマークでの性能向上が大きい部門ほど利用の伸びも速い傾向が見られたが、19部門間の相関係数は0.34にとどまり、ベンチマークだけでは説明しきれない面もあるという。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "Jeff Dean氏の新会社Discovery Loopが12億ドルのシード資金を調達",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "元Google/DeepMindのJeff Dean氏が率いる基盤モデル・AGI志向のスタートアップDiscovery Loopが、Radical VenturesとKhosla Venturesが主導するシードラウンドで12億ドルを調達したと12月2日に報じられた。科学研究の加速を目指す構想とされる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "Amazon・Anthropic・Google・OpenAIなど9社がポスト量子暗号移行へ共同声明",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic公式ニュース",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社が12月2日、NISTのポスト量子暗号(PQC)標準への早期移行を求める米政府方針を支持する共同声明を発表し、各組織・政府機関の移行支援に取り組むとした。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -153,15 +225,6 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-01T00:00:00Z",
       "summary": "v2.1.334(12/1)で、/modelの一覧が25モデルを超えると検索ボックスが表示されるようになった。/configにAuto-compactウィンドウの行が追加され、1Mトークン対応モデルの多くでauto-compactの既定しきい値が40万トークン付近に変更された(順次展開中)。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -272,6 +335,15 @@
       "summary": "v2.1.331で、コンフリクトのあるファイルのエディタタイトルやMerge Changesグループに「Resolve Merge Conflicts」ボタンが表示されるようになった。クリックするとそのファイルのコンフリクト解消をClaude Codeに直接依頼できる。"
     },
     {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
+    },
+    {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
       "title": "Gemini CLI v0.71でPowerShellコマンドのスピナー停止不具合を修正",
@@ -279,15 +351,6 @@
       "source": "Gemini CLI公式changelog(Havoptic経由)",
       "publishedAt": "2026-11-24T00:00:00Z",
       "summary": "Gemini CLI v0.71.0/v0.71.1(11/24)で、PowerShellコマンド実行時にスピナー表示が固まる不具合が修正された。直前のv0.70.0ではUnicodeプロンプトや${VAR:-default}構文の扱い、シェルコマンドのポリシー照合精度も改善されている。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "2026年11月のAI資金調達、OpenAIの110億ドルなど大型ラウンドが相次ぐ",
-      "url": "https://aifunding.me/insights/november-2026",
-      "source": "aifunding.me",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "summary": "2026年11月のAI業界資金調達まとめによると、OpenAIが11月6日に110億ドル(ステージ非公表)を調達し月間最大規模に。創薬AIのIsomorphic Labsが11月17日に50億ドルのシリーズCを、AIエージェント企業Sierraが11月23日に評価額300億ドルで18億ドルのシリーズFを調達するなど、記録された175件のラウンド合計で322億ドル規模の資金調達があった。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -391,6 +454,24 @@
     {
       "categoryId": "cat-ai-concept",
       "kind": "concept",
+      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "2026年11月のAI資金調達、OpenAIの110億ドルなど大型ラウンドが相次ぐ",
+      "url": "https://aifunding.me/insights/november-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "summary": "2026年11月のAI業界資金調達まとめによると、OpenAIが11月6日に110億ドル(ステージ非公表)を調達し月間最大規模に。創薬AIのIsomorphic Labsが11月17日に50億ドルのシリーズCを、AIエージェント企業Sierraが11月23日に評価額300億ドルで18億ドルのシリーズFを調達するなど、記録された175件のラウンド合計で322億ドル規模の資金調達があった。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
       "title": "AIの『意識』と権利をめぐる論争、哲学者を巻き込み激化",
       "url": "https://fortune.com/2026/11/21/ai-consciousness-debate-why-google-deepmind-and-anthropic-are-turning-to-philosophers/",
       "source": "Fortune",
@@ -423,6 +504,15 @@
       "source": "Anthropic公式ニュース",
       "publishedAt": "2026-11-20T00:00:00Z",
       "summary": "Anthropicは2026年11月20日、IPOの完了を発表した。クラスA株約11.27億株を1株83.00ドルで売り出し、株式は11月19日からNasdaqで「ANT」として取引開始。IPOの総調達額は約935億ドル(Anthropic取得分は約916億ドル)で、半導体・テック企業向けの私募増資を合わせると総調達額は約1195億ドルに達した。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "「AIの意識」をめぐる議論は権利付与への政治的な地ならしだとする批判",
+      "url": "https://techpolicy.press/the-dangerous-politics-of-ai-consciousness",
+      "source": "Tech Policy Press",
+      "publishedAt": "2026-11-19T00:00:00Z",
+      "summary": "Mor Naaman氏とFrank Pasquale氏は、AIの意識をめぐる論争は企業がAIに法的・道徳的保護を獲得させるための地ならしだと論じ、AIの意識自体を否定。権利を認めれば企業が多数の「権利主体」を事実上支配することになり、人間の言論・労働・法的資源を脅かすと警告している。"
     },
     {
       "categoryId": "cat-claude-code",

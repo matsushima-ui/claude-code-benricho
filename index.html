@@ -61,9 +61,9 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/05 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/06 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>166</span></button><button class="ktab" data-kind="tips">実用Tips <span>145</span></button><button class="ktab" data-kind="news">ニュース <span>18</span></button><button class="ktab" data-kind="concept">考え方 <span>3</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>176</span></button><button class="ktab" data-kind="tips">実用Tips <span>145</span></button><button class="ktab" data-kind="news">ニュース <span>26</span></button><button class="ktab" data-kind="concept">考え方 <span>5</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
       <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">150件</span></h2>
@@ -1421,7 +1421,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">4件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">7件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1431,6 +1431,33 @@
           </div>
           <h3><a href="https://labmemo.com/github-copilot-cli-updates-2026-12/" target="_blank" rel="noopener noreferrer">GitHub Copilot CLIが12月前半にv1.0.118〜120を連続リリース</a></h3>
           <p>12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic (OpenAI Codex CLI changelog)</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.173.0" target="_blank" rel="noopener noreferrer">Codex CLI rust-v0.173.0でブロッキングフックとMCP接続共有に対応</a></h3>
+          <p>12月2日リリースのrust-v0.173.0で、同期的なPreToolUseフックの失敗でツール実行を止められるブロッキングフックが追加され、MCP接続が既定で共有されるようになった。カスタムステータスラインの左寄せ・中央・右寄せ配置や、config serverからのOAuthエンドポイント自動検出にも対応した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic (GitHub Copilot CLI changelog)</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/github-copilot-v1.0.119" target="_blank" rel="noopener noreferrer">GitHub Copilot CLI v1.0.119でセッションのディレクトリ移動とプロンプト再呼び出しに対応</a></h3>
+          <p>12月2日リリースのv1.0.119で、セッション途中からツールの対象ディレクトリを別の既存ディレクトリへ移せる設定や、送信済み・キャンセル済みプロンプトを新しい順にUpキーで呼び出せる機能が追加。Assisted PermissionsはCopilotへの回答を考慮し、明示的なenterprise「ask」ルールに合致する操作は自動承認しないよう改善された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Gemini CLI公式changelog(Havoptic経由)</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/releases/gemini-cli/2026/12" target="_blank" rel="noopener noreferrer">Gemini CLI v0.72.0でgitignoreネスト否定パターンやWindowsパス展開の不具合を修正</a></h3>
+          <p>12月2日リリースのv0.72.0は修正中心のリリースで、dir/配下のネストした.gitignore否定パターン、Windowsのチルダ付き相対パス展開、セッション再開時に最新アクティブなセッションを選ぶよう修正。a2a-serverにはbearerトークン認証と入力検証も追加された。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1462,8 +1489,26 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-products">
-      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">6件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">8件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式サポート / Claude公式changelog</span>
+            <time>2026/12/4</time>
+          </div>
+          <h3><a href="https://support.claude.com/en/articles/16059458-inference-hooks-overview" target="_blank" rel="noopener noreferrer">Inference hooksがclaude.aiへのファイルアップロードを事前チェック可能に(beta)</a></h3>
+          <p>12月4日、組織のエンドポイントが対象ファイルのアップロードをClaudeが保存する前に拒否できるよう、Inference hooksのチェック対象がアップロードファイルにも拡張された(beta)。Claude Enterprise向けのインラインDLP(データ漏洩防止)機能の一部。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Platform Docs / Claude公式changelog</span>
+            <time>2026/12/3</time>
+          </div>
+          <h3><a href="https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform" target="_blank" rel="noopener noreferrer">Anthropic TerraformプロバイダーでClaude Platformをコード管理可能に(beta)</a></h3>
+          <p>12月3日、Claude PlatformのリソースをTerraformでコードとして管理できる公式プロバイダーがベータ公開された。インフラのコード管理(IaC)の流れでAPIキーやワークスペースなどの設定をバージョン管理・自動化しやすくなる。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1521,8 +1566,17 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">3件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">6件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">The Next Web</span>
+            <time>2026/12/3</time>
+          </div>
+          <h3><a href="https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin" target="_blank" rel="noopener noreferrer">AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達</a></h3>
+          <p>AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1531,6 +1585,24 @@
           </div>
           <h3><a href="https://openai.com/index/the-demand-for-frontier-intelligence/" target="_blank" rel="noopener noreferrer">企業のフロンティアモデル利用、7か月で3.5倍に増加(OpenAI調査)</a></h3>
           <p>OpenAIの調査によると、アクティブな法人ユーザー1人あたりの週次フロンティア推論モデル利用は4月20日から11月22日の間に3.5倍に増加し、全体のリクエスト増加(1.4倍)を大きく上回った。エンジニアリングやITなど技術系部門ほど利用頻度が高く、GDPvalベンチマークでの性能向上が大きい部門ほど利用の伸びも速い傾向が見られたが、19部門間の相関係数は0.34にとどまり、ベンチマークだけでは説明しきれない面もあるという。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">TechCrunch</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener noreferrer">Jeff Dean氏の新会社Discovery Loopが12億ドルのシード資金を調達</a></h3>
+          <p>元Google/DeepMindのJeff Dean氏が率いる基盤モデル・AGI志向のスタートアップDiscovery Loopが、Radical VenturesとKhosla Venturesが主導するシードラウンドで12億ドルを調達したと12月2日に報じられた。科学研究の加速を目指す構想とされる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Anthropic公式ニュース</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Amazon・Anthropic・Google・OpenAIなど9社がポスト量子暗号移行へ共同声明</a></h3>
+          <p>Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社が12月2日、NISTのポスト量子暗号(PQC)標準への早期移行を求める米政府方針を支持する共同声明を発表し、各組織・政府機関の移行支援に取り組むとした。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1553,7 +1625,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">3件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">5件</span></h2>
       <div class="feed">
         <article class="card" data-kind="concept">
           <div class="card-meta">
@@ -1576,11 +1648,29 @@
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
+            <span class="src">MIT Technology Review</span>
+            <time>2026/11/23</time>
+          </div>
+          <h3><a href="https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument" target="_blank" rel="noopener noreferrer">哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議</a></h3>
+          <p>著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
             <span class="src">Fortune</span>
             <time>2026/11/21</time>
           </div>
           <h3><a href="https://fortune.com/2026/11/21/ai-consciousness-debate-why-google-deepmind-and-anthropic-are-turning-to-philosophers/" target="_blank" rel="noopener noreferrer">AIの『意識』と権利をめぐる論争、哲学者を巻き込み激化</a></h3>
           <p>AIシステムが意識を持ちうるか、持つ場合にどのような道徳的地位や権利を認めるべきかという論争が広がっている。Google DeepMindやAnthropicに所属する哲学者、Eleos AIのような研究団体は、将来の『デジタルマインド』の規模の大きさから議論の緊急性を訴える一方、Microsoft AIのCEOムスタファ・スレイマン氏はAIの意識について誤った信念を広げかねずAIの制御を難しくする危険な議論だと批判しており、双方ともAIの進歩とともに論点の重要性が増すとみている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Tech Policy Press</span>
+            <time>2026/11/19</time>
+          </div>
+          <h3><a href="https://techpolicy.press/the-dangerous-politics-of-ai-consciousness" target="_blank" rel="noopener noreferrer">「AIの意識」をめぐる議論は権利付与への政治的な地ならしだとする批判</a></h3>
+          <p>Mor Naaman氏とFrank Pasquale氏は、AIの意識をめぐる論争は企業がAIに法的・道徳的保護を獲得させるための地ならしだと論じ、AIの意識自体を否定。権利を認めれば企業が多数の「権利主体」を事実上支配することになり、人間の言論・労働・法的資源を脅かすと警告している。</p>
         </article></div>
       <p class="empty" hidden>まだ記事がありません</p>
     </section></main>
