@@ -61,13 +61,40 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/07 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/08 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>181</span></button><button class="ktab" data-kind="tips">実用Tips <span>145</span></button><button class="ktab" data-kind="news">ニュース <span>31</span></button><button class="ktab" data-kind="concept">考え方 <span>5</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>186</span></button><button class="ktab" data-kind="tips">実用Tips <span>146</span></button><button class="ktab" data-kind="news">ニュース <span>34</span></button><button class="ktab" data-kind="concept">考え方 <span>6</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">150件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">153件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">権限確認プロンプトが未送信メッセージがある間は表示を待つように</a></h3>
+          <p>v2.1.339で、入力欄に送信前のメッセージが残っている間は権限確認プロンプトの表示が待たれるようになった。書きかけのメッセージが確認ダイアログの割り込みで失われる事故を防げる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Remote Controlが既定オンから確認必須に変更(disableRemoteControl設定の扱いも変更)</a></h3>
+          <p>v2.1.339で、Remote Controlは有効化前に確認を求めるようになった。従来settings.jsonでdisableRemoteControl: trueにして無効化していた場合は読み方が変わるため、元の挙動に戻すにはその設定を削除する必要がある。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">v2.1.339でHaiku 5.5がBedrock/Vertex/Foundryの/modelに追加、VS Code新UIも拡充</a></h3>
+          <p>v2.1.339(12/7)で、Bedrock/Vertex/Foundry上のHaiku 5.5が/modelから選択できるようになった。VS Codeの新UIには提案フォローアップタスク、チャット内検索、セッション名変更、MCP入力フォームなどが追加された。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -119,35 +146,17 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/30</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">VS Codeにマージコンフリクト解消のショートカットが追加</a></h3>
-          <p>v2.1.331で、コンフリクトのあるファイルのエディタタイトルやMerge Changesグループに「Resolve Merge Conflicts」ボタンが表示されるようになった。クリックするとそのファイルのコンフリクト解消をClaude Codeに直接依頼できる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Havoptic (Claude Code changelog)</span>
-            <time>2026/11/30</time>
-          </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.332" target="_blank" rel="noopener noreferrer">Code Modeがworktree変更の破棄前に確認、Artifactも重複作成せず更新</a></h3>
-          <p>v2.1.332で、Code Modeはgit worktreeの変更を破棄する操作の前に確認を求めるようになり、Artifactを公開する際も既存ファイルを読んでから重複作成せず更新するようになった。スクリプトの自動実行中に未保存の変更が消えたり、同じArtifactが複製されたりする事故を防げる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Havoptic (Claude Code changelog)</span>
-            <time>2026/11/30</time>
-          </div>
           <h3><a href="https://www.havoptic.com/r/claude-code-2.1.332" target="_blank" rel="noopener noreferrer">クラウド経由のSonnet 5/5.5セッションが既定でAuto Mode起動に</a></h3>
           <p>v2.1.332で、Bedrock Mantle・Agent Platform・FoundryでSonnet 5または5.5に切り替えたターミナル/VS Codeセッションは、モード未設定の場合に既定でAuto Modeとして起動するようになった。元の挙動を維持したい場合はdisableAutoModeを設定しておく必要がある。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code Changelog (GitHub)</span>
+            <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/30</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21332" target="_blank" rel="noopener noreferrer">MCPサーバーが独自スキルを配布可能に(beta)</a></h3>
-          <p>v2.1.332で、MCPサーバー自身がスキルを同梱して配布できるbeta機能が追加された。/メニューには「サーバー名:スキル名」の形式で表示され、通常のスキルと区別しつつ併用できる。MCPサーバーを一つ導入するだけで、専用ツールとその使い方の説明(スキル)がセットで手に入るようになる。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">claude doctorにAPI接続確認セクションが追加</a></h3>
+          <p>v2.1.331で、claude doctorコマンドがAPIに到達できるかどうかをHTTPステータスやエラー内容とともに報告する新セクションを表示するようになった。ネットワークやプロキシ経由の接続トラブルを疑ったときに、まず確認すべき場所が一つ増える。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -164,8 +173,8 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/30</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">VS Codeノートブックのセルをワンクリックでチャットに追加</a></h3>
-          <p>v2.1.331で、ノートブックのセルメニューに「Add Cell to Chat」が追加され、出力やエラーを含むセルをそのままチャットへ添付できるようになった。Jupyter Notebookでのデバッグ依頼が、セル内容をコピペせずに済む分スムーズになる。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.332" target="_blank" rel="noopener noreferrer">Code Modeがworktree変更の破棄前に確認、Artifactも重複作成せず更新</a></h3>
+          <p>v2.1.332で、Code Modeはgit worktreeの変更を破棄する操作の前に確認を求めるようになり、Artifactを公開する際も既存ファイルを読んでから重複作成せず更新するようになった。スクリプトの自動実行中に未保存の変更が消えたり、同じArtifactが複製されたりする事故を防げる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -173,8 +182,8 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/30</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">VS Codeの「Fix with Claude Code」でエラーをワンクリック相談</a></h3>
-          <p>v2.1.331のVS Code拡張に、エラー・警告・失敗したテストに対するクイックフィックス「Fix with Claude Code」が追加された。該当箇所の情報がそのままチャット欄に投げ込まれるため、エラーメッセージをコピペして説明する手間が省ける。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.332" target="_blank" rel="noopener noreferrer">音声入力(tap-mode)のタイムアウトが60秒/10分に延長</a></h3>
+          <p>v2.1.332で、tap-modeの音声入力が自動停止するまでの時間が、無音15秒→60秒、合計上限2分→10分へと延長された。考えながら話しても途中で入力が打ち切られにくくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -184,6 +193,15 @@
           </div>
           <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">管理対象プラグインマーケットプレイスが11/30から自動更新に</a></h3>
           <p>v2.1.331の告知通り、2026年11月30日以降、管理設定(managed settings)のextraKnownMarketplacesに登録したプラグインマーケットプレイスは既定で自動更新されるようになる。社内/サードパーティのマーケットプレイスを意図せず自動更新させたくない場合は、該当エントリに&quot;autoUpdate&quot;: falseを設定しておく必要がある。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code Changelog (GitHub)</span>
+            <time>2026/11/30</time>
+          </div>
+          <h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21332" target="_blank" rel="noopener noreferrer">MCPサーバーが独自スキルを配布可能に(beta)</a></h3>
+          <p>v2.1.332で、MCPサーバー自身がスキルを同梱して配布できるbeta機能が追加された。/メニューには「サーバー名:スキル名」の形式で表示され、通常のスキルと区別しつつ併用できる。MCPサーバーを一つ導入するだけで、専用ツールとその使い方の説明(スキル)がセットで手に入るようになる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -209,8 +227,8 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/30</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.332" target="_blank" rel="noopener noreferrer">音声入力(tap-mode)のタイムアウトが60秒/10分に延長</a></h3>
-          <p>v2.1.332で、tap-modeの音声入力が自動停止するまでの時間が、無音15秒→60秒、合計上限2分→10分へと延長された。考えながら話しても途中で入力が打ち切られにくくなる。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">VS Codeの「Fix with Claude Code」でエラーをワンクリック相談</a></h3>
+          <p>v2.1.331のVS Code拡張に、エラー・警告・失敗したテストに対するクイックフィックス「Fix with Claude Code」が追加された。該当箇所の情報がそのままチャット欄に投げ込まれるため、エラーメッセージをコピペして説明する手間が省ける。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -218,35 +236,17 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/30</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">claude doctorにAPI接続確認セクションが追加</a></h3>
-          <p>v2.1.331で、claude doctorコマンドがAPIに到達できるかどうかをHTTPステータスやエラー内容とともに報告する新セクションを表示するようになった。ネットワークやプロキシ経由の接続トラブルを疑ったときに、まず確認すべき場所が一つ増える。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">VS Codeノートブックのセルをワンクリックでチャットに追加</a></h3>
+          <p>v2.1.331で、ノートブックのセルメニューに「Add Cell to Chat」が追加され、出力やエラーを含むセルをそのままチャットへ添付できるようになった。Jupyter Notebookでのデバッグ依頼が、セル内容をコピペせずに済む分スムーズになる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
             <span class="src">Havoptic (Claude Code changelog)</span>
-            <time>2026/11/23</time>
+            <time>2026/11/30</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.329" target="_blank" rel="noopener noreferrer">信頼確認ダイアログがフックの宣言元を警告表示</a></h3>
-          <p>v2.1.329(11/19)で、新しいディレクトリを信頼するかどうかの確認ダイアログに、そのフォルダのhooksがどこで宣言されているかを示す警告が追加された。外部から渡されたリポジトリに仕込まれた不審なフックに気付きやすくなる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Havoptic (Claude Code changelog)</span>
-            <time>2026/11/23</time>
-          </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.329" target="_blank" rel="noopener noreferrer">/tasksが定期タスク・loop・forkも一覧表示するように</a></h3>
-          <p>v2.1.329(11/19)で、/tasksコマンドがこのセッションの定期タスク・/loopの次回実行・ゴール・会話内のforkまで一覧表示するようになった。xキーで確認の上いずれかを停止できるほか、ヘッダーとフッターの実行中カウントもシェル・モニター・MCP呼び出し・エージェント・ワークフロー・定期タスクを合算した1つの数字にまとめられた。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Havoptic (Claude Code changelog)</span>
-            <time>2026/11/23</time>
-          </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.330" target="_blank" rel="noopener noreferrer">ルート直下等へのrmコマンドに承認が必須化</a></h3>
-          <p>v2.1.330(11/20)で、ルートディレクトリやホーム、トップレベルフォルダ、作業フォルダを対象にしたrmコマンドの実行に承認が必須になった。無人実行で承認者がいない場合は拒否されるため、自動化中の誤削除事故を防ぎやすくなる。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.331" target="_blank" rel="noopener noreferrer">VS Codeにマージコンフリクト解消のショートカットが追加</a></h3>
+          <p>v2.1.331で、コンフリクトのあるファイルのエディタタイトルやMerge Changesグループに「Resolve Merge Conflicts」ボタンが表示されるようになった。クリックするとそのファイルのコンフリクト解消をClaude Codeに直接依頼できる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -263,8 +263,17 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/23</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.330" target="_blank" rel="noopener noreferrer">定期タスク/loopの実行期間が最大30日に延長</a></h3>
-          <p>v2.1.330(11/20)で、繰り返し実行される定期タスク(Routines)と/loopの最大実行期間が7日から30日に延長された。ただしこのリリース以前に作成済みのタスクは引き続き7日で終了するため、長期運用したい場合は再作成が必要になる。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.329" target="_blank" rel="noopener noreferrer">/code-reviewが対象未指定時にブランチ全体をレビュー</a></h3>
+          <p>v2.1.329(11/19)で、対象を指定せずに/code-reviewを実行した場合、多くのモデルでデフォルトブランチとの差分全体をレビューするようになった(複数コミットのブランチで差分を見失う不具合も修正)。また/code-review &lt;PR番号&gt; --fixやPR URLでgh pr diffが失敗・拒否された場合は、レビューを中断して黙って誤った対象をレビューしないよう修正された。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Havoptic (Claude Code changelog)</span>
+            <time>2026/11/23</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.330" target="_blank" rel="noopener noreferrer">easelでMCP結果等をチャート化するmodが標準搭載</a></h3>
+          <p>v2.1.330(11/20)で、求められた時やMCPの集計結果に対して自動でチャートを描く組み込みmod「easel」が追加された。Pro/MaxおよびTeam/Enterprise(環境により)のmacOS/Linuxで動作し、自動チャート表示は/configでオフにできる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -274,15 +283,6 @@
           </div>
           <h3><a href="https://www.havoptic.com/r/claude-code-2.1.327" target="_blank" rel="noopener noreferrer">ExitWorktreeが未保存の変更があるworktree削除前に確認</a></h3>
           <p>v2.1.327(11/17)で、ExitWorktreeツールが、コミットされていない変更が残っている可能性のあるworktreeを削除する前に確認を求めるよう変更された。don&#x27;t-askモードや承認者がいない場合は削除自体が拒否されるため、並列作業中の変更を誤って失うリスクが減る(allowルール・auto mode・bypass permissionsモードでは従来通り許可可能)。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Havoptic (Claude Code changelog)</span>
-            <time>2026/11/23</time>
-          </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.329" target="_blank" rel="noopener noreferrer">/code-reviewが対象未指定時にブランチ全体をレビュー</a></h3>
-          <p>v2.1.329(11/19)で、対象を指定せずに/code-reviewを実行した場合、多くのモデルでデフォルトブランチとの差分全体をレビューするようになった(複数コミットのブランチで差分を見失う不具合も修正)。また/code-review &lt;PR番号&gt; --fixやPR URLでgh pr diffが失敗・拒否された場合は、レビューを中断して黙って誤った対象をレビューしないよう修正された。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -308,6 +308,15 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/23</time>
           </div>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.330" target="_blank" rel="noopener noreferrer">ルート直下等へのrmコマンドに承認が必須化</a></h3>
+          <p>v2.1.330(11/20)で、ルートディレクトリやホーム、トップレベルフォルダ、作業フォルダを対象にしたrmコマンドの実行に承認が必須になった。無人実行で承認者がいない場合は拒否されるため、自動化中の誤削除事故を防ぎやすくなる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Havoptic (Claude Code changelog)</span>
+            <time>2026/11/23</time>
+          </div>
           <h3><a href="https://www.havoptic.com/r/claude-code-2.1.328" target="_blank" rel="noopener noreferrer">セルフホストランナーのgh apiが既定で無効に変更</a></h3>
           <p>v2.1.328(11/18)で、GitHubツールを名前で個別に制限する設定を使っている場合、組み込みのgh apiコマンドが既定でオフになった。使いたい場合は--use-anthropic-gh trueを明示的に指定する必要がある。あわせて--repository-folderでcapacity 1実行時のリポジトリ用フォルダ名を指定できるようになった。</p>
         </article>
@@ -317,17 +326,44 @@
             <span class="src">Havoptic (Claude Code changelog)</span>
             <time>2026/11/23</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.330" target="_blank" rel="noopener noreferrer">easelでMCP結果等をチャート化するmodが標準搭載</a></h3>
-          <p>v2.1.330(11/20)で、求められた時やMCPの集計結果に対して自動でチャートを描く組み込みmod「easel」が追加された。Pro/MaxおよびTeam/Enterprise(環境により)のmacOS/Linuxで動作し、自動チャート表示は/configでオフにできる。</p>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.330" target="_blank" rel="noopener noreferrer">定期タスク/loopの実行期間が最大30日に延長</a></h3>
+          <p>v2.1.330(11/20)で、繰り返し実行される定期タスク(Routines)と/loopの最大実行期間が7日から30日に延長された。ただしこのリリース以前に作成済みのタスクは引き続き7日で終了するため、長期運用したい場合は再作成が必要になる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">havoptic.com</span>
+            <span class="src">Havoptic (Claude Code changelog)</span>
+            <time>2026/11/23</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.329" target="_blank" rel="noopener noreferrer">/tasksが定期タスク・loop・forkも一覧表示するように</a></h3>
+          <p>v2.1.329(11/19)で、/tasksコマンドがこのセッションの定期タスク・/loopの次回実行・ゴール・会話内のforkまで一覧表示するようになった。xキーで確認の上いずれかを停止できるほか、ヘッダーとフッターの実行中カウントもシェル・モニター・MCP呼び出し・エージェント・ワークフロー・定期タスクを合算した1つの数字にまとめられた。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Havoptic (Claude Code changelog)</span>
+            <time>2026/11/23</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/claude-code-2.1.329" target="_blank" rel="noopener noreferrer">信頼確認ダイアログがフックの宣言元を警告表示</a></h3>
+          <p>v2.1.329(11/19)で、新しいディレクトリを信頼するかどうかの確認ダイアログに、そのフォルダのhooksがどこで宣言されているかを示す警告が追加された。外部から渡されたリポジトリに仕込まれた不審なフックに気付きやすくなる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
             <time>2026/11/16</time>
           </div>
-          <h3><a href="https://www.havoptic.com/releases/claude-code/2026/11" target="_blank" rel="noopener noreferrer">スケジュールタスク/loopでallowed-tools付きスキル実行時に確認が入るように</a></h3>
-          <p>v2.1.325から、スケジュールタスク(Routines)や/loopがallowed-toolsやhooksを宣言したスキルを実行しようとすると、無人実行中でも確認を求められるようになった。確認なしで動かし続けるには、permissions.allowにSkill(name)を追加してそのスキルを明示的に許可しておく必要がある。定期実行ルーティンでスキルを使っている場合は設定を見直したい。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">LLMゲートウェイ経由のAuto Modeがサーバー判定不可で拒否に変更</a></h3>
+          <p>v2.1.319で、テレメトリや機能フラグが無効な環境(LLMゲートウェイの裏など)でAuto Modeがサーバー側の分類器に照会できない場合、これまでは組み込みの分類器にフォールバックしていたが、今後は確認または拒否されるようになった。元の挙動を維持するにはCLAUDE_CODE_AUTO_MODE_SERVER=0を設定する(Bedrock/Vertex/Foundryは対象外)。Auto Modeをゲートウェイ経由で使っている場合は挙動の変化に注意。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Anthropic Blog</span>
+            <time>2026/11/16</time>
+          </div>
+          <h3><a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/" target="_blank" rel="noopener noreferrer">共有DBの『claim方式』タスクキューで大規模マルチエージェントを調整</a></h3>
+          <p>Anthropicが公開した、Fable 5.2でリードエージェント1体+ヘルパー999体を28.7時間動かしてFermatの最終定理のLean証明を再現した事例では、エージェント間のチャットを一切使わず、共有Postgresの『未割当タスクを最初に掴んだエージェントがそのタスクの担当になる』方式のテーブルだけで調整していた。自分のサブエージェント構成でも、チャットの代わりに共有ファイルやDBのタスクテーブルを『唯一の正』として使い、担当者なしのタスクをUPDATE ... WHERE status=&#x27;open&#x27; LIMIT 1のようなクエリで原子的に奪い合わせると、重複作業を防ぎやすい。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -341,11 +377,47 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Developers Digest</span>
+            <time>2026/11/16</time>
+          </div>
+          <h3><a href="https://www.developersdigest.tech/blog/claude-code-deny-instead-of-prompting-2026" target="_blank" rel="noopener noreferrer">denyInsteadOfPromptingで無人実行時の権限待ちを解消</a></h3>
+          <p>v2.1.319で追加されたpermissions.denyInsteadOfPromptingをsettings.jsonで有効にすると、本来なら確認プロンプトで止まるツール呼び出しが自動的に拒否され、ターンが止まらずに続行する。許可は一切与えず拒否のみを行う設定なので、必要なコマンドは別途allowルールに登録しておく必要がある。スケジュールタスクやバックグラウンドのサブエージェント・チームメイトなど、承認者がいない無人実行に向く。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">labmemo.com</span>
+            <time>2026/11/16</time>
+          </div>
+          <h3><a href="https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/" target="_blank" rel="noopener noreferrer">Claude Fable 5.2が既定のFableモデルに</a></h3>
+          <p>11月9日発表のClaude Fable 5.2(コンテキスト100万トークン、価格は5.1比で入出力ともに約20%安い)が、v2.1.321でClaude Codeの既定Fableモデルになった。Pro/Maxでは即時切替、Team/Enterpriseは組織の許可後に切替。以前のFable 5.1を使い続けたい場合は/model claude-fable-5-1で戻せる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/11/16</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/loopが再スケジュールなしで終了する挙動に変更</a></h3>
+          <p>v2.1.319から、自分でペースを決めて繰り返す/loopは、1ターンが『次を予約せず』に終わるとそこでループ自体が終了するようになった。以前のように毎ターン必ず次を予約し続けたい場合はCLAUDE_CODE_LOOP_KEEPALIVE=1を設定すると元の挙動に戻せる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Claude Code公式changelog</span>
             <time>2026/11/16</time>
           </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">長時間のMCPタスクが自動でバックグラウンド化</a></h3>
           <p>v2.1.319から、時間のかかるMCPタスクの呼び出しは自動的にバックグラウンドに回され、完了するとClaudeに通知が入るようになった。これまでのように呼び出しが完了するまで応答をブロックされずに他の作業を並行して進められる。元の『完了まで待つ』挙動に戻すにはCLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUNDを設定する。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">PyPI Blog</span>
+            <time>2026/11/16</time>
+          </div>
+          <h3><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/" target="_blank" rel="noopener noreferrer">MCPサーバー導入前にPyPIのSecurityタブで出自を確認</a></h3>
+          <p>PyPIが11月6日に追加したSecurityタブでは、各配布ファイルを公開したGitHub Actionsワークフローと元のソースコミットを確認できる。MCPサーバーやその依存パッケージをpip経由で導入する前にこのタブを見て、出自(provenance)の有無や警告の表示をチェックしておくと、サプライチェーンリスクを減らせる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -368,38 +440,11 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Anthropic Blog</span>
+            <span class="src">havoptic.com</span>
             <time>2026/11/16</time>
           </div>
-          <h3><a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/" target="_blank" rel="noopener noreferrer">共有DBの『claim方式』タスクキューで大規模マルチエージェントを調整</a></h3>
-          <p>Anthropicが公開した、Fable 5.2でリードエージェント1体+ヘルパー999体を28.7時間動かしてFermatの最終定理のLean証明を再現した事例では、エージェント間のチャットを一切使わず、共有Postgresの『未割当タスクを最初に掴んだエージェントがそのタスクの担当になる』方式のテーブルだけで調整していた。自分のサブエージェント構成でも、チャットの代わりに共有ファイルやDBのタスクテーブルを『唯一の正』として使い、担当者なしのタスクをUPDATE ... WHERE status=&#x27;open&#x27; LIMIT 1のようなクエリで原子的に奪い合わせると、重複作業を防ぎやすい。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">labmemo.com</span>
-            <time>2026/11/16</time>
-          </div>
-          <h3><a href="https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/" target="_blank" rel="noopener noreferrer">Claude Fable 5.2が既定のFableモデルに</a></h3>
-          <p>11月9日発表のClaude Fable 5.2(コンテキスト100万トークン、価格は5.1比で入出力ともに約20%安い)が、v2.1.321でClaude Codeの既定Fableモデルになった。Pro/Maxでは即時切替、Team/Enterpriseは組織の許可後に切替。以前のFable 5.1を使い続けたい場合は/model claude-fable-5-1で戻せる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Developers Digest</span>
-            <time>2026/11/16</time>
-          </div>
-          <h3><a href="https://www.developersdigest.tech/blog/claude-code-deny-instead-of-prompting-2026" target="_blank" rel="noopener noreferrer">denyInsteadOfPromptingで無人実行時の権限待ちを解消</a></h3>
-          <p>v2.1.319で追加されたpermissions.denyInsteadOfPromptingをsettings.jsonで有効にすると、本来なら確認プロンプトで止まるツール呼び出しが自動的に拒否され、ターンが止まらずに続行する。許可は一切与えず拒否のみを行う設定なので、必要なコマンドは別途allowルールに登録しておく必要がある。スケジュールタスクやバックグラウンドのサブエージェント・チームメイトなど、承認者がいない無人実行に向く。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/11/16</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/loopが再スケジュールなしで終了する挙動に変更</a></h3>
-          <p>v2.1.319から、自分でペースを決めて繰り返す/loopは、1ターンが『次を予約せず』に終わるとそこでループ自体が終了するようになった。以前のように毎ターン必ず次を予約し続けたい場合はCLAUDE_CODE_LOOP_KEEPALIVE=1を設定すると元の挙動に戻せる。</p>
+          <h3><a href="https://www.havoptic.com/releases/claude-code/2026/11" target="_blank" rel="noopener noreferrer">スケジュールタスク/loopでallowed-tools付きスキル実行時に確認が入るように</a></h3>
+          <p>v2.1.325から、スケジュールタスク(Routines)や/loopがallowed-toolsやhooksを宣言したスキルを実行しようとすると、無人実行中でも確認を求められるようになった。確認なしで動かし続けるには、permissions.allowにSkill(name)を追加してそのスキルを明示的に許可しておく必要がある。定期実行ルーティンでスキルを使っている場合は設定を見直したい。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -413,15 +458,6 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/11/16</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">LLMゲートウェイ経由のAuto Modeがサーバー判定不可で拒否に変更</a></h3>
-          <p>v2.1.319で、テレメトリや機能フラグが無効な環境(LLMゲートウェイの裏など)でAuto Modeがサーバー側の分類器に照会できない場合、これまでは組み込みの分類器にフォールバックしていたが、今後は確認または拒否されるようになった。元の挙動を維持するにはCLAUDE_CODE_AUTO_MODE_SERVER=0を設定する(Bedrock/Vertex/Foundryは対象外)。Auto Modeをゲートウェイ経由で使っている場合は挙動の変化に注意。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
             <span class="src">labmemo.com</span>
             <time>2026/11/16</time>
           </div>
@@ -431,11 +467,11 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">PyPI Blog</span>
-            <time>2026/11/16</time>
+            <span class="src">Claude Code Changelog (GitHub Releases v2.1.318)</span>
+            <time>2026/11/9</time>
           </div>
-          <h3><a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/" target="_blank" rel="noopener noreferrer">MCPサーバー導入前にPyPIのSecurityタブで出自を確認</a></h3>
-          <p>PyPIが11月6日に追加したSecurityタブでは、各配布ファイルを公開したGitHub Actionsワークフローと元のソースコミットを確認できる。MCPサーバーやその依存パッケージをpip経由で導入する前にこのタブを見て、出自(provenance)の有無や警告の表示をチェックしておくと、サプライチェーンリスクを減らせる。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">claude auth statusにログイン期限表示</a></h3>
+          <p>v2.1.318で`claude auth status`や`claude -p`のJSON出力に、保存されたclaude.aiログインの失効日時(loginExpiresAt/credential_expires_at)が追加された。失効10日前からは`claude -p`のテキスト出力にも警告が出るため、ヘッドレス実行中に突然ログイン切れで止まる事故を事前に察知できる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -443,8 +479,17 @@
             <span class="src">Claude Code Changelog (GitHub Releases v2.1.318)</span>
             <time>2026/11/9</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">modのmodel.forkにeffortオプション追加</a></h3>
-          <p>v2.1.318で、mod機能が使う$.model.forkにeffortパラメータが追加され、セッション全体のeffortレベルに関わらずちょっとした下請けタスクを常にlow effortで実行できるようになった。結果にはどのeffortで実行されたかも返るため、重い処理の最中に安く済ませたい軽量チェックをmodに組み込みやすくなる。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">バックグラウンドのシェルは3分でキャッシュ保護</a></h3>
+          <p>v2.1.318で、バックグラウンド実行されたサブエージェントが動かすシェルコマンドが、全プロバイダーで3分経過すると自動的にバックグラウンド化される挙動に変更された。長時間コマンドの実行待ちでプロンプトキャッシュが切れてしまい、再処理コストが跳ね上がる事態を防げる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code Changelog (GitHub Releases v2.1.317)</span>
+            <time>2026/11/9</time>
+          </div>
+          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.317" target="_blank" rel="noopener noreferrer">メールアドレス送信前に確認を求める機能</a></h3>
+          <p>v2.1.317で、WebツールやShellツールの呼び出しがユーザーのアカウントメールアドレスをネットワーク越しに送信しようとする場合、実行前に確認を求めるチェックが追加された。外部サービスへ意図せずメールアドレスが渡ってしまう事故を防げる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -454,15 +499,6 @@
           </div>
           <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">IDEターミナル起動時の拡張機能自動更新が停止</a></h3>
           <p>v2.1.318から、IDEの内蔵ターミナルでClaude Codeを起動した場合に拡張機能の自動インストール・更新を行わなくなった。拡張機能を導入・更新したい場合は外部ターミナルから`/ide`コマンドを実行するか、エディタ側の拡張機能ビューから手動で操作する必要がある。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code Changelog (GitHub Releases v2.1.317)</span>
-            <time>2026/11/9</time>
-          </div>
-          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.317" target="_blank" rel="noopener noreferrer">Agent SDKフックに失敗時ブロックオプション</a></h3>
-          <p>v2.1.317で、Agent SDKのフックコールバックにonFailure:&quot;block&quot;を指定できるようになった。コールバック自体がエラーで失敗した場合に処理を素通りさせるのではなく、対象のアクションを確実にブロックできる。Claude Code本体のフックにある同名オプション(v2.1.295)のSDK版。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -479,17 +515,8 @@
             <span class="src">Claude Code Changelog (GitHub Releases v2.1.318)</span>
             <time>2026/11/9</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">バックグラウンドのシェルは3分でキャッシュ保護</a></h3>
-          <p>v2.1.318で、バックグラウンド実行されたサブエージェントが動かすシェルコマンドが、全プロバイダーで3分経過すると自動的にバックグラウンド化される挙動に変更された。長時間コマンドの実行待ちでプロンプトキャッシュが切れてしまい、再処理コストが跳ね上がる事態を防げる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code Changelog (GitHub Releases v2.1.318)</span>
-            <time>2026/11/9</time>
-          </div>
-          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">claude auth statusにログイン期限表示</a></h3>
-          <p>v2.1.318で`claude auth status`や`claude -p`のJSON出力に、保存されたclaude.aiログインの失効日時(loginExpiresAt/credential_expires_at)が追加された。失効10日前からは`claude -p`のテキスト出力にも警告が出るため、ヘッドレス実行中に突然ログイン切れで止まる事故を事前に察知できる。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" target="_blank" rel="noopener noreferrer">modのmodel.forkにeffortオプション追加</a></h3>
+          <p>v2.1.318で、mod機能が使う$.model.forkにeffortパラメータが追加され、セッション全体のeffortレベルに関わらずちょっとした下請けタスクを常にlow effortで実行できるようになった。結果にはどのeffortで実行されたかも返るため、重い処理の最中に安く済ませたい軽量チェックをmodに組み込みやすくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -506,8 +533,8 @@
             <span class="src">Claude Code Changelog (GitHub Releases v2.1.317)</span>
             <time>2026/11/9</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.317" target="_blank" rel="noopener noreferrer">メールアドレス送信前に確認を求める機能</a></h3>
-          <p>v2.1.317で、WebツールやShellツールの呼び出しがユーザーのアカウントメールアドレスをネットワーク越しに送信しようとする場合、実行前に確認を求めるチェックが追加された。外部サービスへ意図せずメールアドレスが渡ってしまう事故を防げる。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.317" target="_blank" rel="noopener noreferrer">/scheduleが想定外のコネクタ追加を警告</a></h3>
+          <p>v2.1.317で、クラウドの定期タスク(Routines/scheduled tasks)を新規作成した際、ユーザーが明示的に要求していないコネクタが自動的に付与されていた場合、/scheduleがその旨と削除方法を警告するようになった。意図しないデータアクセス権限の付与に気付きやすくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -515,17 +542,8 @@
             <span class="src">Claude Code Changelog (GitHub Releases v2.1.317)</span>
             <time>2026/11/9</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.317" target="_blank" rel="noopener noreferrer">/scheduleが想定外のコネクタ追加を警告</a></h3>
-          <p>v2.1.317で、クラウドの定期タスク(Routines/scheduled tasks)を新規作成した際、ユーザーが明示的に要求していないコネクタが自動的に付与されていた場合、/scheduleがその旨と削除方法を警告するようになった。意図しないデータアクセス権限の付与に気付きやすくなる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">GitHub (grimmerk/memsaga) / Hacker News</span>
-            <time>2026/11/2</time>
-          </div>
-          <h3><a href="https://github.com/grimmerk/memsaga" target="_blank" rel="noopener noreferrer">memsaga:CLAUDE.md/メモリ/スキルをgitで管理・同期</a></h3>
-          <p>「memsaga」はCLAUDE.mdや自動メモリファイル、スキルの変更をセッションIDやタイトル付きでgitリポジトリにコミットし、差分プレビュー付きで復元したり複数端末間で同期したりできるツール。過去のセッション記録を再生して履歴を再構築する機能も備える。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.317" target="_blank" rel="noopener noreferrer">Agent SDKフックに失敗時ブロックオプション</a></h3>
+          <p>v2.1.317で、Agent SDKのフックコールバックにonFailure:&quot;block&quot;を指定できるようになった。コールバック自体がエラーで失敗した場合に処理を素通りさせるのではなく、対象のアクションを確実にブロックできる。Claude Code本体のフックにある同名オプション(v2.1.295)のSDK版。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -539,29 +557,29 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
+            <span class="src">Claude Code Changelog (GitHub)</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog.md" target="_blank" rel="noopener noreferrer">ultrathinkがxhigh effortに直結(主要モデル限定)</a></h3>
-          <p>v2.1.311(10/26)で、ターミナルでの「ultrathink」キーワードがOpus 5.5・Sonnet 5.5・Haiku 5.5・Fable 5.1上でそのターンをxhigh effortで実行するようになった。作業中に入力した場合は残りのターンのeffortを上げる効果もあり、対応モデルの場合のみ虹色表示される。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">書き込みを作業ディレクトリ外に拒否する設定</a></h3>
+          <p>v2.1.314(10/30)で追加されたpermissions.blockWritesOutsideWorkingDirectoriesを有効にすると、Write/Edit/NotebookEditがどの権限モードでも作業ディレクトリ外へのファイル書き込みを拒否するようになる。既存のblockReadsOutsideWorkingDirectoriesと組み合わせれば読み書き両方を作業ディレクトリ内に閉じ込められる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">nickyt.co(Hacker News経由)</span>
+            <span class="src">GitHub (jdbrewer/ccfleet) / Hacker News</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://www.nickyt.co/blog/how-i-used-claude-code-to-speed-up-my-shell-startup-by-95percent" target="_blank" rel="noopener noreferrer">性能改善は『計測→診断→遅延化→再計測』で依頼する</a></h3>
-          <p>シェル起動時間を95%短縮した実例で示された手法。まずClaudeに触らせる前に自分で複数回計測して基準値を取り、次にどの行がどれだけ重いかを具体的に診断させ、重い初期化処理は初回使用時まで遅延実行する関数に包ませ、安定した出力はソースが変わるまでキャッシュさせ、最後に数値で再計測して効果を検証させる。改善を『感覚』でなく毎回数値で確認させるのがポイント。</p>
+          <h3><a href="https://github.com/jdbrewer/ccfleet" target="_blank" rel="noopener noreferrer">ccfleet:複数のClaude Codeセッションをtmuxで一覧管理</a></h3>
+          <p>「ccfleet」はtmux上で複数のClaude Codeセッションをダッシュボード表示するツール。どのペインが返信待ちか、完了したか、作業中か(10分以上動きがなければアイドル扱い)、他セッションとファイル/ブランチが衝突していないかを一目で確認でき、1キーで該当ペインへジャンプできる。フックやデーモンは不要でClaude自身のセッションファイルとtmuxだけを読む。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Platform API Release Notes</span>
+            <span class="src">GitHub (adamkdean/claude-chalk) / Hacker News</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://platform.claude.com/docs/en/release-notes/api" target="_blank" rel="noopener noreferrer">Opus 4.8のFast modeが廃止予定に</a></h3>
-          <p>Claude Code / Claude Platform API共通の告知として、Claude Opus 4.8のFast modeが2026年10月30日付で非推奨となり、2026年11月30日に提供終了する予定。Fast modeを使っている場合はOpus 5.5への移行を早めに検討する必要がある。</p>
+          <h3><a href="https://github.com/adamkdean/claude-chalk" target="_blank" rel="noopener noreferrer">claude-chalk:ターミナル応答を色付けするmod</a></h3>
+          <p>「claude-chalk」はClaude Codeのmod機能を使い、Claudeの地の文の応答にchalk-template記法(例:{red Build failed})で色をつけさせ、別のフックで実際のターミナル色として描画するプラグイン。成功・失敗・警告などが視覚的に区別しやすくなり、コードブロックやヘッドレス実行(claude -p)には影響しない。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -575,29 +593,20 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code Changelog (GitHub)</span>
+            <span class="src">Claude Platform API Release Notes</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">サブエージェント既定effortを環境変数で指定</a></h3>
-          <p>v2.1.316(10/31)で追加された環境変数CLAUDE_CODE_SUBAGENT_EFFORTを設定すると、メインセッションのeffortレベルとは独立して、起動する全サブエージェントの既定effortレベルを一括指定できる。個々のAgent呼び出しごとのeffort指定や既存のmaxEffortLevelと組み合わせて使い分けられる。</p>
+          <h3><a href="https://platform.claude.com/docs/en/release-notes/api" target="_blank" rel="noopener noreferrer">APIの最大リクエストサイズが32MBから128MBに拡大</a></h3>
+          <p>10月28日、Claude Platform(第一パーティAPI)のMessages APIおよびToken Counting APIの最大リクエストサイズが32MBから128MBに引き上げられた。大きな添付ファイルや長大なプロンプトを送る用途で上限に引っかかりにくくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code Changelog (GitHub)</span>
+            <span class="src">GitHub (grimmerk/memsaga) / Hacker News</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">書き込みを作業ディレクトリ外に拒否する設定</a></h3>
-          <p>v2.1.314(10/30)で追加されたpermissions.blockWritesOutsideWorkingDirectoriesを有効にすると、Write/Edit/NotebookEditがどの権限モードでも作業ディレクトリ外へのファイル書き込みを拒否するようになる。既存のblockReadsOutsideWorkingDirectoriesと組み合わせれば読み書き両方を作業ディレクトリ内に閉じ込められる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">GitHub (adamkdean/claude-chalk) / Hacker News</span>
-            <time>2026/11/2</time>
-          </div>
-          <h3><a href="https://github.com/adamkdean/claude-chalk" target="_blank" rel="noopener noreferrer">claude-chalk:ターミナル応答を色付けするmod</a></h3>
-          <p>「claude-chalk」はClaude Codeのmod機能を使い、Claudeの地の文の応答にchalk-template記法(例:{red Build failed})で色をつけさせ、別のフックで実際のターミナル色として描画するプラグイン。成功・失敗・警告などが視覚的に区別しやすくなり、コードブロックやヘッドレス実行(claude -p)には影響しない。</p>
+          <h3><a href="https://github.com/grimmerk/memsaga" target="_blank" rel="noopener noreferrer">memsaga:CLAUDE.md/メモリ/スキルをgitで管理・同期</a></h3>
+          <p>「memsaga」はCLAUDE.mdや自動メモリファイル、スキルの変更をセッションIDやタイトル付きでgitリポジトリにコミットし、差分プレビュー付きで復元したり複数端末間で同期したりできるツール。過去のセッション記録を再生して履歴を再構築する機能も備える。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -620,11 +629,20 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">GitHub (jdbrewer/ccfleet) / Hacker News</span>
+            <span class="src">Claude Platform API Release Notes</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://github.com/jdbrewer/ccfleet" target="_blank" rel="noopener noreferrer">ccfleet:複数のClaude Codeセッションをtmuxで一覧管理</a></h3>
-          <p>「ccfleet」はtmux上で複数のClaude Codeセッションをダッシュボード表示するツール。どのペインが返信待ちか、完了したか、作業中か(10分以上動きがなければアイドル扱い)、他セッションとファイル/ブランチが衝突していないかを一目で確認でき、1キーで該当ペインへジャンプできる。フックやデーモンは不要でClaude自身のセッションファイルとtmuxだけを読む。</p>
+          <h3><a href="https://platform.claude.com/docs/en/release-notes/api" target="_blank" rel="noopener noreferrer">Opus 4.8のFast modeが廃止予定に</a></h3>
+          <p>Claude Code / Claude Platform API共通の告知として、Claude Opus 4.8のFast modeが2026年10月30日付で非推奨となり、2026年11月30日に提供終了する予定。Fast modeを使っている場合はOpus 5.5への移行を早めに検討する必要がある。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">nickyt.co(Hacker News経由)</span>
+            <time>2026/11/2</time>
+          </div>
+          <h3><a href="https://www.nickyt.co/blog/how-i-used-claude-code-to-speed-up-my-shell-startup-by-95percent" target="_blank" rel="noopener noreferrer">性能改善は『計測→診断→遅延化→再計測』で依頼する</a></h3>
+          <p>シェル起動時間を95%短縮した実例で示された手法。まずClaudeに触らせる前に自分で複数回計測して基準値を取り、次にどの行がどれだけ重いかを具体的に診断させ、重い初期化処理は初回使用時まで遅延実行する関数に包ませ、安定した出力はソースが変わるまでキャッシュさせ、最後に数値で再計測して効果を検証させる。改善を『感覚』でなく毎回数値で確認させるのがポイント。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -638,11 +656,20 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Platform API Release Notes</span>
+            <span class="src">Claude Code Changelog (GitHub)</span>
             <time>2026/11/2</time>
           </div>
-          <h3><a href="https://platform.claude.com/docs/en/release-notes/api" target="_blank" rel="noopener noreferrer">APIの最大リクエストサイズが32MBから128MBに拡大</a></h3>
-          <p>10月28日、Claude Platform(第一パーティAPI)のMessages APIおよびToken Counting APIの最大リクエストサイズが32MBから128MBに引き上げられた。大きな添付ファイルや長大なプロンプトを送る用途で上限に引っかかりにくくなる。</p>
+          <h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">サブエージェント既定effortを環境変数で指定</a></h3>
+          <p>v2.1.316(10/31)で追加された環境変数CLAUDE_CODE_SUBAGENT_EFFORTを設定すると、メインセッションのeffortレベルとは独立して、起動する全サブエージェントの既定effortレベルを一括指定できる。個々のAgent呼び出しごとのeffort指定や既存のmaxEffortLevelと組み合わせて使い分けられる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/11/2</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog.md" target="_blank" rel="noopener noreferrer">ultrathinkがxhigh effortに直結(主要モデル限定)</a></h3>
+          <p>v2.1.311(10/26)で、ターミナルでの「ultrathink」キーワードがOpus 5.5・Sonnet 5.5・Haiku 5.5・Fable 5.1上でそのターンをxhigh effortで実行するようになった。作業中に入力した場合は残りのターンのeffortを上げる効果もあり、対応モデルの場合のみ虹色表示される。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -659,17 +686,8 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/26</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">5時間枠の大半を使う会話再開時にPro/Maxへ警告</a></h3>
-          <p>v2.1.304(10/19)で、Pro/Maxプランで非アクティブだった会話を再開する際、それが5時間利用枠の大きな割合を消費しそうな場合に事前警告が出るようになった。意図せず利用枠を使い切ってしまう事態を防ぎやすくなる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/26</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">git worktree作成時の余計なfetchが解消され高速化</a></h3>
-          <p>v2.1.309(10/22)で、git worktreeを作成する際にオブジェクトを都度オンデマンドでfetchしてしまう挙動が修正され、worktreeの作成が速くなった。並列セッション用にworktreeを多用する運用で待ち時間が減る。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/auto-mode-setupでオートモード導入をガイド付きで設定</a></h3>
+          <p>v2.1.304(10/19)で/auto-mode-setupコマンドが追加され、Claudeが権限判断を代行する『オートモード』の有効化・設定をガイド付きで進められるようになった。初めて自動承認モードを試す際の設定ミスを減らせる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -679,33 +697,6 @@
           </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">bypassモードでもrm/rmdirは拒否され書き換え案を提示</a></h3>
           <p>v2.1.309(10/22)で、Desktop appとVS Code拡張において、権限確認をすべて素通りするbypassモードでもrm/rmdirコマンドは拒否されるようになり、代わりに安全な書き換え方法のヒントが提示される。自律実行中の誤削除事故を防ぎやすくなる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/26</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">再レビューで未解決の指摘が残るのにLGTMと出る不具合を修正</a></h3>
-          <p>v2.1.305(10/20)で、Code Reviewの再レビュー(re-review)がブロッキングな指摘が残っているにもかかわらずLGTM表示で開いてしまう不具合が修正された。マージ前の最終確認で見落としを防げる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/26</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/auto-mode-setupでオートモード導入をガイド付きで設定</a></h3>
-          <p>v2.1.304(10/19)で/auto-mode-setupコマンドが追加され、Claudeが権限判断を代行する『オートモード』の有効化・設定をガイド付きで進められるようになった。初めて自動承認モードを試す際の設定ミスを減らせる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式ドキュメント / changelog</span>
-            <time>2026/10/26</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/ultrareview" target="_blank" rel="noopener noreferrer">/code-review ultraでマージ前に深い検証をかける</a></h3>
-          <p>/code-review ultra(claude ultrareviewとも)は、クラウドサンドボックス上で複数のレビュアーエージェントを並行起動し、各指摘を独立して再現・検証してから返す深いコードレビュー機能。重要な変更をマージする前の最終チェックに向く一方、v2.1.309(10/22)からワークスペースの信頼(trust)設定が必須になった。Pro/Maxは3回まで無料、以降は使用クレジット課金(1回あたり概ね$5〜$25)。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -722,8 +713,35 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/26</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">sandbox.allowNestedUserNamespacesは保護を弱める設定、注意して使う</a></h3>
-          <p>v2.1.305(10/20)で追加されたLinuxサンドボックス向け設定sandbox.allowNestedUserNamespacesは、入れ子のユーザー名前空間を許可することで一部ツールの互換性を上げられるが、ファイル保護を弱める副作用があると公式changelogが明記している。必要なツールのために有効化する場合も、信頼できないコードには使わない方がよい。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">再レビューで未解決の指摘が残るのにLGTMと出る不具合を修正</a></h3>
+          <p>v2.1.305(10/20)で、Code Reviewの再レビュー(re-review)がブロッキングな指摘が残っているにもかかわらずLGTM表示で開いてしまう不具合が修正された。マージ前の最終確認で見落としを防げる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/26</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Code Reviewを組織内の全リポジトリに一括設定</a></h3>
+          <p>v2.1.304(10/19)で、GitHub organization内の全リポジトリをまとめてCode Review対象として追加できるオプションが追加された。リポジトリが多い組織で1つずつ有効化する手間を省ける。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/26</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">PRコメントの@claude review stopでレビューを中断</a></h3>
+          <p>v2.1.307(10/21)で、GitHub PR上のマネージドCode Reviewに対して@claude review stopとコメントするだけで進行中のレビューを止められるようになった。大きすぎるPRや誤って起動したレビューを、CLIに戻らずその場で止められる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式ドキュメント / changelog</span>
+            <time>2026/10/26</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/ultrareview" target="_blank" rel="noopener noreferrer">/code-review ultraでマージ前に深い検証をかける</a></h3>
+          <p>/code-review ultra(claude ultrareviewとも)は、クラウドサンドボックス上で複数のレビュアーエージェントを並行起動し、各指摘を独立して再現・検証してから返す深いコードレビュー機能。重要な変更をマージする前の最終チェックに向く一方、v2.1.309(10/22)からワークスペースの信頼(trust)設定が必須になった。Pro/Maxは3回まで無料、以降は使用クレジット課金(1回あたり概ね$5〜$25)。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -740,8 +758,8 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/26</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">PRコメントの@claude review stopでレビューを中断</a></h3>
-          <p>v2.1.307(10/21)で、GitHub PR上のマネージドCode Reviewに対して@claude review stopとコメントするだけで進行中のレビューを止められるようになった。大きすぎるPRや誤って起動したレビューを、CLIに戻らずその場で止められる。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">5時間枠の大半を使う会話再開時にPro/Maxへ警告</a></h3>
+          <p>v2.1.304(10/19)で、Pro/Maxプランで非アクティブだった会話を再開する際、それが5時間利用枠の大きな割合を消費しそうな場合に事前警告が出るようになった。意図せず利用枠を使い切ってしまう事態を防ぎやすくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -758,6 +776,15 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/26</time>
           </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">sandbox.allowNestedUserNamespacesは保護を弱める設定、注意して使う</a></h3>
+          <p>v2.1.305(10/20)で追加されたLinuxサンドボックス向け設定sandbox.allowNestedUserNamespacesは、入れ子のユーザー名前空間を許可することで一部ツールの互換性を上げられるが、ファイル保護を弱める副作用があると公式changelogが明記している。必要なツールのために有効化する場合も、信頼できないコードには使わない方がよい。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/26</time>
+          </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">sed -iが標準的なBashコマンドとして扱われるように</a></h3>
           <p>v2.1.309(10/22)で、sed -iによるファイル編集が通常のBashコマンドとして扱われるようになり、許可ルールの設定や承認フローが他の標準コマンドと同様に簡潔になった。ファイルをその場編集する軽量な自動化がしやすくなる。</p>
         </article>
@@ -767,17 +794,8 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/26</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Code Reviewを組織内の全リポジトリに一括設定</a></h3>
-          <p>v2.1.304(10/19)で、GitHub organization内の全リポジトリをまとめてCode Review対象として追加できるオプションが追加された。リポジトリが多い組織で1つずつ有効化する手間を省ける。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/19</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">MCPツール説明文の文字数上限が2倍に</a></h3>
-          <p>v2.1.296(10/9)で、MCPツールの説明文やサーバー指示文のデフォルト文字数上限が2,048文字から4,096文字に引き上げられた。複雑なMCPサーバーを自作している場合、詳細な説明を書いても切り捨てられにくくなった。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">git worktree作成時の余計なfetchが解消され高速化</a></h3>
+          <p>v2.1.309(10/22)で、git worktreeを作成する際にオブジェクトを都度オンデマンドでfetchしてしまう挙動が修正され、worktreeの作成が速くなった。並列セッション用にworktreeを多用する運用で待ち時間が減る。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -800,11 +818,65 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/19</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Forkサブエージェントがターミナル外でも既定で有効化</a></h3>
+          <p>v2.1.302(10/16)で、呼び出し元の会話をそのまま継承するForkサブエージェント(subagent_type: &quot;fork&quot;)が、ターミナル以外のクライアントでも既定で有効になった。不要な場合は環境変数CLAUDE_CODE_FORK_SUBAGENT=0で無効化できる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Classmethod (dev.classmethod.jp)</span>
             <time>2026/10/19</time>
           </div>
           <h3><a href="https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/" target="_blank" rel="noopener noreferrer">アイドル時自動要約(Idle Compaction)機能</a></h3>
           <p>v2.1.299(10/14)で追加。20万トークン超の会話を約54分放置すると、1時間で失効するプロンプトキャッシュが切れる直前に自動で要約され、再開時に会話全体を再処理せずに済む。細かい文脈が失われる可能性があるため、重要な指示や検証結果を多く含む作業ではsettings.jsonの&quot;idleCompaction&quot;: falseで無効化するか、CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS(下限10万)でしきい値を調整できる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">remio.ai</span>
+            <time>2026/10/19</time>
+          </div>
+          <h3><a href="https://www.remio.ai/pl/post/claude-code-idle-compaction-saves-cache-but-resumes-from-a-summary-pl" target="_blank" rel="noopener noreferrer">放置前にチェックポイントを残す運用Tips</a></h3>
+          <p>アイドル時自動要約の導入を受けて、離席前に目標・確定した結論・却下した方針・変更ファイル・テスト状況・次の一手をCLAUDE.mdやメモに書き残しておくと、要約後に細部が失われても作業を再開しやすい。タスクの区切りでは/compactと明示的な指示、/contextでコンテキスト内訳を確認するのも有効。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/19</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">MCPツール説明文の文字数上限が2倍に</a></h3>
+          <p>v2.1.296(10/9)で、MCPツールの説明文やサーバー指示文のデフォルト文字数上限が2,048文字から4,096文字に引き上げられた。複雑なMCPサーバーを自作している場合、詳細な説明を書いても切り捨てられにくくなった。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Classmethod (dev.classmethod.jp)</span>
+            <time>2026/10/19</time>
+          </div>
+          <h3><a href="https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/" target="_blank" rel="noopener noreferrer">MCP許可ルールが完全一致方式に変更(破壊的変更)</a></h3>
+          <p>v2.1.299から、mcp__aのような許可ルールはa__bのような類似名の別サーバーにマッチしなくなった。サブエージェントのtools:リストも同様にスコープされるため、ダブルアンダースコアを含むサーバー名を使っている場合は正規化されたフルネームで書き直す必要がある。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/19</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">コンテキストが狭いモデルへの切替時に要約を自動挿入</a></h3>
+          <p>v2.1.301(10/15)から、より小さいコンテキストウィンドウを持つモデルに切り替えた際、切替前にそれまでの会話を自動で要約してから渡すようになった。モデル切替直後にコンテキスト上限超過エラーで会話が破綻するのを防げる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/19</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">クラウドRoutineが起動しなかった理由をバナー表示</a></h3>
+          <p>v2.1.302(10/16)で、スケジュール実行されるクラウドRoutine(定期タスク)が前回実行されなかった場合、同時実行セッション数の上限に達したなどの理由をバナーで説明するようになった。定期調査ルーティンを複数走らせている場合、動かなかった原因の調査がしやすくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -827,15 +899,6 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">remio.ai</span>
-            <time>2026/10/19</time>
-          </div>
-          <h3><a href="https://www.remio.ai/pl/post/claude-code-idle-compaction-saves-cache-but-resumes-from-a-summary-pl" target="_blank" rel="noopener noreferrer">放置前にチェックポイントを残す運用Tips</a></h3>
-          <p>アイドル時自動要約の導入を受けて、離席前に目標・確定した結論・却下した方針・変更ファイル・テスト状況・次の一手をCLAUDE.mdやメモに書き残しておくと、要約後に細部が失われても作業を再開しやすい。タスクの区切りでは/compactと明示的な指示、/contextでコンテキスト内訳を確認するのも有効。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Classmethod (dev.classmethod.jp)</span>
             <time>2026/10/19</time>
           </div>
@@ -845,38 +908,11 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Classmethod (dev.classmethod.jp)</span>
-            <time>2026/10/19</time>
+            <span class="src">Claude公式サポート</span>
+            <time>2026/10/12</time>
           </div>
-          <h3><a href="https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/" target="_blank" rel="noopener noreferrer">MCP許可ルールが完全一致方式に変更(破壊的変更)</a></h3>
-          <p>v2.1.299から、mcp__aのような許可ルールはa__bのような類似名の別サーバーにマッチしなくなった。サブエージェントのtools:リストも同様にスコープされるため、ダブルアンダースコアを含むサーバー名を使っている場合は正規化されたフルネームで書き直す必要がある。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/19</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Forkサブエージェントがターミナル外でも既定で有効化</a></h3>
-          <p>v2.1.302(10/16)で、呼び出し元の会話をそのまま継承するForkサブエージェント(subagent_type: &quot;fork&quot;)が、ターミナル以外のクライアントでも既定で有効になった。不要な場合は環境変数CLAUDE_CODE_FORK_SUBAGENT=0で無効化できる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/19</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">クラウドRoutineが起動しなかった理由をバナー表示</a></h3>
-          <p>v2.1.302(10/16)で、スケジュール実行されるクラウドRoutine(定期タスク)が前回実行されなかった場合、同時実行セッション数の上限に達したなどの理由をバナーで説明するようになった。定期調査ルーティンを複数走らせている場合、動かなかった原因の調査がしやすくなる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/19</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">コンテキストが狭いモデルへの切替時に要約を自動挿入</a></h3>
-          <p>v2.1.301(10/15)から、より小さいコンテキストウィンドウを持つモデルに切り替えた際、切替前にそれまでの会話を自動で要約してから渡すようになった。モデル切替直後にコンテキスト上限超過エラーで会話が破綻するのを防げる。</p>
+          <h3><a href="https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan" target="_blank" rel="noopener noreferrer">Max/TeamプランにAgent SDK用の月次APIクレジットが付与</a></h3>
+          <p>2026年10月7日の公式サポート記事によると、Claude MaxおよびTeamプランには、Agent SDKやclaude -p、Claude API、Managed Agentsの利用に充てられる月次APIクレジットが新たに含まれるようになった。ただしこれらの利用はサブスクリプションの使用上限にも引き続きカウントされる点に注意。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -890,11 +926,74 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
+            <span class="src">GitHub (drkokorev/cockpit-for-claude)</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://github.com/drkokorev/cockpit-for-claude" target="_blank" rel="noopener noreferrer">Cockpit: セッション状況を一目で見られるmodパネル</a></h3>
+          <p>/plugin install cockpit@cockpit-for-claude で導入できる、mod機能を使ったライブパネル。コンテキスト残量・レート制限・コスト・サブエージェントの動き・変更ファイル・テスト結果を一画面に表示し、リスクの高いコマンド実行前には確認を求めるガードも備える。v2.1.287以降が必要。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/12</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">『You should know』モッドで見落とし検知</a></h3>
-          <p>v2.1.287(10/1)で追加されたビルトインモッド『You should know』は、裏側で別エージェントが作業を監視し、ユーザーやClaude自身が見落としそうな点をフラグしてくれる。/plugin enable cc-plugin-you-should-know@builtin で有効化できる(テレメトリ有効なfirst-partyセッション向け)。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/code-reviewの指摘件数をmax-findingsで調整</a></h3>
+          <p>v2.1.288(10/2)で /code-review に --max-findings &lt;n&gt;|all オプションが追加され、通常の上限より多く(またはallで無制限に)指摘を出させられるようになった。一度指定すると --max-findings default で戻すまで設定が引き継がれるため、大規模PRのレビュー時に指摘漏れを減らせる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">apidog Blog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://apidog.com/blog/claude-haiku-5-5-claude-code/" target="_blank" rel="noopener noreferrer">Haiku 5.5をサブエージェント専用モデルに</a></h3>
+          <p>10/7リリース(v2.1.293)のClaude Haiku 5.5は1Mコンテキストで価格は$0.10/$0.50(100Kトークンまで)と低コスト。.claude/agents/のagent定義でmodel: haikuを指定するか、settingsのenvでCLAUDE_CODE_SUBAGENT_MODEL=haiku・CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1を設定すれば、検索やテスト実行など軽い繰り返し作業をサブエージェントに安く任せられる。難しい判断はSonnet/Opusに残すのが推奨。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">フック失敗時も確実にブロックするonFailure:block</a></h3>
+          <p>v2.1.295(10/8)で、コマンド/HTTPフックに onFailure: &quot;block&quot; を設定できるようになった。フックがタイムアウトやエラーで失敗した場合に処理が素通りしてしまう事態を防ぎ、失敗時も対象のツール呼び出しを確実にブロックできる。セキュリティ目的のフックでは重要な設定。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">GameBusiness.jp</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://www.gamebusiness.jp/article/2026/10/03/28210.html" target="_blank" rel="noopener noreferrer">mod機能の具体例:Blast Radius・Token Weatherなど</a></h3>
+          <p>v2.1.287で追加されたmodはHooksと異なり画面描画やツール呼び出しの書き換えまで行えるJS/TS拡張。削除系コマンド実行前に影響ファイル一覧を表示する『Blast Radius』や、残りコンテキストを天気で表現する『Token Weather』など具体例が紹介されている。コードが書けないユーザーでもClaude自身に欲しいmodを説明して作らせられる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">ToolJunction Blog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://www.tooljunction.io/blog/claude-code-mods" target="_blank" rel="noopener noreferrer">自作modは読み取り専用から試し、plugin validateで検証</a></h3>
+          <p>modはサンドボックス化されず、ユーザー権限でファイル・環境変数・ネットワークにアクセスできてしまうため、まずブランチ名表示のような読み取り専用の小さなmodから試すのが安全とされる。claude plugin validate ./modディレクトリ で実行せずにイベント処理とAPI呼び出しを確認でき、claude --safe-modeで一時的に無効化もできる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">GitHub (alan890104/claude-code-paste-preview)</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://github.com/alan890104/claude-code-paste-preview" target="_blank" rel="noopener noreferrer">貼り付けた画像をその場で注釈・編集できるmod</a></h3>
+          <p>ターミナルに画像を貼り付けると通常は[Image #1]としか表示されないが、このmodはサムネイルを表示し、送信前にペンや矢印・テキストで画像に注釈を加えられるエディタを開く。GhosttyやkittyなどKitty Graphics Protocol対応ターミナルでサムネイル表示が可能。要Claude Code 2.1.291以降。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">claude plugin installに--marketplaceフラグ</a></h3>
+          <p>v2.1.292(10/6)で claude plugin install に --marketplace &lt;source&gt; フラグが追加され、同名プラグインが複数のマーケットプレイスに存在する場合でもインストール元を明示的に指定できるようになった。社内マーケットプレイスと公式マーケットプレイスを併用している場合に便利。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -908,11 +1007,38 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">スケジュール済みRoutineがArtifactを確認なしで公開可能に</a></h3>
+          <p>v2.1.292(10/6)で、スケジュール実行されるRoutine(定期タスク)がプライベートなArtifactを、ユーザーへの確認を求めずに公開できるようになった。無人実行中にダッシュボードやナレッジベースのArtifactを自動更新するワークフロー(本タスクのような定期調査ルーティン含む)が組みやすくなる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Sonnet 5.5のキャッシュ読み取り価格が半額に</a></h3>
+          <p>v2.1.296(10/9)で、Sonnet 5.5のプロンプトキャッシュ読み取り価格が100万トークンあたり$0.20から$0.10へ半額になった。長いCLAUDE.mdやシステムプロンプトを使うセッションほどキャッシュ再利用の恩恵が大きく、実質的なコスト削減につながる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Andrea Grandi Blog</span>
             <time>2026/10/12</time>
           </div>
           <h3><a href="https://www.andreagrandi.it/posts/claude-code-subagents-to-save-usage/" target="_blank" rel="noopener noreferrer">モデルを使い分けてPro枠を節約するサブエージェント構成</a></h3>
           <p>メインをOpus、下調べ役scoperをHaiku 5.5、実装役implementerをSonnet 5.5、コミット・PR作成役shipperをHaiku 5.5(low effort)に分けると、Claude Proの5時間枠内で作れるPR数が約10件から16件程度に増え、PRあたりコストも下がったという実践例。リスクの高い変更の時だけOpusのレビュアーサブエージェントを追加で呼ぶ。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/10/12</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サブエージェントのスキル事前読込は最大32個に制限</a></h3>
+          <p>v2.1.295(10/8)で、サブエージェントが事前に読み込むスキル数が最大32個に制限された。多数のスキルを持つ環境でサブエージェントのコンテキスト消費が意図せず膨らむのを防げる一方、重要なスキルが32個を超える場合は優先順位付けや不要スキルの無効化を見直す必要がある。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -947,107 +1073,8 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/10/12</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">フック失敗時も確実にブロックするonFailure:block</a></h3>
-          <p>v2.1.295(10/8)で、コマンド/HTTPフックに onFailure: &quot;block&quot; を設定できるようになった。フックがタイムアウトやエラーで失敗した場合に処理が素通りしてしまう事態を防ぎ、失敗時も対象のツール呼び出しを確実にブロックできる。セキュリティ目的のフックでは重要な設定。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">スケジュール済みRoutineがArtifactを確認なしで公開可能に</a></h3>
-          <p>v2.1.292(10/6)で、スケジュール実行されるRoutine(定期タスク)がプライベートなArtifactを、ユーザーへの確認を求めずに公開できるようになった。無人実行中にダッシュボードやナレッジベースのArtifactを自動更新するワークフロー(本タスクのような定期調査ルーティン含む)が組みやすくなる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">GameBusiness.jp</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://www.gamebusiness.jp/article/2026/10/03/28210.html" target="_blank" rel="noopener noreferrer">mod機能の具体例:Blast Radius・Token Weatherなど</a></h3>
-          <p>v2.1.287で追加されたmodはHooksと異なり画面描画やツール呼び出しの書き換えまで行えるJS/TS拡張。削除系コマンド実行前に影響ファイル一覧を表示する『Blast Radius』や、残りコンテキストを天気で表現する『Token Weather』など具体例が紹介されている。コードが書けないユーザーでもClaude自身に欲しいmodを説明して作らせられる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/code-reviewの指摘件数をmax-findingsで調整</a></h3>
-          <p>v2.1.288(10/2)で /code-review に --max-findings &lt;n&gt;|all オプションが追加され、通常の上限より多く(またはallで無制限に)指摘を出させられるようになった。一度指定すると --max-findings default で戻すまで設定が引き継がれるため、大規模PRのレビュー時に指摘漏れを減らせる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">GitHub (drkokorev/cockpit-for-claude)</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://github.com/drkokorev/cockpit-for-claude" target="_blank" rel="noopener noreferrer">Cockpit: セッション状況を一目で見られるmodパネル</a></h3>
-          <p>/plugin install cockpit@cockpit-for-claude で導入できる、mod機能を使ったライブパネル。コンテキスト残量・レート制限・コスト・サブエージェントの動き・変更ファイル・テスト結果を一画面に表示し、リスクの高いコマンド実行前には確認を求めるガードも備える。v2.1.287以降が必要。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">GitHub (alan890104/claude-code-paste-preview)</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://github.com/alan890104/claude-code-paste-preview" target="_blank" rel="noopener noreferrer">貼り付けた画像をその場で注釈・編集できるmod</a></h3>
-          <p>ターミナルに画像を貼り付けると通常は[Image #1]としか表示されないが、このmodはサムネイルを表示し、送信前にペンや矢印・テキストで画像に注釈を加えられるエディタを開く。GhosttyやkittyなどKitty Graphics Protocol対応ターミナルでサムネイル表示が可能。要Claude Code 2.1.291以降。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サブエージェントのスキル事前読込は最大32個に制限</a></h3>
-          <p>v2.1.295(10/8)で、サブエージェントが事前に読み込むスキル数が最大32個に制限された。多数のスキルを持つ環境でサブエージェントのコンテキスト消費が意図せず膨らむのを防げる一方、重要なスキルが32個を超える場合は優先順位付けや不要スキルの無効化を見直す必要がある。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">apidog Blog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://apidog.com/blog/claude-haiku-5-5-claude-code/" target="_blank" rel="noopener noreferrer">Haiku 5.5をサブエージェント専用モデルに</a></h3>
-          <p>10/7リリース(v2.1.293)のClaude Haiku 5.5は1Mコンテキストで価格は$0.10/$0.50(100Kトークンまで)と低コスト。.claude/agents/のagent定義でmodel: haikuを指定するか、settingsのenvでCLAUDE_CODE_SUBAGENT_MODEL=haiku・CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1を設定すれば、検索やテスト実行など軽い繰り返し作業をサブエージェントに安く任せられる。難しい判断はSonnet/Opusに残すのが推奨。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude公式サポート</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan" target="_blank" rel="noopener noreferrer">Max/TeamプランにAgent SDK用の月次APIクレジットが付与</a></h3>
-          <p>2026年10月7日の公式サポート記事によると、Claude MaxおよびTeamプランには、Agent SDKやclaude -p、Claude API、Managed Agentsの利用に充てられる月次APIクレジットが新たに含まれるようになった。ただしこれらの利用はサブスクリプションの使用上限にも引き続きカウントされる点に注意。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Sonnet 5.5のキャッシュ読み取り価格が半額に</a></h3>
-          <p>v2.1.296(10/9)で、Sonnet 5.5のプロンプトキャッシュ読み取り価格が100万トークンあたり$0.20から$0.10へ半額になった。長いCLAUDE.mdやシステムプロンプトを使うセッションほどキャッシュ再利用の恩恵が大きく、実質的なコスト削減につながる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">ToolJunction Blog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://www.tooljunction.io/blog/claude-code-mods" target="_blank" rel="noopener noreferrer">自作modは読み取り専用から試し、plugin validateで検証</a></h3>
-          <p>modはサンドボックス化されず、ユーザー権限でファイル・環境変数・ネットワークにアクセスできてしまうため、まずブランチ名表示のような読み取り専用の小さなmodから試すのが安全とされる。claude plugin validate ./modディレクトリ で実行せずにイベント処理とAPI呼び出しを確認でき、claude --safe-modeで一時的に無効化もできる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/10/12</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">claude plugin installに--marketplaceフラグ</a></h3>
-          <p>v2.1.292(10/6)で claude plugin install に --marketplace &lt;source&gt; フラグが追加され、同名プラグインが複数のマーケットプレイスに存在する場合でもインストール元を明示的に指定できるようになった。社内マーケットプレイスと公式マーケットプレイスを併用している場合に便利。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">『You should know』モッドで見落とし検知</a></h3>
+          <p>v2.1.287(10/1)で追加されたビルトインモッド『You should know』は、裏側で別エージェントが作業を監視し、ユーザーやClaude自身が見落としそうな点をフラグしてくれる。/plugin enable cc-plugin-you-should-know@builtin で有効化できる(テレメトリ有効なfirst-partyセッション向け)。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1057,87 +1084,6 @@
           </div>
           <h3>タスクの性質で『自動承認モード』と『同期監督』を使い分ける</h3>
           <p>周辺的な機能やプロトタイピングは自動承認モードで自律的に進めさせ、ビジネスロジックの中核部分は詳細な指示を与えながら同期的に監督する、と使い分けると精度とスピードを両立できる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Rubric Labs</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3><a href="https://rubric.im/tips/claude-code-focus-view-command" target="_blank" rel="noopener noreferrer">/focusコマンドでツール呼び出しの詳細を非表示に</a></h3>
-          <p>/focusを実行すると、プロンプト・1行の作業サマリー・最終応答だけを表示する集中ビューに切り替わり、長時間の自律作業中に流れる大量のツール呼び出しログを見ずに済む。v2.1.269からはスピナー表示の一部でこのコマンドを使う案内が出るようになり、改めて注目されている。もう一度実行すれば通常表示に戻せる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3>CLAUDE.mdに自分のペルソナと制約を書いておく</h3>
-          <p>「コーディング経験が少ないデザイナーなので、詳細な説明と小さく段階的な変更が必要」といった自己紹介をCLAUDE.mdに書いておくと、Claudeの応答の質が上がり非エンジニアでも扱いやすくなる。Anthropic社内のプロダクトデザインチームの実践例。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Workflowツールの同時実行エージェント数上限を拡張</a></h3>
-          <p>v2.1.269で追加された環境変数CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS(1〜256)を設定すると、Workflowツールで1回の実行あたり同時に動かせるエージェント数のデフォルト上限を引き上げられる。推論待ちがボトルネックになる大規模なファンアウト処理を高速化したい場合に使う。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">aiidelist.com</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3><a href="https://aiidelist.com/blog/claude-code-plugin-eval" target="_blank" rel="noopener noreferrer">claude plugin evalでプラグインの効果を定量評価</a></h3>
-          <p>v2.1.269で追加されたclaude plugin evalは、同じテストケースをプラグイン有効時と無効時の両方で実行しスコアを比較する『アブレーションテスト』方式で、プラグインが実際に生む改善分(delta)を測定できる。5〜10件程度の代表的なケースに『発火してはいけないケース』を1つ加え、複数回実行してブレの有無も確認するのが実践的な使い方とされる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3>機密データを扱うときはCLIではなくMCPサーバー経由にする</h3>
-          <p>BigQuery CLIのような汎用CLIを直接使わせるより、専用のMCPサーバーを介してアクセスさせる方が、Claude Codeがアクセスできる範囲をきめ細かく制御でき、ログ記録やプライバシー配慮が必要なデータの取り扱いに向く。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">シンボリックリンク越しのdeny回避を修正(v2.1.268)</a></h3>
-          <p>Claude Code v2.1.268で、パスがシンボリックリンク経由の実体パス(macOSの/etc,/tmp,/var、Linuxの/bin等)で渡された場合にdeny/askルールが効かない不具合と、env -Cやevalを含む一行コマンドでdenyルールの解析が漏れる不具合が修正された。あわせて/mcpやclaude mcp listがMCP設定の${VAR}プレースホルダーから解決したシークレットを表示してしまう漏洩も塞がれたため、機密ディレクトリをdenyルールで守っている場合は必ずアップデートして挙動を確認したい。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3>『スロットマシン』方式:時間を区切って自律作業→ダメなら最初からやり直す</h3>
-          <p>作業前の状態を保存し、Claudeに30分ほど自律的に作業させ、うまくいけば採用、うまくいかなければ手直しせず最初からやり直す。中途半端な結果を人力で直すより、やり直す方が成功率が高いことが多い。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/output-styleコマンドがヘッドレスでも使用可能に</a></h3>
-          <p>v2.1.269で/output-style [name]コマンドが、Remote Controlやクラウド・ヘッドレスセッションを含む全セッション種別で出力スタイル(Concise、Explanatory等)を一覧表示・切り替えできるように追加された。ターミナル以外の実行環境からでも応答のトーンや形式をコマンド一つで変えられる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
-            <time>2026/9/14</time>
-          </div>
-          <h3>繰り返すツール呼び出しのミスはCLAUDE.mdでピンポイント修正する</h3>
-          <p>「run pytestではなくpytestを直接実行する」「不要にcdしない」のように、Claudeが繰り返しがちな具体的なミスを名指しでCLAUDE.mdに書くと、一貫性が大きく改善する。Anthropic社内のRLエンジニアリングチームの実践例。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1154,8 +1100,8 @@
             <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
             <time>2026/9/14</time>
           </div>
-          <h3>繰り返す作業はカスタムスラッシュコマンド化する</h3>
-          <p>頻繁に行うワークフローをカスタムスラッシュコマンドにまとめておくと、毎回同じ説明を書かずに済み作業が高速化する。Anthropic社内ではセキュリティエンジニアリングチームが社内カスタムコマンドの半分を占めるほど活用している。</p>
+          <h3>CLAUDE.mdに自分のペルソナと制約を書いておく</h3>
+          <p>「コーディング経験が少ないデザイナーなので、詳細な説明と小さく段階的な変更が必要」といった自己紹介をCLAUDE.mdに書いておくと、Claudeの応答の質が上がり非エンジニアでも扱いやすくなる。Anthropic社内のプロダクトデザインチームの実践例。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1163,8 +1109,35 @@
             <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
             <time>2026/9/14</time>
           </div>
-          <h3>UIの要望はスクリーンショットや画像貼り付けで伝える</h3>
-          <p>作りたい画面のイメージをCommand+Vでスクリーンショットとして直接貼り付けると、テキストで説明するより早く正確に伝わる。モックアップ画像から動くプロトタイプをその場で生成させることもできる。</p>
+          <h3>繰り返すツール呼び出しのミスはCLAUDE.mdでピンポイント修正する</h3>
+          <p>「run pytestではなくpytestを直接実行する」「不要にcdしない」のように、Claudeが繰り返しがちな具体的なミスを名指しでCLAUDE.mdに書くと、一貫性が大きく改善する。Anthropic社内のRLエンジニアリングチームの実践例。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3>繰り返す作業はカスタムスラッシュコマンド化する</h3>
+          <p>頻繁に行うワークフローをカスタムスラッシュコマンドにまとめておくと、毎回同じ説明を書かずに済み作業が高速化する。Anthropic社内ではセキュリティエンジニアリングチームが社内カスタムコマンドの半分を占めるほど活用している。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Rubric Labs</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3><a href="https://rubric.im/tips/claude-code-focus-view-command" target="_blank" rel="noopener noreferrer">/focusコマンドでツール呼び出しの詳細を非表示に</a></h3>
+          <p>/focusを実行すると、プロンプト・1行の作業サマリー・最終応答だけを表示する集中ビューに切り替わり、長時間の自律作業中に流れる大量のツール呼び出しログを見ずに済む。v2.1.269からはスピナー表示の一部でこのコマンドを使う案内が出るようになり、改めて注目されている。もう一度実行すれば通常表示に戻せる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3>一発で完璧な答えを期待せず、反復するパートナーとして扱う</h3>
+          <p>Claudeにすぐ完璧な解決を求めるのではなく、少しずつやり取りしながら育てていく協力者として付き合うと結果が安定する。不慣れな領域のバグ調査でも、まず最小限の情報から始めてClaudeに案内してもらうとよい。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1181,8 +1154,26 @@
             <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
             <time>2026/9/14</time>
           </div>
-          <h3>ビルド・テスト・lintを自動実行する自己検証ループを組む</h3>
-          <p>Claudeが自分の作業をビルド・テスト・lintで自動検証できるようにしておくと、より長く自律的に作業させても自分のミスに気づいて修正できる。コードを書く前にテストから書かせると特に効果的。</p>
+          <h3>機密データを扱うときはCLIではなくMCPサーバー経由にする</h3>
+          <p>BigQuery CLIのような汎用CLIを直接使わせるより、専用のMCPサーバーを介してアクセスさせる方が、Claude Codeがアクセスできる範囲をきめ細かく制御でき、ログ記録やプライバシー配慮が必要なデータの取り扱いに向く。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">/output-styleコマンドがヘッドレスでも使用可能に</a></h3>
+          <p>v2.1.269で/output-style [name]コマンドが、Remote Controlやクラウド・ヘッドレスセッションを含む全セッション種別で出力スタイル(Concise、Explanatory等)を一覧表示・切り替えできるように追加された。ターミナル以外の実行環境からでも応答のトーンや形式をコマンド一つで変えられる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3>UIの要望はスクリーンショットや画像貼り付けで伝える</h3>
+          <p>作りたい画面のイメージをCommand+Vでスクリーンショットとして直接貼り付けると、テキストで説明するより早く正確に伝わる。モックアップ画像から動くプロトタイプをその場で生成させることもできる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1196,6 +1187,42 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
+            <span class="src">aiidelist.com</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3><a href="https://aiidelist.com/blog/claude-code-plugin-eval" target="_blank" rel="noopener noreferrer">claude plugin evalでプラグインの効果を定量評価</a></h3>
+          <p>v2.1.269で追加されたclaude plugin evalは、同じテストケースをプラグイン有効時と無効時の両方で実行しスコアを比較する『アブレーションテスト』方式で、プラグインが実際に生む改善分(delta)を測定できる。5〜10件程度の代表的なケースに『発火してはいけないケース』を1つ加え、複数回実行してブレの有無も確認するのが実践的な使い方とされる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3>ビルド・テスト・lintを自動実行する自己検証ループを組む</h3>
+          <p>Claudeが自分の作業をビルド・テスト・lintで自動検証できるようにしておくと、より長く自律的に作業させても自分のミスに気づいて修正できる。コードを書く前にテストから書かせると特に効果的。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3>『スロットマシン』方式:時間を区切って自律作業→ダメなら最初からやり直す</h3>
+          <p>作業前の状態を保存し、Claudeに30分ほど自律的に作業させ、うまくいけば採用、うまくいかなければ手直しせず最初からやり直す。中途半端な結果を人力で直すより、やり直す方が成功率が高いことが多い。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/9/14</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">シンボリックリンク越しのdeny回避を修正(v2.1.268)</a></h3>
+          <p>Claude Code v2.1.268で、パスがシンボリックリンク経由の実体パス(macOSの/etc,/tmp,/var、Linuxの/bin等)で渡された場合にdeny/askルールが効かない不具合と、env -Cやevalを含む一行コマンドでdenyルールの解析が漏れる不具合が修正された。あわせて/mcpやclaude mcp listがMCP設定の${VAR}プレースホルダーから解決したシークレットを表示してしまう漏洩も塞がれたため、機密ディレクトリをdenyルールで守っている場合は必ずアップデートして挙動を確認したい。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Claude Code公式changelog</span>
             <time>2026/9/14</time>
           </div>
@@ -1205,101 +1232,11 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Anthropic社内事例集『How Anthropic teams use Claude Code』</span>
+            <span class="src">Claude Code公式changelog</span>
             <time>2026/9/14</time>
           </div>
-          <h3>一発で完璧な答えを期待せず、反復するパートナーとして扱う</h3>
-          <p>Claudeにすぐ完璧な解決を求めるのではなく、少しずつやり取りしながら育てていく協力者として付き合うと結果が安定する。不慣れな領域のバグ調査でも、まず最小限の情報から始めてClaudeに案内してもらうとよい。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code 公式ドキュメント</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">サブエージェントで調査・レビューを独立したコンテキストに分離する</a></h3>
-          <p>サブエージェントは呼び出し元と別のコンテキストウィンドウで動くため、大規模コードベースの調査結果だけをメイン会話に持ち帰らせることができる。先行する失敗や思い込みに引きずられない、バイアスの少ない検証やコードレビューが可能になる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">MindStudio ブログ</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://www.mindstudio.ai/blog/12-claude-code-settings-enable-now" target="_blank" rel="noopener noreferrer">危険なBashコマンドを事前にブロックする</a></h3>
-          <p>settings.jsonのbash.deniedCommandsに rm -rf や git push --force、sudo などを登録しておくと、Claudeがそれらを実行できなくなる。本番環境や共有リポジトリでの誤操作事故を未然に防げる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">DevelopersIO (Classmethod)</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/" target="_blank" rel="noopener noreferrer">パーミッションルールの抜け穴を修正(v2.1.260)</a></h3>
-          <p>v2.1.260で、パス中に括弧を含むdenyルールが無効扱いされ読み取り専用にしたいフォルダが書き込み可能になっていた不具合、不正な形式のdenyルールが1つあると全ての編集がエラーになっていた不具合、特定の変数に隠したコマンド置換でパーミッションチェックを回避できてしまう不具合が修正された。細かいdenyルールを組んでいる場合はアップデートして意図通りに保護されているか確認するとよい。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code 公式ドキュメント</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">git worktreeで並列セッションを衝突なく走らせる</a></h3>
-          <p>claude --worktree feature-auth のようにgit worktreeごとに別チェックアウトを作れば、片方のターミナルで機能開発、もう片方でバグ修正を同時に進めても編集が衝突しない。複数タスクを並行して進めたい時に有効。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">SmartScope Blog</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/" target="_blank" rel="noopener noreferrer">同じ失敗を2回繰り返したら/clearでリセットする</a></h3>
-          <p>コンテキストに失敗パターンが蓄積すると、Claudeが同じ誤った方向に引っ張られ続けることがある。2回目の同じ問題が起きた時点で/clearし、学んだ内容を反映した新しい指示で仕切り直すと立て直しが早い。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サブエージェント再開でプロンプトキャッシュ維持</a></h3>
-          <p>v2.1.265で、フォアグラウンド起動したサブエージェントを再開する際にツール一覧やシステムプロンプト接頭辞が変わってプロンプトキャッシュが効かなくなる不具合、およびエージェントチームのメンバーがSubagentStartフックの内容やプリロード済みスキルをプレフィックス外に移動させてしまう不具合が修正された。作り直すより既存のサブエージェント/チームメイトをresumeする方が、これからはキャッシュヒット率とコスト効率で有利になる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">DevelopersIO (Classmethod)</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/" target="_blank" rel="noopener noreferrer">/diffコマンドで変更をリアルタイム表示</a></h3>
-          <p>Claude Code v2.1.260で追加された/diffコマンドは、フルスクリーンモード(幅110列以上)で会話の横に未コミットの変更差分をリアルタイム表示するパネルを開く。編集のたびにgit diffを打たなくても、エージェントが何を書き換えているか常に把握できる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">SmartScope Blog</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/" target="_blank" rel="noopener noreferrer">Hooksでルールを『強制』し、CLAUDE.mdの指示だけに頼らない</a></h3>
-          <p>『Hooksは強制、CLAUDE.mdは助言』という原則の通り、機密ファイルへの書き込み禁止などはPreToolUseフックでexit code 2にして物理的にブロックするのが確実。プロンプトでお願いするより再現性が高い。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Smith Horn Group (Substack)</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://smithhorngroup.substack.com/p/choosing-between-skills-subagents" target="_blank" rel="noopener noreferrer">Skills・Subagents・MCPは役割で使い分ける</a></h3>
-          <p>Skillsは段階的に読み込まれるためトークン効率が良く領域知識の提供に向き、Subagentsは複数ステップの結果をメイン会話に統合するのに向き、MCPは外部システムへの接続を担う。三者を組み合わせる構成が実運用での標準パターンとされている。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">--plugin-dirでプラグインフォルダを一括読込</a></h3>
-          <p>v2.1.265から--plugin-dirに複数プラグインを含むフォルダを指定できるようになり、マニフェストを持つ各サブフォルダが自動的に読み込まれる。実行中にフォルダへプラグインを追加・削除すると即座に反映されるため、社内プラグイン集の管理や開発中プラグインの試行錯誤が楽になる。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Workflowツールの同時実行エージェント数上限を拡張</a></h3>
+          <p>v2.1.269で追加された環境変数CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS(1〜256)を設定すると、Workflowツールで1回の実行あたり同時に動かせるエージェント数のデフォルト上限を引き上げられる。推論待ちがボトルネックになる大規模なファンアウト処理を高速化したい場合に使う。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1313,29 +1250,29 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">ccleaks.com</span>
+            <span class="src">Claude Code公式changelog</span>
             <time>2026/9/9</time>
           </div>
-          <h3><a href="https://ccleaks.com/news/how-to-use-claude-code-skill-doctor-sep-2026" target="_blank" rel="noopener noreferrer">/skill-doctorで未使用スキルを可視化</a></h3>
-          <p>v2.1.261で追加された/skill-doctorは、読み込まれているのに使われていないスキルと、それぞれが消費しているコンテキスト量を一覧表示する。同じタスクをスキルの有無で比較しながら「使用実績が少なく消費コストが大きいもの」から順に整理すると、コンテキストの無駄を安全に削減できる。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">非対話モードでcdが持続するよう修正</a></h3>
+          <p>v2.1.265で、-p+stream-jsonやAgent SDK、クラウドセッションなどの非対話セッションがメッセージのたびにシェルの作業ディレクトリをリセットしてしまう不具合が修正され、cdの効果がターンをまたいで保持されるようになった。複数ステップのヘッドレスなワークフローで意図しないパス戻りを気にしなくてよくなる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">TechCrunch</span>
+            <span class="src">SmartScope Blog</span>
             <time>2026/9/9</time>
           </div>
-          <h3><a href="https://techcrunch.com/2026/09/08/hackers-are-stealing-claude-tokens-from-subscribers/" target="_blank" rel="noopener noreferrer">インフォスティーラーによるトークン窃取に注意</a></h3>
-          <p>TechCrunchの報道によれば、感染ソフトや不正広告経由で仕込まれるinfostealerマルウェアがブラウザに保存されたログインセッションを盗み、そこからClaude/Claude CodeのOAuthトークンを不正発行して利用量を消費させる被害が報告されている。心当たりのない利用量増加に気づいたら、パスワード変更とセッション失効・再ログイン、端末のマルウェアスキャンを行うのが実務的な対処になる。</p>
+          <h3><a href="https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/" target="_blank" rel="noopener noreferrer">同じ失敗を2回繰り返したら/clearでリセットする</a></h3>
+          <p>コンテキストに失敗パターンが蓄積すると、Claudeが同じ誤った方向に引っ張られ続けることがある。2回目の同じ問題が起きた時点で/clearし、学んだ内容を反映した新しい指示で仕切り直すと立て直しが早い。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code 公式ドキュメント</span>
+            <span class="src">MindStudio ブログ</span>
             <time>2026/9/9</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">編集前にPlanモードでレビューする</a></h3>
-          <p>claude --permission-mode plan、またはセッション中にShift+Tabで切り替えると、Claudeはファイルを読んで計画を提示するだけでディスクへの変更は行わない。変更前に内容を確認・承認したい慎重な作業に向く。</p>
+          <h3><a href="https://www.mindstudio.ai/blog/12-claude-code-settings-enable-now" target="_blank" rel="noopener noreferrer">危険なBashコマンドを事前にブロックする</a></h3>
+          <p>settings.jsonのbash.deniedCommandsに rm -rf や git push --force、sudo などを登録しておくと、Claudeがそれらを実行できなくなる。本番環境や共有リポジトリでの誤操作事故を未然に防げる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1349,6 +1286,15 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
+            <span class="src">DevelopersIO (Classmethod)</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/" target="_blank" rel="noopener noreferrer">/diffコマンドで変更をリアルタイム表示</a></h3>
+          <p>Claude Code v2.1.260で追加された/diffコマンドは、フルスクリーンモード(幅110列以上)で会話の横に未コミットの変更差分をリアルタイム表示するパネルを開く。編集のたびにgit diffを打たなくても、エージェントが何を書き換えているか常に把握できる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
             <span class="src">Claude Platform Docs</span>
             <time>2026/9/9</time>
           </div>
@@ -1358,29 +1304,11 @@
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
-            <span class="src">FIXIT</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://fixit.co.jp/tips/claude-code-weekly-limits-2026-09/" target="_blank" rel="noopener noreferrer">週次利用上限、9/14引き下げへの備え</a></h3>
-          <p>Pro/Max/TeamとEnterpriseの旧来型シートを対象に、9月13日で終了する週次上限50%引き上げ措置により9月14日以降は実質的な利用可能量が縮小する見込み。重い調査やリファクタリングは週前半に済ませる、判断が必要な作業は上位モデルに機械的作業は軽量モデルに振り分ける、常時接続の連携は必要な時だけ繋ぐ、といった対策で消費を抑えられる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
             <span class="src">SmartScope Blog</span>
             <time>2026/9/9</time>
           </div>
-          <h3><a href="https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/" target="_blank" rel="noopener noreferrer">CLAUDE.mdは短く保ち、常時参照が必要な情報だけに絞る</a></h3>
-          <p>長大なCLAUDE.mdは指示が無視されやすくなる。『削除したら間違えるか?』を基準に定期的に整理し、頻繁に使わないドメイン知識はSkillsへ移すと、コンテキスト消費を抑えつつ指示の遵守率を高められる。</p>
-        </article>
-        <article class="card" data-kind="tips">
-          <div class="card-meta">
-            <span class="badge badge-tips">実用Tips</span>
-            <span class="src">Claude Code公式changelog</span>
-            <time>2026/9/9</time>
-          </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">bashOutputMaxCharsで出力上限を拡張</a></h3>
-          <p>v2.1.261で追加されたbashOutputMaxCharsとtaskOutputMaxCharsをsettings.jsonに設定すると、コマンドやバックグラウンドタスクの出力をディスク保存する前に最大128Kまでインラインで受け取れる。長いビルドログやテスト結果を都度ファイル参照せず確認したい場合に有効。</p>
+          <h3><a href="https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/" target="_blank" rel="noopener noreferrer">Hooksでルールを『強制』し、CLAUDE.mdの指示だけに頼らない</a></h3>
+          <p>『Hooksは強制、CLAUDE.mdは助言』という原則の通り、機密ファイルへの書き込み禁止などはPreToolUseフックでexit code 2にして物理的にブロックするのが確実。プロンプトでお願いするより再現性が高い。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1397,8 +1325,26 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/9/9</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サブエージェントのプロンプトをファイルから注入</a></h3>
-          <p>v2.1.261で追加された--append-subagent-system-prompt-fileオプションを使うと、コマンドライン引数に収まらない長いシステムプロンプトをファイルから読み込んでサブエージェントに追記できる。詳細な役割定義や大量のルールを持つカスタムサブエージェントを組む際に便利。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">bashOutputMaxCharsで出力上限を拡張</a></h3>
+          <p>v2.1.261で追加されたbashOutputMaxCharsとtaskOutputMaxCharsをsettings.jsonに設定すると、コマンドやバックグラウンドタスクの出力をディスク保存する前に最大128Kまでインラインで受け取れる。長いビルドログやテスト結果を都度ファイル参照せず確認したい場合に有効。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">DevelopersIO (Classmethod)</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/" target="_blank" rel="noopener noreferrer">パーミッションルールの抜け穴を修正(v2.1.260)</a></h3>
+          <p>v2.1.260で、パス中に括弧を含むdenyルールが無効扱いされ読み取り専用にしたいフォルダが書き込み可能になっていた不具合、不正な形式のdenyルールが1つあると全ての編集がエラーになっていた不具合、特定の変数に隠したコマンド置換でパーミッションチェックを回避できてしまう不具合が修正された。細かいdenyルールを組んでいる場合はアップデートして意図通りに保護されているか確認するとよい。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code 公式ドキュメント</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">編集前にPlanモードでレビューする</a></h3>
+          <p>claude --permission-mode plan、またはセッション中にShift+Tabで切り替えると、Claudeはファイルを読んで計画を提示するだけでディスクへの変更は行わない。変更前に内容を確認・承認したい慎重な作業に向く。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1406,8 +1352,17 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/9/9</time>
           </div>
-          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">非対話モードでcdが持続するよう修正</a></h3>
-          <p>v2.1.265で、-p+stream-jsonやAgent SDK、クラウドセッションなどの非対話セッションがメッセージのたびにシェルの作業ディレクトリをリセットしてしまう不具合が修正され、cdの効果がターンをまたいで保持されるようになった。複数ステップのヘッドレスなワークフローで意図しないパス戻りを気にしなくてよくなる。</p>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">--plugin-dirでプラグインフォルダを一括読込</a></h3>
+          <p>v2.1.265から--plugin-dirに複数プラグインを含むフォルダを指定できるようになり、マニフェストを持つ各サブフォルダが自動的に読み込まれる。実行中にフォルダへプラグインを追加・削除すると即座に反映されるため、社内プラグイン集の管理や開発中プラグインの試行錯誤が楽になる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サブエージェント再開でプロンプトキャッシュ維持</a></h3>
+          <p>v2.1.265で、フォアグラウンド起動したサブエージェントを再開する際にツール一覧やシステムプロンプト接頭辞が変わってプロンプトキャッシュが効かなくなる不具合、およびエージェントチームのメンバーがSubagentStartフックの内容やプリロード済みスキルをプレフィックス外に移動させてしまう不具合が修正された。作り直すより既存のサブエージェント/チームメイトをresumeする方が、これからはキャッシュヒット率とコスト効率で有利になる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1417,6 +1372,78 @@
           </div>
           <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">定期タスクはRoutines/デスクトップ/GitHub Actionsを使い分ける</a></h3>
           <p>PCの電源が切れていても実行したい定期タスクはクラウド常駐のRoutines、ローカルファイルや未コミットの変更が必要な作業はデスクトップ側のスケジュールタスク、CI連携が主目的ならGitHub Actionsが向くと公式ドキュメントで整理されている。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">SmartScope Blog</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/" target="_blank" rel="noopener noreferrer">CLAUDE.mdは短く保ち、常時参照が必要な情報だけに絞る</a></h3>
+          <p>長大なCLAUDE.mdは指示が無視されやすくなる。『削除したら間違えるか?』を基準に定期的に整理し、頻繁に使わないドメイン知識はSkillsへ移すと、コンテキスト消費を抑えつつ指示の遵守率を高められる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">ccleaks.com</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://ccleaks.com/news/how-to-use-claude-code-skill-doctor-sep-2026" target="_blank" rel="noopener noreferrer">/skill-doctorで未使用スキルを可視化</a></h3>
+          <p>v2.1.261で追加された/skill-doctorは、読み込まれているのに使われていないスキルと、それぞれが消費しているコンテキスト量を一覧表示する。同じタスクをスキルの有無で比較しながら「使用実績が少なく消費コストが大きいもの」から順に整理すると、コンテキストの無駄を安全に削減できる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Smith Horn Group (Substack)</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://smithhorngroup.substack.com/p/choosing-between-skills-subagents" target="_blank" rel="noopener noreferrer">Skills・Subagents・MCPは役割で使い分ける</a></h3>
+          <p>Skillsは段階的に読み込まれるためトークン効率が良く領域知識の提供に向き、Subagentsは複数ステップの結果をメイン会話に統合するのに向き、MCPは外部システムへの接続を担う。三者を組み合わせる構成が実運用での標準パターンとされている。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code 公式ドキュメント</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">サブエージェントで調査・レビューを独立したコンテキストに分離する</a></h3>
+          <p>サブエージェントは呼び出し元と別のコンテキストウィンドウで動くため、大規模コードベースの調査結果だけをメイン会話に持ち帰らせることができる。先行する失敗や思い込みに引きずられない、バイアスの少ない検証やコードレビューが可能になる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サブエージェントのプロンプトをファイルから注入</a></h3>
+          <p>v2.1.261で追加された--append-subagent-system-prompt-fileオプションを使うと、コマンドライン引数に収まらない長いシステムプロンプトをファイルから読み込んでサブエージェントに追記できる。詳細な役割定義や大量のルールを持つカスタムサブエージェントを組む際に便利。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">TechCrunch</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://techcrunch.com/2026/09/08/hackers-are-stealing-claude-tokens-from-subscribers/" target="_blank" rel="noopener noreferrer">インフォスティーラーによるトークン窃取に注意</a></h3>
+          <p>TechCrunchの報道によれば、感染ソフトや不正広告経由で仕込まれるinfostealerマルウェアがブラウザに保存されたログインセッションを盗み、そこからClaude/Claude CodeのOAuthトークンを不正発行して利用量を消費させる被害が報告されている。心当たりのない利用量増加に気づいたら、パスワード変更とセッション失効・再ログイン、端末のマルウェアスキャンを行うのが実務的な対処になる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">FIXIT</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://fixit.co.jp/tips/claude-code-weekly-limits-2026-09/" target="_blank" rel="noopener noreferrer">週次利用上限、9/14引き下げへの備え</a></h3>
+          <p>Pro/Max/TeamとEnterpriseの旧来型シートを対象に、9月13日で終了する週次上限50%引き上げ措置により9月14日以降は実質的な利用可能量が縮小する見込み。重い調査やリファクタリングは週前半に済ませる、判断が必要な作業は上位モデルに機械的作業は軽量モデルに振り分ける、常時接続の連携は必要な時だけ繋ぐ、といった対策で消費を抑えられる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code 公式ドキュメント</span>
+            <time>2026/9/9</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener noreferrer">git worktreeで並列セッションを衝突なく走らせる</a></h3>
+          <p>claude --worktree feature-auth のようにgit worktreeごとに別チェックアウトを作れば、片方のターミナルで機能開発、もう片方でバグ修正を同時に進めても編集が衝突しない。複数タスクを並行して進めたい時に有効。</p>
         </article></div>
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
@@ -1426,11 +1453,11 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">labmemo.com</span>
+            <span class="src">Havoptic (OpenAI Codex CLI changelog)</span>
             <time>2026/12/4</time>
           </div>
-          <h3><a href="https://labmemo.com/github-copilot-cli-updates-2026-12/" target="_blank" rel="noopener noreferrer">GitHub Copilot CLIが12月前半にv1.0.118〜120を連続リリース</a></h3>
-          <p>12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。</p>
+          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.174.0" target="_blank" rel="noopener noreferrer">Codex CLI rust-v0.174.0でターミナルからCloudチャット対応</a></h3>
+          <p>12月4日リリースのrust-v0.174.0で、ターミナルから--cloudでCloudチャットを開始・再開でき、--envで環境を選べるようになった。/diffをチャット横に表示、/statusでレート制限や権限をタブ表示する機能も追加された。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1444,11 +1471,20 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">Havoptic (OpenAI Codex CLI changelog)</span>
+            <span class="src">labmemo.com</span>
             <time>2026/12/4</time>
           </div>
-          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.174.0" target="_blank" rel="noopener noreferrer">Codex CLI rust-v0.174.0でターミナルからCloudチャット対応</a></h3>
-          <p>12月4日リリースのrust-v0.174.0で、ターミナルから--cloudでCloudチャットを開始・再開でき、--envで環境を選べるようになった。/diffをチャット横に表示、/statusでレート制限や権限をタブ表示する機能も追加された。</p>
+          <h3><a href="https://labmemo.com/github-copilot-cli-updates-2026-12/" target="_blank" rel="noopener noreferrer">GitHub Copilot CLIが12月前半にv1.0.118〜120を連続リリース</a></h3>
+          <p>12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic (OpenAI Codex CLI changelog)</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.173.0" target="_blank" rel="noopener noreferrer">Codex CLI rust-v0.173.0でブロッキングフックとMCP接続共有に対応</a></h3>
+          <p>12月2日リリースのrust-v0.173.0で、同期的なPreToolUseフックの失敗でツール実行を止められるブロッキングフックが追加され、MCP接続が既定で共有されるようになった。カスタムステータスラインの左寄せ・中央・右寄せ配置や、config serverからのOAuthエンドポイント自動検出にも対応した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1467,15 +1503,6 @@
           </div>
           <h3><a href="https://www.havoptic.com/releases/gemini-cli/2026/12" target="_blank" rel="noopener noreferrer">Gemini CLI v0.72.0でgitignoreネスト否定パターンやWindowsパス展開の不具合を修正</a></h3>
           <p>12月2日リリースのv0.72.0は修正中心のリリースで、dir/配下のネストした.gitignore否定パターン、Windowsのチルダ付き相対パス展開、セッション再開時に最新アクティブなセッションを選ぶよう修正。a2a-serverにはbearerトークン認証と入力検証も追加された。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Havoptic (OpenAI Codex CLI changelog)</span>
-            <time>2026/12/2</time>
-          </div>
-          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.173.0" target="_blank" rel="noopener noreferrer">Codex CLI rust-v0.173.0でブロッキングフックとMCP接続共有に対応</a></h3>
-          <p>12月2日リリースのrust-v0.173.0で、同期的なPreToolUseフックの失敗でツール実行を止められるブロッキングフックが追加され、MCP接続が既定で共有されるようになった。カスタムステータスラインの左寄せ・中央・右寄せ配置や、config serverからのOAuthエンドポイント自動検出にも対応した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1533,8 +1560,8 @@
             <span class="src">OpenAI公式ブログ</span>
             <time>2026/12/2</time>
           </div>
-          <h3><a href="https://openai.com/index/expanding-our-salesforce-partnership/" target="_blank" rel="noopener noreferrer">OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合</a></h3>
-          <p>OpenAIとSalesforceが提携を拡大し、営業・マーケティング・収益管理のワークフローをChatGPTに統合する強化版Salesforceプラグイン(ベータ)や音声機能、プロアクティブエージェント「dots」を導入する。Salesforceは自社の全従業員にChatGPT EnterpriseとCodexを提供し、OpenAIのセキュリティパートナープログラム「Daybreak」にも参加する。</p>
+          <h3><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">ChatGPTのプロアクティブアシスタント「dots」が全世界のPlusに展開</a></h3>
+          <p>ChatGPTの常駐型プロアクティブアシスタント「dots」が、請求書の追跡や約束事のフォローアップ、連携アプリ・サイトを横断したメッセージ下書き作成などを行う機能として、Plusプラン全世界・Pro/Businessプランへ展開され、Enterpriseでは既定で有効になる。承認制のチェックアウトやSlack/iMessage経由でのアクセス、アクティビティ表示なども追加された。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1542,8 +1569,8 @@
             <span class="src">OpenAI公式ブログ</span>
             <time>2026/12/2</time>
           </div>
-          <h3><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">ChatGPTのプロアクティブアシスタント「dots」が全世界のPlusに展開</a></h3>
-          <p>ChatGPTの常駐型プロアクティブアシスタント「dots」が、請求書の追跡や約束事のフォローアップ、連携アプリ・サイトを横断したメッセージ下書き作成などを行う機能として、Plusプラン全世界・Pro/Businessプランへ展開され、Enterpriseでは既定で有効になる。承認制のチェックアウトやSlack/iMessage経由でのアクセス、アクティビティ表示なども追加された。</p>
+          <h3><a href="https://openai.com/index/expanding-our-salesforce-partnership/" target="_blank" rel="noopener noreferrer">OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合</a></h3>
+          <p>OpenAIとSalesforceが提携を拡大し、営業・マーケティング・収益管理のワークフローをChatGPTに統合する強化版Salesforceプラグイン(ベータ)や音声機能、プロアクティブエージェント「dots」を導入する。Salesforceは自社の全従業員にChatGPT EnterpriseとCodexを提供し、OpenAIのセキュリティパートナープログラム「Daybreak」にも参加する。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1553,6 +1580,15 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">ClaudeがApple Watchに対応、全プランで利用可能に</a></h3>
           <p>12/1付で、ClaudeアプリがApple Watchに対応し、全プランで利用できるようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude DesignがClaude本体に統合、単体サイトは12/14終了</a></h3>
+          <p>12/1付で、スタンドアロンだったClaude DesignがClaude本体の機能として統合された。単体サイト(claude.ai/design)は12月14日に終了する。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1571,30 +1607,12 @@
           </div>
           <h3><a href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank" rel="noopener noreferrer">OpenAIとAWSがサイバーセキュリティで提携拡大、Bedrockにモデル提供</a></h3>
           <p>OpenAIとAWSが提携を拡大し、Amazon Bedrock上でOpenAIのサイバーセキュリティ向けモデルを提供するほか、対象顧客向けに最大2,500万ドル相当のAWSクレジットを用意し、共同のフォワードデプロイ型エンジニアリングプログラムも実施する。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/1</time>
-          </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude DesignがClaude本体に統合、単体サイトは12/14終了</a></h3>
-          <p>12/1付で、スタンドアロンだったClaude DesignがClaude本体の機能として統合された。単体サイト(claude.ai/design)は12月14日に終了する。</p>
         </article></div>
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">9件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">10件</span></h2>
       <div class="feed">
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">The Next Web</span>
-            <time>2026/12/3</time>
-          </div>
-          <h3><a href="https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin" target="_blank" rel="noopener noreferrer">AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達</a></h3>
-          <p>AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。</p>
-        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1603,6 +1621,15 @@
           </div>
           <h3><a href="https://securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round" target="_blank" rel="noopener noreferrer">セキュリティのAikidoが評価額40億ドルで3.7億ドルを調達</a></h3>
           <p>ベルギー発のサイバーセキュリティ企業Aikido Securityが、PSG Equity主導のシリーズCで3.7億ドルを調達し評価額40億ドルに達したと報じられた。AIエージェントがコード・クラウド・アプリの実害あるリスクを検出し、パッチの作成・テスト・デプロイまで自動で行うプラットフォームを提供する。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">The Next Web</span>
+            <time>2026/12/3</time>
+          </div>
+          <h3><a href="https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin" target="_blank" rel="noopener noreferrer">AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達</a></h3>
+          <p>AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1616,15 +1643,6 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">ynetnews</span>
-            <time>2026/12/2</time>
-          </div>
-          <h3><a href="https://www.ynetnews.com/business/article/rk4zsuayqx" target="_blank" rel="noopener noreferrer">データ基盤のEonが評価額70億ドルで2.5億ドルを調達</a></h3>
-          <p>イスラエル発のデータインフラ企業Eonが、Georgian主導で2.5億ドルを調達し評価額70億ドル(前年の40億ドルから上昇)に達したと12月2日に報じられた。データバックアップ・AI向けデータ整備に加え、AIエージェントを模擬環境でテストするEraというプラットフォームも提供する。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
             <span class="src">TechCrunch</span>
             <time>2026/12/2</time>
           </div>
@@ -1634,11 +1652,29 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
+            <span class="src">ynetnews</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://www.ynetnews.com/business/article/rk4zsuayqx" target="_blank" rel="noopener noreferrer">データ基盤のEonが評価額70億ドルで2.5億ドルを調達</a></h3>
+          <p>イスラエル発のデータインフラ企業Eonが、Georgian主導で2.5億ドルを調達し評価額70億ドル(前年の40億ドルから上昇)に達したと12月2日に報じられた。データバックアップ・AI向けデータ整備に加え、AIエージェントを模擬環境でテストするEraというプラットフォームも提供する。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
             <span class="src">Anthropic公式ニュース</span>
             <time>2026/12/2</time>
           </div>
           <h3><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Amazon・Anthropic・Google・OpenAIなど9社がポスト量子暗号移行へ共同声明</a></h3>
           <p>Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社が12月2日、NISTのポスト量子暗号(PQC)標準への早期移行を求める米政府方針を支持する共同声明を発表し、各組織・政府機関の移行支援に取り組むとした。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/2</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">2026年12月のAI資金調達、Outset・Ora・KERNELなど大型シリーズが相次ぐ</a></h3>
+          <p>2026年12月の資金調達まとめによると、エンタープライズAIのOutsetが8000万ドルのシリーズC(Scale Venture Partners主導)、AIインフラのOraが評価額4.35億ドルで5000万ドルのシリーズA(Bessemer主導)、同じくAIインフラのKERNELが評価額6億ドルで6000万ドルのシリーズB(Lightspeed主導)を調達するなど、月初から大型ラウンドが相次いでいる。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1670,8 +1706,17 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">5件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">6件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Anthropic(Jared Kaplan)</span>
+            <time>2026/12/4</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener noreferrer">Anthropic共同創業者Kaplan氏、「ロスだけでは危険度を測れない」とOpenAIに応答</a></h3>
+          <p>Anthropicの共同創業者でチーフサイエンスオフィサーのJared Kaplan氏は、OpenAIが提案した「事前学習ロスでフロンティア開発のペースを測る」案について、RLによる能力向上を見落とし操作されうる点を指摘し、各社をよりリスクの高いRL重視へ向かわせかねないと論じた。ロスに加えてECIや回避能力評価、AIによるAI研究加速度、専属評価者による継続監視を組み合わせるべきだと提案している。</p>
+        </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
