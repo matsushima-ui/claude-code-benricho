@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T23:06:13.662Z",
+  "syncedAt": "2026-12-09T23:06:07.503Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -29,6 +29,42 @@
   ],
   "articles": [
     {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "IP Allowlist APIがbeta公開、Admin APIからIP制限を管理可能に",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Claude EnterpriseおよびClaude ConsoleでAdmin APIを使ってIPアローリストを管理できるIP Allowlist APIがbeta公開された。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "「Explore」が新登場(beta)、同僚が共有したArtifactを発見・活用",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "web・デスクトップ版にArtifactsの新ページ「Explore」がbetaで追加され、同僚が共有したArtifactを見つけて自分の作業に活用できるようになった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Microsoft 365コネクタの書き込みツールが12/9から既定で段階的に有効化",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "11月9日以前に追加され「常に確認」設定のままになっているMicrosoft 365コネクタについて、12月9日からこれまで既定オフだった書き込みツールが段階的に有効化される。意図せず書き込み権限が増えることになるため、管理者は設定の確認が必要。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Security Centerが一般提供開始、組織のセキュリティ設定を一元確認",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Claude EnterpriseのSecurity Centerが正式リリースされた。Owner権限者が選んだメンバーに閲覧権限を付与でき、chat・Cowork・Claude Codeにまたがるセキュリティ設定をまとめて確認できる。"
+    },
+    {
       "categoryId": "cat-ai-concept",
       "kind": "concept",
       "title": "Super AI時代の制度・ガバナンスの欠如を指摘する論考",
@@ -45,6 +81,15 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-08T00:00:00Z",
       "summary": "v2.1.340で、Accept edits(自動編集承認)モードでもmvコマンド実行前に毎回確認を求めるよう変更された。ヘッドレス・バックグラウンド・スケジュール実行ではBash(mv *)のようなallowルールを追加しないと処理が止まってしまうため、定期タスクでmvを使っている場合は設定の見直しが必要。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サードパーティのプラグイン一覧変更が新バージョン/再インストール時のみ反映に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "v2.1.340で、サードパーティのマーケットプレイスにあるプラグインの説明文などへの変更が、以後は新バージョンの公開か再インストール時にしか反映されなくなった。導入済みプラグインの挙動が勝手に変わる心配は減る一方、更新内容に気づきにくくなる点には注意したい。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -74,6 +119,15 @@
       "summary": "v2.1.340で、SKILL.mdやカスタムコマンド・エージェント定義のfrontmatterが64KBを超える場合、そのファイルが読み込まれなくなった。巨大なfrontmatterを持つカスタム定義を使っている場合は分割などの対応が必要になる。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Windowsでのbackslash処理がGit Bash準拠に変更(破壊的変更)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "v2.1.340で、WindowsでのBashコマンドにおけるバックスラッシュの扱いがGit Bashに合わせて変更された。二重バックスラッシュを含むコマンドを使うスキルや指示がある場合、挙動が変わっていないか確認が必要。"
+    },
+    {
       "categoryId": "cat-ai-products",
       "kind": "news",
       "title": "Claudeの利用ポリシー改定とサイバー面の安全対策強化(暗号解読対策)",
@@ -99,6 +153,15 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-08T00:00:00Z",
       "summary": "v2.1.340で追加されたlockedEffortLevelという管理設定を使うと、組織の管理者がユーザーのeffort(思考の労力)レベルを固定できるようになった。コスト超過を防ぎたい組織での一括管理に使える。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "データキュレーションのDatologyAIが評価額10億ドルで1億ドルのシリーズBを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me / siliconangle.com",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "企業が自社データで独自AIモデルを訓練するのを支援するデータキュレーション企業DatologyAIが、評価額10億ドル(ユニコーン入り)で1億ドルのシリーズBを調達したと12月7日に報じられた。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -128,6 +191,24 @@
       "summary": "v2.1.339で、入力欄に送信前のメッセージが残っている間は権限確認プロンプトの表示が待たれるようになった。書きかけのメッセージが確認ダイアログの割り込みで失われる事故を防げる。"
     },
     {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AI「同僚」のViktorが評価額20億ドルで1億ドルのシリーズBを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me / letsdatascience.com",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "SlackやTeamsに常駐するAIの「同僚」を提供するViktorが、評価額20億ドルで1億ドルのシリーズBを調達したと12月7日に報じられた。5月のシリーズA(7500万ドル)からわずか7か月での調達となる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "CoreWeaveがJane Street引受で30億ドルの株式・ワラント発行",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me / 各種報道",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "クラウドAIインフラ企業CoreWeaveが12月7日、Jane Streetを引受先とする30億ドル規模の株式・ワラント発行を実施したと報じられた。2027年までのAIインフラ受注残(バックログ)を賄う資金調達の一環とされる。"
+    },
+    {
       "categoryId": "cat-ai-products",
       "kind": "tips",
       "title": "Claude Tagが読み取り専用のGitHubアクセスに対応",
@@ -135,6 +216,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-07T00:00:00Z",
       "summary": "12月7日、Team/Enterprise管理者は、SlackでClaudeにGitHubリポジトリについて質問させつつ、変更はさせない読み取り専用アクセスを設定できるようになった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "Auto Modeの組み込み安全チェック終了を警告表示(直結/ゲートウェイ接続向け)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "v2.1.339で、Anthropicに直接またはゲートウェイ経由で接続しサーバー側の新しい安全チェックを受けられないセッション向けに、Auto Modeの組み込み安全チェックが終了予定であることと、ツール入力を書き換えるフックへの影響を知らせる警告が追加された。Auto Modeを使っている場合は対応状況の確認が必要。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -380,6 +470,15 @@
       "summary": "12/1付で、ClaudeアプリがApple Watchに対応し、全プランで利用できるようになった。"
     },
     {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Devin Desktop(旧Windsurf)、ブラウザ制限やチャット音声再生など12月の更新",
+      "url": "https://www.havoptic.com/releases/devin/2026/12/index.md",
+      "source": "Havoptic (Devin changelog)",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Windsurfから改称したDevin Desktopの12月の更新で、管理者がアプリ内ブラウザやPreviewタブを承認済みサイトに制限できる設定、Devin Localがワークスペース外フォルダへのアクセスを承認フロー付きで要求できる機能、チャットでの音声再生対応などが追加された。"
+    },
+    {
       "categoryId": "cat-ai-industry",
       "kind": "news",
       "title": "Aries GlobalがAI企業買収・導入のため5億ドルを調達",
@@ -540,6 +639,15 @@
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-30",
       "summary": "v2.1.332で、tap-modeの音声入力が自動停止するまでの時間が、無音15秒→60秒、合計上限2分→10分へと延長された。考えながら話しても途中で入力が打ち切られにくくなる。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "ブルース・シュナイアー「AIを公共の利益のために取り戻す」",
+      "url": "https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。"
     },
     {
       "categoryId": "cat-claude-code",

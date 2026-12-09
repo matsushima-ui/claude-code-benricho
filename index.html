@@ -61,12 +61,12 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/09 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/10 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>199</span></button><button class="ktab" data-kind="tips">実用Tips <span>152</span></button><button class="ktab" data-kind="news">ニュース <span>40</span></button><button class="ktab" data-kind="concept">考え方 <span>7</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>211</span></button><button class="ktab" data-kind="tips">実用Tips <span>154</span></button><button class="ktab" data-kind="news">ニュース <span>49</span></button><button class="ktab" data-kind="concept">考え方 <span>8</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">157件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">160件</span></h2>
       <div class="feed">
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -83,8 +83,26 @@
             <span class="src">Claude Code公式changelog</span>
             <time>2026/12/8</time>
           </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サードパーティのプラグイン一覧変更が新バージョン/再インストール時のみ反映に</a></h3>
+          <p>v2.1.340で、サードパーティのマーケットプレイスにあるプラグインの説明文などへの変更が、以後は新バージョンの公開か再インストール時にしか反映されなくなった。導入済みプラグインの挙動が勝手に変わる心配は減る一方、更新内容に気づきにくくなる点には注意したい。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/8</time>
+          </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Skills/commands/agentsのfrontmatterが64KB超で読み込み不可に</a></h3>
           <p>v2.1.340で、SKILL.mdやカスタムコマンド・エージェント定義のfrontmatterが64KBを超える場合、そのファイルが読み込まれなくなった。巨大なfrontmatterを持つカスタム定義を使っている場合は分割などの対応が必要になる。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/8</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Windowsでのbackslash処理がGit Bash準拠に変更(破壊的変更)</a></h3>
+          <p>v2.1.340で、WindowsでのBashコマンドにおけるバックスラッシュの扱いがGit Bashに合わせて変更された。二重バックスラッシュを含むコマンドを使うスキルや指示がある場合、挙動が変わっていないか確認が必要。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -130,6 +148,15 @@
           </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">権限確認プロンプトが未送信メッセージがある間は表示を待つように</a></h3>
           <p>v2.1.339で、入力欄に送信前のメッセージが残っている間は権限確認プロンプトの表示が待たれるようになった。書きかけのメッセージが確認ダイアログの割り込みで失われる事故を防げる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Auto Modeの組み込み安全チェック終了を警告表示(直結/ゲートウェイ接続向け)</a></h3>
+          <p>v2.1.339で、Anthropicに直接またはゲートウェイ経由で接続しサーバー側の新しい安全チェックを受けられないセッション向けに、Auto Modeの組み込み安全チェックが終了予定であることと、ツール入力を書き換えるフックへの影響を知らせる警告が追加された。Auto Modeを使っている場合は対応状況の確認が必要。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1484,7 +1511,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">11件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">12件</span></h2>
       <div class="feed">
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1552,6 +1579,15 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic (Devin changelog)</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/releases/devin/2026/12/index.md" target="_blank" rel="noopener noreferrer">Devin Desktop(旧Windsurf)、ブラウザ制限やチャット音声再生など12月の更新</a></h3>
+          <p>Windsurfから改称したDevin Desktopの12月の更新で、管理者がアプリ内ブラウザやPreviewタブを承認済みサイトに制限できる設定、Devin Localがワークスペース外フォルダへのアクセスを承認フロー付きで要求できる機能、チャットでの音声再生対応などが追加された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
             <span class="src">Grok Build公式changelog</span>
             <time>2026/11/30</time>
           </div>
@@ -1588,8 +1624,44 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-products">
-      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">12件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">16件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">IP Allowlist APIがbeta公開、Admin APIからIP制限を管理可能に</a></h3>
+          <p>Claude EnterpriseおよびClaude ConsoleでAdmin APIを使ってIPアローリストを管理できるIP Allowlist APIがbeta公開された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">「Explore」が新登場(beta)、同僚が共有したArtifactを発見・活用</a></h3>
+          <p>web・デスクトップ版にArtifactsの新ページ「Explore」がbetaで追加され、同僚が共有したArtifactを見つけて自分の作業に活用できるようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Microsoft 365コネクタの書き込みツールが12/9から既定で段階的に有効化</a></h3>
+          <p>11月9日以前に追加され「常に確認」設定のままになっているMicrosoft 365コネクタについて、12月9日からこれまで既定オフだった書き込みツールが段階的に有効化される。意図せず書き込み権限が増えることになるため、管理者は設定の確認が必要。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Security Centerが一般提供開始、組織のセキュリティ設定を一元確認</a></h3>
+          <p>Claude EnterpriseのSecurity Centerが正式リリースされた。Owner権限者が選んだメンバーに閲覧権限を付与でき、chat・Cowork・Claude Codeにまたがるセキュリティ設定をまとめて確認できる。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1701,8 +1773,35 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">12件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">15件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me / siliconangle.com</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">データキュレーションのDatologyAIが評価額10億ドルで1億ドルのシリーズBを調達</a></h3>
+          <p>企業が自社データで独自AIモデルを訓練するのを支援するデータキュレーション企業DatologyAIが、評価額10億ドル(ユニコーン入り)で1億ドルのシリーズBを調達したと12月7日に報じられた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me / letsdatascience.com</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">AI「同僚」のViktorが評価額20億ドルで1億ドルのシリーズBを調達</a></h3>
+          <p>SlackやTeamsに常駐するAIの「同僚」を提供するViktorが、評価額20億ドルで1億ドルのシリーズBを調達したと12月7日に報じられた。5月のシリーズA(7500万ドル)からわずか7か月での調達となる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me / 各種報道</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">CoreWeaveがJane Street引受で30億ドルの株式・ワラント発行</a></h3>
+          <p>クラウドAIインフラ企業CoreWeaveが12月7日、Jane Streetを引受先とする30億ドル規模の株式・ワラント発行を実施したと報じられた。2027年までのAIインフラ受注残(バックログ)を賄う資金調達の一環とされる。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1814,7 +1913,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">7件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">8件</span></h2>
       <div class="feed">
         <article class="card" data-kind="concept">
           <div class="card-meta">
@@ -1851,6 +1950,15 @@
           </div>
           <h3><a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案</a></h3>
           <p>OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Bruce Schneier (schneier.com)</span>
+            <time>2026/11/30</time>
+          </div>
+          <h3><a href="https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank" rel="noopener noreferrer">ブルース・シュナイアー「AIを公共の利益のために取り戻す」</a></h3>
+          <p>セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
