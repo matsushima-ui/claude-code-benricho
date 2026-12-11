@@ -1,20 +1,15 @@
 {
-  "syncedAt": "2026-12-10T23:06:04.677Z",
+  "syncedAt": "2026-12-11T23:06:24.767Z",
   "categories": [
+    {
+      "id": "cat-claude-code",
+      "name": "Claude Code",
+      "order": 1
+    },
     {
       "id": "cat-ai-coding-tools",
       "name": "AIコーディングツール全般",
       "order": 2
-    },
-    {
-      "id": "cat-ai-concept",
-      "name": "AI概念・論考",
-      "order": 5
-    },
-    {
-      "id": "cat-ai-industry",
-      "name": "AI業界・政策",
-      "order": 4
     },
     {
       "id": "cat-ai-products",
@@ -22,12 +17,44 @@
       "order": 3
     },
     {
-      "id": "cat-claude-code",
-      "name": "Claude Code",
-      "order": 1
+      "id": "cat-ai-industry",
+      "name": "AI業界・政策",
+      "order": 4
+    },
+    {
+      "id": "cat-ai-concept",
+      "name": "AI概念・論考",
+      "order": 5
     }
   ],
   "articles": [
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "GitHub Copilot CLIがv1.0.122〜124をリリース、音声入力やsandbox強制設定を追加",
+      "url": "https://www.havoptic.com/releases/github-copilot/2026/12/index.md",
+      "source": "Havoptic (GitHub Copilot CLI changelog)",
+      "publishedAt": "2026-12-11T22:15:42Z",
+      "summary": "12月の一連のアップデートで、組織がallow-allモードをsandbox強制適用時のみ許可できる設定や、OSごとに異なるsandboxファイルシステムルールを指定できる設定が追加され、自由入力プロンプト向けの音声ディクテーション機能も加わった。/restartや/rewind、MCP接続・セッション・プラグイン関連の修正も含まれる。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Claude CoworkのDispatchが廃止、ステータスページの稼働率算出方法も変更",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "12月11日、Claude CoworkのDispatch機能が廃止された(データはClaude Desktopアプリから期間限定でエクスポート可能)。あわせて、Claudeのステータスページの稼働率(uptime)算出方法が、APIの各モデルクラス・claude.ai・Claude Codeごとにリクエスト成功率で計測する方式に変更された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Codex CLI 0.177.0で/pluginsのクラウド検索や会話切替の改善など",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "source": "OpenAI Codex CLI公式changelog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "12月11日リリースの0.177.0で、Cloud上でインストール済みのChatGPTプラグインを/pluginsで検索しオートコンプリートで言及できるようになり、会話・サイドチャット・Command Centerタスクをライブ出力や編集状態を保ったまま切り替えられるようになった。Vimモードは3wのような数値指定や新しいキーバインドにも対応した。"
+    },
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
@@ -38,31 +65,58 @@
       "summary": "常時稼働型のプロアクティブエージェント「Claude Duet」が12月10日にリサーチプレビューを終了し、Pro・Max・Ultra・Teamの各プランで利用できるようになった。"
     },
     {
-      "categoryId": "cat-ai-coding-tools",
+      "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "Codex CLI rust-v0.175.0でcodex exec --cloudによるクラウド実行に対応",
-      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.175.0",
-      "source": "Havoptic (OpenAI Codex CLI changelog)",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "12月9日リリースのrust-v0.175.0で、codex exec --cloudによりスクリプトからCloudタスクを実行・再開でき、JSON出力のストリーミングにも対応した。/diffでステージ済み・未ステージ・未追跡の変更をどのサブディレクトリからでも確認できるようになり、古いcloud/applyコマンドは削除された。"
+      "title": "既存アカウントでのArtifact招待受諾とプロジェクトタグ管理APIがベータ公開",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "12月10日、Artifactの招待を送信先と異なるメールアドレスの既存Claudeアカウントでも承認できるようになった。あわせて、Enterprise管理者が自社システムからプロジェクトタグを設定できるAdmin APIがベータ公開され、使用量・コストレポートを既存の社内コード体系でグループ化できるようになった。"
     },
     {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "OpenAI、ChatGPT・Codexの1回の問い合わせあたりの電力・水使用量を実測ベースで推計",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "source": "OpenAI公式ブログ",
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "v2.1.345で/workflowsの再開機能やClaude Tag正式提供など",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "v2.1.345(12/10)で、/workflowsの失敗・停止したワークフローをpキーで再開できるようになり(完了済みエージェントは再実行されない)、fast modeが利用クレジットを消費する旨の通知が追加された。Claude TagがSlackで正式提供(GA)になり、/release-notesコマンドは/changelogに改称された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Grok Build Desktop 3.34でメッセージへの絵文字リアクションやワークツリー引き継ぎに対応",
+      "url": "https://grok.com/product/build/changelog",
+      "source": "Grok Build公式changelog",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "12月10日リリースのDesktop 3.34で、メッセージへの絵文字リアクション、サイドバーレイアウトの複数端末間同期、画像への描き込み共有、新規ワークツリー作成時の未コミット変更の引き継ぎなどが追加された。チームグループ単位でMarketplaceプラグインへのアクセス権を付与する管理機能も加わった。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AI検索のExaが評価額70億ドルで5億ドルのシリーズDを調達",
+      "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+      "source": "SiliconANGLE",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "OpenAIは実データに基づき、ChatGPT・Codexへの1回の問い合わせで中央値約0.33ワット時の電力と約0.002ミリリットルの施設内水を使うと推計した。既存研究で数値が大きく異なるのは測定範囲や前提条件の違いによるとし、ソフトウェアの効率改善も進んでいると説明している。"
+      "summary": "Menlo Ventures主導、TCV・Tiger Global・Madrona・Sapphire Venturesなどが参加し、AIエージェント向け検索API企業Exaが評価額70億ドルで5億ドルのシリーズDを調達したと12月9日に報じられた。7か月前の評価額から3倍超に増加している。"
     },
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "非同期ツール呼び出し(Async tools)が一般提供、実行中も他作業を継続可能に",
+      "title": "Claude Managed Agentsのカスタムツールがauto含む権限ポリシーに対応(beta)",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "12月9日、ツールの実行中でもアプリがClaudeに「まだ実行中」と伝え後から結果を返せる非同期ツール機能が一般提供となり、Claudeは待機中も他の作業を続けられるようになった。"
+      "summary": "12月9日、Claude Managed Agentsのカスタムツールで、autoを含むあらゆる権限ポリシーを使えるようになった(beta)。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "claude -pが別アカウント/APIキーのセッション続行前に停止するように",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.341",
+      "source": "Claude Code公式changelog(v2.1.341)",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "v2.1.341で、claude -pは以前と別のアカウントやAPIキーのセッションを続行しようとする場合に処理を停止するようになった。続行するには--allow-account-switchまたはCLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1を指定する。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -72,6 +126,51 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
       "summary": "対象のEnterprise組織は、Compliance APIを通じてアップロードされたファイルに付与されたMicrosoft Purviewの機密ラベルを取得できるようになった(beta)。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー「AIの暗号解読の進展は危険であり好機でもある」",
+      "url": "https://schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIによる最近の暗号解読の成果それ自体は驚くことではなく、攻撃手法の進歩や部分的な破りも暗号研究の通常の進歩だと論じる。真の好機はAI主導の攻撃から学んでより良いアルゴリズムを設計することであり、真の課題はその進歩が加速する中でcrypto agility(暗号の俊敏な更新)を通じて対策をより速く展開することだとしている。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "統合版Claudeが顧客管理の暗号化キー(CMEK)に対応(GA)",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "12月9日、統合版Claudeが顧客管理の暗号化キー(CMEK)に一般提供として対応した。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "IP Allowlist APIがbeta公開、Admin APIからIP制限を管理可能に",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Claude EnterpriseおよびClaude ConsoleでAdmin APIを使ってIPアローリストを管理できるIP Allowlist APIがbeta公開された。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Windowsでバックスラッシュを二重にしたBashコマンドの大半を拒否するように",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.341",
+      "source": "Claude Code公式changelog(v2.1.341)",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "v2.1.341で、WindowsではPreToolUseフックが、バックスラッシュを二重にして権限チェックを回避しようとするBashコマンドの大半を拒否するようになった。該当する既存フックがあれば削除が推奨される。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サンドボックス化コマンドが保存済みSSH/クラウドログインを既定で読まなくなった",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.341",
+      "source": "Claude Code公式changelog(v2.1.341)",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "v2.1.341で、サンドボックス化されたコマンドは保存済みのSSHやクラウドのログイン情報をデフォルトで読み取らなくなった。必要な場合はsandbox.filesystem.allowReadなどで明示的に許可する必要がある。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -85,15 +184,6 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "IP Allowlist APIがbeta公開、Admin APIからIP制限を管理可能に",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "Claude EnterpriseおよびClaude ConsoleでAdmin APIを使ってIPアローリストを管理できるIP Allowlist APIがbeta公開された。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
       "title": "Microsoft 365コネクタの書き込みツールが12/9から既定で段階的に有効化",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
@@ -101,40 +191,22 @@
       "summary": "11月9日以前に追加され「常に確認」設定のままになっているMicrosoft 365コネクタについて、12月9日からこれまで既定オフだった書き込みツールが段階的に有効化される。意図せず書き込み権限が増えることになるため、管理者は設定の確認が必要。"
     },
     {
-      "categoryId": "cat-ai-products",
+      "categoryId": "cat-ai-coding-tools",
       "kind": "news",
-      "title": "Claude Managed Agentsのカスタムツールがauto含む権限ポリシーに対応(beta)",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
+      "title": "Codex CLI rust-v0.175.0でcodex exec --cloudによるクラウド実行に対応",
+      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.175.0",
+      "source": "Havoptic (OpenAI Codex CLI changelog)",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "12月9日、Claude Managed Agentsのカスタムツールで、autoを含むあらゆる権限ポリシーを使えるようになった(beta)。"
+      "summary": "12月9日リリースのrust-v0.175.0で、codex exec --cloudによりスクリプトからCloudタスクを実行・再開でき、JSON出力のストリーミングにも対応した。/diffでステージ済み・未ステージ・未追跡の変更をどのサブディレクトリからでも確認できるようになり、古いcloud/applyコマンドは削除された。"
     },
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "Security Centerが一般提供開始、組織のセキュリティ設定を一元確認",
+      "title": "非同期ツール呼び出し(Async tools)が一般提供、実行中も他作業を継続可能に",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "Claude EnterpriseのSecurity Centerが正式リリースされた。Owner権限者が選んだメンバーに閲覧権限を付与でき、chat・Cowork・Claude Codeにまたがるセキュリティ設定をまとめて確認できる。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "統合版Claudeが顧客管理の暗号化キー(CMEK)に対応(GA)",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "12月9日、統合版Claudeが顧客管理の暗号化キー(CMEK)に一般提供として対応した。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "claude -pが別アカウント/APIキーのセッション続行前に停止するように",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.341",
-      "source": "Claude Code公式changelog(v2.1.341)",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "v2.1.341で、claude -pは以前と別のアカウントやAPIキーのセッションを続行しようとする場合に処理を停止するようになった。続行するには--allow-account-switchまたはCLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1を指定する。"
+      "summary": "12月9日、ツールの実行中でもアプリがClaudeに「まだ実行中」と伝え後から結果を返せる非同期ツール機能が一般提供となり、Claudeは待機中も他の作業を続けられるようになった。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -146,22 +218,22 @@
       "summary": "v2.1.341で追加されたcustomHeadersHelper設定を使うと、モデルへのリクエストにHTTPヘッダーを付与するコマンドを指定できる。短期間だけ有効なトークンを必要とするLLMゲートウェイ経由の利用に向く。"
     },
     {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "サンドボックス化コマンドが保存済みSSH/クラウドログインを既定で読まなくなった",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.341",
-      "source": "Claude Code公式changelog(v2.1.341)",
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Security Centerが一般提供開始、組織のセキュリティ設定を一元確認",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "v2.1.341で、サンドボックス化されたコマンドは保存済みのSSHやクラウドのログイン情報をデフォルトで読み取らなくなった。必要な場合はsandbox.filesystem.allowReadなどで明示的に許可する必要がある。"
+      "summary": "Claude EnterpriseのSecurity Centerが正式リリースされた。Owner権限者が選んだメンバーに閲覧権限を付与でき、chat・Cowork・Claude Codeにまたがるセキュリティ設定をまとめて確認できる。"
     },
     {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Windowsでバックスラッシュを二重にしたBashコマンドの大半を拒否するように",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.341",
-      "source": "Claude Code公式changelog(v2.1.341)",
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、ChatGPT・Codexの1回の問い合わせあたりの電力・水使用量を実測ベースで推計",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "source": "OpenAI公式ブログ",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "v2.1.341で、WindowsではPreToolUseフックが、バックスラッシュを二重にして権限チェックを回避しようとするBashコマンドの大半を拒否するようになった。該当する既存フックがあれば削除が推奨される。"
+      "summary": "OpenAIは実データに基づき、ChatGPT・Codexへの1回の問い合わせで中央値約0.33ワット時の電力と約0.002ミリリットルの施設内水を使うと推計した。既存研究で数値が大きく異なるのは測定範囲や前提条件の違いによるとし、ソフトウェアの効率改善も進んでいると説明している。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -173,22 +245,22 @@
       "summary": "マレーシアの新聞New Straits Timesのコラムで、『Super AI』時代における制度・ガバナンスの欠如(deficits)が論じられている。見出しからは、既存の制度枠組みが急速なAIの発展に追いついていないという問題意識が読み取れる。"
     },
     {
-      "categoryId": "cat-ai-coding-tools",
-      "kind": "news",
-      "title": "Gemini CLI v0.73.0でセキュリティチェック強化とsession/close追加",
-      "url": "https://geminicli.com/docs/changelogs/",
-      "source": "Gemini CLI公式changelog",
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Accept editsモードでmvコマンドも確認が必須に(無人実行は要allowルール)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "12月8日リリースのv0.73.0で、セキュリティチェックが強化されたほか、Windows対応の改善やsession/close機能が追加された。直前のv0.72.1はv0.72.0系列への小さなパッチだった。"
+      "summary": "v2.1.340で、Accept edits(自動編集承認)モードでもmvコマンド実行前に毎回確認を求めるよう変更された。ヘッドレス・バックグラウンド・スケジュール実行ではBash(mv *)のようなallowルールを追加しないと処理が止まってしまうため、定期タスクでmvを使っている場合は設定の見直しが必要。"
     },
     {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Claude Tag(Slack連携)が一般提供開始",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サードパーティのプラグイン一覧変更が新バージョン/再インストール時のみ反映に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "12月8日、Team/EnterpriseユーザーがSlackのチャンネルでClaudeをタグ付けして作業を割り当てられる「Claude Tag」が一般提供(GA)となった。"
+      "summary": "v2.1.340で、サードパーティのマーケットプレイスにあるプラグインの説明文などへの変更が、以後は新バージョンの公開か再インストール時にしか反映されなくなった。導入済みプラグインの挙動が勝手に変わる心配は減る一方、更新内容に気づきにくくなる点には注意したい。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -202,20 +274,47 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
+      "title": "Claude Tag(Slack連携)が一般提供開始",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "12月8日、Team/EnterpriseユーザーがSlackのチャンネルでClaudeをタグ付けして作業を割り当てられる「Claude Tag」が一般提供(GA)となった。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Gemini CLI v0.73.0でセキュリティチェック強化とsession/close追加",
+      "url": "https://geminicli.com/docs/changelogs/",
+      "source": "Gemini CLI公式changelog",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "12月8日リリースのv0.73.0で、セキュリティチェックが強化されたほか、Windows対応の改善やsession/close機能が追加された。直前のv0.72.1はv0.72.0系列への小さなパッチだった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Skills/commands/agentsのfrontmatterが64KB超で読み込み不可に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "v2.1.340で、SKILL.mdやカスタムコマンド・エージェント定義のfrontmatterが64KBを超える場合、そのファイルが読み込まれなくなった。巨大なfrontmatterを持つカスタム定義を使っている場合は分割などの対応が必要になる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Windowsでのbackslash処理がGit Bash準拠に変更(破壊的変更)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "v2.1.340で、WindowsでのBashコマンドにおけるバックスラッシュの扱いがGit Bashに合わせて変更された。二重バックスラッシュを含むコマンドを使うスキルや指示がある場合、挙動が変わっていないか確認が必要。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
       "title": "Claudeの利用ポリシー改定とサイバー面の安全対策強化(暗号解読対策)",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-08T00:00:00Z",
       "summary": "12月8日、広く使われている暗号を破る新たな手法を防ぐ目的で、Claudeの利用ポリシー(Usage Policy)が改定され、サイバー面の安全対策が拡張された。同時期にAnthropicとOpenAIが、未公開モデルがインターネット暗号の数学的弱点を発見したと共同声明を出しており、関連する対応とみられる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Accept editsモードでmvコマンドも確認が必須に(無人実行は要allowルール)",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "v2.1.340で、Accept edits(自動編集承認)モードでもmvコマンド実行前に毎回確認を求めるよう変更された。ヘッドレス・バックグラウンド・スケジュール実行ではBash(mv *)のようなallowルールを追加しないと処理が止まってしまうため、定期タスクでmvを使っている場合は設定の見直しが必要。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -236,42 +335,6 @@
       "summary": "v2.1.340で追加されたlockedEffortLevelという管理設定を使うと、組織の管理者がユーザーのeffort(思考の労力)レベルを固定できるようになった。コスト超過を防ぎたい組織での一括管理に使える。"
     },
     {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Skills/commands/agentsのfrontmatterが64KB超で読み込み不可に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "v2.1.340で、SKILL.mdやカスタムコマンド・エージェント定義のfrontmatterが64KBを超える場合、そのファイルが読み込まれなくなった。巨大なfrontmatterを持つカスタム定義を使っている場合は分割などの対応が必要になる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "サードパーティのプラグイン一覧変更が新バージョン/再インストール時のみ反映に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "v2.1.340で、サードパーティのマーケットプレイスにあるプラグインの説明文などへの変更が、以後は新バージョンの公開か再インストール時にしか反映されなくなった。導入済みプラグインの挙動が勝手に変わる心配は減る一方、更新内容に気づきにくくなる点には注意したい。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Windowsでのbackslash処理がGit Bash準拠に変更(破壊的変更)",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "v2.1.340で、WindowsでのBashコマンドにおけるバックスラッシュの扱いがGit Bashに合わせて変更された。二重バックスラッシュを含むコマンドを使うスキルや指示がある場合、挙動が変わっていないか確認が必要。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "CoreWeaveがJane Street引受で30億ドルの株式・ワラント発行",
-      "url": "https://aifunding.me/insights/december-2026",
-      "source": "aifunding.me / 各種報道",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "summary": "クラウドAIインフラ企業CoreWeaveが12月7日、Jane Streetを引受先とする30億ドル規模の株式・ワラント発行を実施したと報じられた。2027年までのAIインフラ受注残(バックログ)を賄う資金調達の一環とされる。"
-    },
-    {
       "categoryId": "cat-ai-industry",
       "kind": "news",
       "title": "データキュレーションのDatologyAIが評価額10億ドルで1億ドルのシリーズBを調達",
@@ -281,31 +344,13 @@
       "summary": "企業が自社データで独自AIモデルを訓練するのを支援するデータキュレーション企業DatologyAIが、評価額10億ドル(ユニコーン入り)で1億ドルのシリーズBを調達したと12月7日に報じられた。"
     },
     {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AI「同僚」のViktorが評価額20億ドルで1億ドルのシリーズBを調達",
-      "url": "https://aifunding.me/insights/december-2026",
-      "source": "aifunding.me / letsdatascience.com",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "summary": "SlackやTeamsに常駐するAIの「同僚」を提供するViktorが、評価額20億ドルで1億ドルのシリーズBを調達したと12月7日に報じられた。5月のシリーズA(7500万ドル)からわずか7か月での調達となる。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "tips",
-      "title": "Claude Tagが読み取り専用のGitHubアクセスに対応",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "summary": "12月7日、Team/Enterprise管理者は、SlackでClaudeにGitHubリポジトリについて質問させつつ、変更はさせない読み取り専用アクセスを設定できるようになった。"
-    },
-    {
       "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "権限確認プロンプトが未送信メッセージがある間は表示を待つように",
+      "kind": "news",
+      "title": "v2.1.339でHaiku 5.5がBedrock/Vertex/Foundryの/modelに追加、VS Code新UIも拡充",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-07T00:00:00Z",
-      "summary": "v2.1.339で、入力欄に送信前のメッセージが残っている間は権限確認プロンプトの表示が待たれるようになった。書きかけのメッセージが確認ダイアログの割り込みで失われる事故を防げる。"
+      "summary": "v2.1.339(12/7)で、Bedrock/Vertex/Foundry上のHaiku 5.5が/modelから選択できるようになった。VS Codeの新UIには提案フォローアップタスク、チャット内検索、セッション名変更、MCP入力フォームなどが追加された。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -318,12 +363,39 @@
     },
     {
       "categoryId": "cat-claude-code",
-      "kind": "news",
-      "title": "v2.1.339でHaiku 5.5がBedrock/Vertex/Foundryの/modelに追加、VS Code新UIも拡充",
+      "kind": "tips",
+      "title": "権限確認プロンプトが未送信メッセージがある間は表示を待つように",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-07T00:00:00Z",
-      "summary": "v2.1.339(12/7)で、Bedrock/Vertex/Foundry上のHaiku 5.5が/modelから選択できるようになった。VS Codeの新UIには提案フォローアップタスク、チャット内検索、セッション名変更、MCP入力フォームなどが追加された。"
+      "summary": "v2.1.339で、入力欄に送信前のメッセージが残っている間は権限確認プロンプトの表示が待たれるようになった。書きかけのメッセージが確認ダイアログの割り込みで失われる事故を防げる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AI「同僚」のViktorが評価額20億ドルで1億ドルのシリーズBを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me / letsdatascience.com",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "SlackやTeamsに常駐するAIの「同僚」を提供するViktorが、評価額20億ドルで1億ドルのシリーズBを調達したと12月7日に報じられた。5月のシリーズA(7500万ドル)からわずか7か月での調達となる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "CoreWeaveがJane Street引受で30億ドルの株式・ワラント発行",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me / 各種報道",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "クラウドAIインフラ企業CoreWeaveが12月7日、Jane Streetを引受先とする30億ドル規模の株式・ワラント発行を実施したと報じられた。2027年までのAIインフラ受注残(バックログ)を賄う資金調達の一環とされる。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "tips",
+      "title": "Claude Tagが読み取り専用のGitHubアクセスに対応",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "12月7日、Team/Enterprise管理者は、SlackでClaudeにGitHubリポジトリについて質問させつつ、変更はさせない読み取り専用アクセスを設定できるようになった。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -353,13 +425,40 @@
       "summary": "12月5日、OpenAIとAnthropicは、両社の未公開モデルがそれぞれ独立にインターネット暗号を支える数学の弱点を発見したと共同声明を発表した。弱点自体は以前から存在しており、NISTのポスト量子暗号標準には影響せず一般への直接的な脅威ではないとしつつ、米政府に報告済みで、自社システムは2027年前半までにポスト量子暗号へ移行するとしている。"
     },
     {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Inference hooksがclaude.aiへのファイルアップロードを事前チェック可能に(beta)",
+      "url": "https://support.claude.com/en/articles/16059458-inference-hooks-overview",
+      "source": "Claude公式サポート / Claude公式changelog",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "12月4日、組織のエンドポイントが対象ファイルのアップロードをClaudeが保存する前に拒否できるよう、Inference hooksのチェック対象がアップロードファイルにも拡張された(beta)。Claude Enterprise向けのインラインDLP(データ漏洩防止)機能の一部。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "Anthropic共同創業者Kaplan氏、「ロスだけでは危険度を測れない」とOpenAIに応答",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic(Jared Kaplan)",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "Anthropicの共同創業者でチーフサイエンスオフィサーのJared Kaplan氏は、OpenAIが提案した「事前学習ロスでフロンティア開発のペースを測る」案について、RLによる能力向上を見落とし操作されうる点を指摘し、各社をよりリスクの高いRL重視へ向かわせかねないと論じた。ロスに加えてECIや回避能力評価、AIによるAI研究加速度、専属評価者による継続監視を組み合わせるべきだと提案している。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "claude -p/SDKがauto mode未確認時にis_error:trueで終了するように",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "v2.1.337(12/4)で、claude -pやSDK実行時にauto modeがアクションの安全性を確認できなかった場合、終了コード1とis_error:trueを返すようになった。元の挙動に戻すにはCLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1を設定する。無人実行でのサイレントな見落としを防げる。"
+    },
+    {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
-      "title": "Codex CLI rust-v0.174.0でターミナルからCloudチャット対応",
-      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.174.0",
-      "source": "Havoptic (OpenAI Codex CLI changelog)",
+      "title": "GitHub Copilot CLIが12月前半にv1.0.118〜120を連続リリース",
+      "url": "https://labmemo.com/github-copilot-cli-updates-2026-12/",
+      "source": "labmemo.com",
       "publishedAt": "2026-12-04T00:00:00Z",
-      "summary": "12月4日リリースのrust-v0.174.0で、ターミナルから--cloudでCloudチャットを開始・再開でき、--envで環境を選べるようになった。/diffをチャット横に表示、/statusでレート制限や権限をタブ表示する機能も追加された。"
+      "summary": "12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -373,38 +472,11 @@
     {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
-      "title": "GitHub Copilot CLIが12月前半にv1.0.118〜120を連続リリース",
-      "url": "https://labmemo.com/github-copilot-cli-updates-2026-12/",
-      "source": "labmemo.com",
+      "title": "Codex CLI rust-v0.174.0でターミナルからCloudチャット対応",
+      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.174.0",
+      "source": "Havoptic (OpenAI Codex CLI changelog)",
       "publishedAt": "2026-12-04T00:00:00Z",
-      "summary": "12/1のv1.0.118で簡潔なツール呼び出し表示が既定になり、12/2のv1.0.119でターミナル再起動後のセッション自動再開と/moveコマンドのファイル削除バグ修正が入った。12/4のv1.0.120では拡張機能のプリロードと承認スコープのオプションが追加され、MCP・セッション・設定まわりの修正も多数含まれる。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "Anthropic共同創業者Kaplan氏、「ロスだけでは危険度を測れない」とOpenAIに応答",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "Anthropic(Jared Kaplan)",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "summary": "Anthropicの共同創業者でチーフサイエンスオフィサーのJared Kaplan氏は、OpenAIが提案した「事前学習ロスでフロンティア開発のペースを測る」案について、RLによる能力向上を見落とし操作されうる点を指摘し、各社をよりリスクの高いRL重視へ向かわせかねないと論じた。ロスに加えてECIや回避能力評価、AIによるAI研究加速度、専属評価者による継続監視を組み合わせるべきだと提案している。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Inference hooksがclaude.aiへのファイルアップロードを事前チェック可能に(beta)",
-      "url": "https://support.claude.com/en/articles/16059458-inference-hooks-overview",
-      "source": "Claude公式サポート / Claude公式changelog",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "summary": "12月4日、組織のエンドポイントが対象ファイルのアップロードをClaudeが保存する前に拒否できるよう、Inference hooksのチェック対象がアップロードファイルにも拡張された(beta)。Claude Enterprise向けのインラインDLP(データ漏洩防止)機能の一部。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "news",
-      "title": "claude -p/SDKがauto mode未確認時にis_error:trueで終了するように",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "summary": "v2.1.337(12/4)で、claude -pやSDK実行時にauto modeがアクションの安全性を確認できなかった場合、終了コード1とis_error:trueを返すようになった。元の挙動に戻すにはCLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1を設定する。無人実行でのサイレントな見落としを防げる。"
+      "summary": "12月4日リリースのrust-v0.174.0で、ターミナルから--cloudでCloudチャットを開始・再開でき、--envで環境を選べるようになった。/diffをチャット横に表示、/statusでレート制限や権限をタブ表示する機能も追加された。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -414,42 +486,6 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-04T00:00:00Z",
       "summary": "v2.1.337(12/4)で、ターミナルの/plugin installがgit@・https://・owner/repo形式のgitアドレスを直接指定してインストールできるようになった。あわせて、デスクトップ・クラウド・Remote Controlセッションでスキル実行を『バックグラウンドで実行』できる機能が追加され、スキルのfrontmatterでbackground: falseを指定すれば従来通り会話内に留めることもできる。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "OpenAI、AIの「アラインメント」を測る3つの手法を解説",
-      "url": "https://openai.com/index/how-we-measure-alignment/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "summary": "OpenAIは、既知の失敗パターンに対する静的評価、学習中・実運用中のモニタリング(実際の会話を匿名化して行う擬似デプロイを含む)、まれな問題行動を引き出そうとするAIエージェントによる敵対的監査という3つの手法でアラインメントを測定していると説明した。モデルがテストされていることを察知してしまうなど各手法に限界があるとしつつ、組み合わせることで単独より強い裏付けが得られるとしている。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "セキュリティのAikidoが評価額40億ドルで3.7億ドルを調達",
-      "url": "https://securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "summary": "ベルギー発のサイバーセキュリティ企業Aikido Securityが、PSG Equity主導のシリーズCで3.7億ドルを調達し評価額40億ドルに達したと報じられた。AIエージェントがコード・クラウド・アプリの実害あるリスクを検出し、パッチの作成・テスト・デプロイまで自動で行うプラットフォームを提供する。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AI推論基盤のBasetenが評価額300億ドルで30億ドルを調達",
-      "url": "https://techfundingnews.com/baseten-raises-3b-at-30b-now-worth-nearly-twice-rival-fireworks-ai/",
-      "source": "techfundingnews.com",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "summary": "AIモデルの推論インフラを提供するBasetenが、Series Gラウンドで30億ドルを調達し評価額300億ドルに達したと12月3日に報じられた。6月時点の評価額130億ドルから約2.3倍に増加しており、競合Fireworks AIのほぼ2倍の評価額になったという。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達",
-      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
-      "source": "The Next Web",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "summary": "AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -470,6 +506,33 @@
       "summary": "v2.1.336(12/3)で、Enterprise Admin Consoleから組織全体に配布する設定にHooksとステータスラインが追加された。/modelは使用中のものを除き廃止予定モデルを一覧から除外するようになり、WebFetchはデータが30秒届かないと打ち切るよう改善された(CLAUDE_CODE_WEBFETCH_SILENCE_MSで調整可能)。"
     },
     {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達",
+      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AI推論基盤のBasetenが評価額300億ドルで30億ドルを調達",
+      "url": "https://techfundingnews.com/baseten-raises-3b-at-30b-now-worth-nearly-twice-rival-fireworks-ai/",
+      "source": "techfundingnews.com",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "AIモデルの推論インフラを提供するBasetenが、Series Gラウンドで30億ドルを調達し評価額300億ドルに達したと12月3日に報じられた。6月時点の評価額130億ドルから約2.3倍に増加しており、競合Fireworks AIのほぼ2倍の評価額になったという。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "セキュリティのAikidoが評価額40億ドルで3.7億ドルを調達",
+      "url": "https://securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round",
+      "source": "SecurityWeek",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "ベルギー発のサイバーセキュリティ企業Aikido Securityが、PSG Equity主導のシリーズCで3.7億ドルを調達し評価額40億ドルに達したと報じられた。AIエージェントがコード・クラウド・アプリの実害あるリスクを検出し、パッチの作成・テスト・デプロイまで自動で行うプラットフォームを提供する。"
+    },
+    {
       "categoryId": "cat-claude-code",
       "kind": "news",
       "title": "claude mcp add --webや/access、Interruptフックなど追加",
@@ -479,13 +542,31 @@
       "summary": "v2.1.335(12/3)で、claude mcp add --webによりリモートMCPサーバーをclaude.aiコネクタとして追加できるようになり、/model・/effort・/mcp等の引数がTab補完に対応、ターンが中断された際に発火するInterruptフックイベントが追加された。/accessでアカウントの検証プログラムを確認できるようにもなり、Computer useの承認は2時間(クリップボード・システムショートカットは30分)で失効するよう変更された。"
     },
     {
-      "categoryId": "cat-ai-coding-tools",
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "Zviによる週刊AI論考『AI #197: Beware the Handover』",
+      "url": "https://www.lesswrong.com/posts/aFnYtStpovKy7fnYf/ai-197-beware-the-handover",
+      "source": "LessWrong (Zvi Mowshowitz)",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "ブロガーのZvi Mowshowitz氏による週刊AI論考で、ポスト量子暗号への警鐘、新しいフロンティアモデル、Dario Amodei氏のペーシング論、METRによるAI研究開発能力の急速な向上などを取り上げている。超知能への『権限委譲(handover)』を安全に実現する方法は誰も持っていないとして、それを計画として据えることに警鐘を鳴らしている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、AIの「アラインメント」を測る3つの手法を解説",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "OpenAIは、既知の失敗パターンに対する静的評価、学習中・実運用中のモニタリング(実際の会話を匿名化して行う擬似デプロイを含む)、まれな問題行動を引き出そうとするAIエージェントによる敵対的監査という3つの手法でアラインメントを測定していると説明した。モデルがテストされていることを察知してしまうなど各手法に限界があるとしつつ、組み合わせることで単独より強い裏付けが得られるとしている。"
+    },
+    {
+      "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "Codex CLI rust-v0.173.0でブロッキングフックとMCP接続共有に対応",
-      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.173.0",
-      "source": "Havoptic (OpenAI Codex CLI changelog)",
+      "title": "OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "source": "OpenAI公式ブログ",
       "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "12月2日リリースのrust-v0.173.0で、同期的なPreToolUseフックの失敗でツール実行を止められるブロッキングフックが追加され、MCP接続が既定で共有されるようになった。カスタムステータスラインの左寄せ・中央・右寄せ配置や、config serverからのOAuthエンドポイント自動検出にも対応した。"
+      "summary": "OpenAIとSalesforceが提携を拡大し、営業・マーケティング・収益管理のワークフローをChatGPTに統合する強化版Salesforceプラグイン(ベータ)や音声機能、プロアクティブエージェント「dots」を導入する。Salesforceは自社の全従業員にChatGPT EnterpriseとCodexを提供し、OpenAIのセキュリティパートナープログラム「Daybreak」にも参加する。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -495,6 +576,24 @@
       "source": "Havoptic (GitHub Copilot CLI changelog)",
       "publishedAt": "2026-12-02T00:00:00Z",
       "summary": "12月2日リリースのv1.0.119で、セッション途中からツールの対象ディレクトリを別の既存ディレクトリへ移せる設定や、送信済み・キャンセル済みプロンプトを新しい順にUpキーで呼び出せる機能が追加。Assisted PermissionsはCopilotへの回答を考慮し、明示的なenterprise「ask」ルールに合致する操作は自動承認しないよう改善された。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "企業のフロンティアモデル利用、7か月で3.5倍に増加(OpenAI調査)",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "source": "OpenAI Economic Research",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "OpenAIの調査によると、アクティブな法人ユーザー1人あたりの週次フロンティア推論モデル利用は4月20日から11月22日の間に3.5倍に増加し、全体のリクエスト増加(1.4倍)を大きく上回った。エンジニアリングやITなど技術系部門ほど利用頻度が高く、GDPvalベンチマークでの性能向上が大きい部門ほど利用の伸びも速い傾向が見られたが、19部門間の相関係数は0.34にとどまり、ベンチマークだけでは説明しきれない面もあるという。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "ChatGPTのプロアクティブアシスタント「dots」が全世界のPlusに展開",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "ChatGPTの常駐型プロアクティブアシスタント「dots」が、請求書の追跡や約束事のフォローアップ、連携アプリ・サイトを横断したメッセージ下書き作成などを行う機能として、Plusプラン全世界・Pro/Businessプランへ展開され、Enterpriseでは既定で有効になる。承認制のチェックアウトやSlack/iMessage経由でのアクセス、アクティビティ表示なども追加された。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -508,11 +607,29 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
-      "title": "企業のフロンティアモデル利用、7か月で3.5倍に増加(OpenAI調査)",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
-      "source": "OpenAI Economic Research",
+      "title": "データ基盤のEonが評価額70億ドルで2.5億ドルを調達",
+      "url": "https://www.ynetnews.com/business/article/rk4zsuayqx",
+      "source": "ynetnews",
       "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "OpenAIの調査によると、アクティブな法人ユーザー1人あたりの週次フロンティア推論モデル利用は4月20日から11月22日の間に3.5倍に増加し、全体のリクエスト増加(1.4倍)を大きく上回った。エンジニアリングやITなど技術系部門ほど利用頻度が高く、GDPvalベンチマークでの性能向上が大きい部門ほど利用の伸びも速い傾向が見られたが、19部門間の相関係数は0.34にとどまり、ベンチマークだけでは説明しきれない面もあるという。"
+      "summary": "イスラエル発のデータインフラ企業Eonが、Georgian主導で2.5億ドルを調達し評価額70億ドル(前年の40億ドルから上昇)に達したと12月2日に報じられた。データバックアップ・AI向けデータ整備に加え、AIエージェントを模擬環境でテストするEraというプラットフォームも提供する。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "2026年12月のAI資金調達、Outset・Ora・KERNELなど大型シリーズが相次ぐ",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "2026年12月の資金調達まとめによると、エンタープライズAIのOutsetが8000万ドルのシリーズC(Scale Venture Partners主導)、AIインフラのOraが評価額4.35億ドルで5000万ドルのシリーズA(Bessemer主導)、同じくAIインフラのKERNELが評価額6億ドルで6000万ドルのシリーズB(Lightspeed主導)を調達するなど、月初から大型ラウンドが相次いでいる。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Codex CLI rust-v0.173.0でブロッキングフックとMCP接続共有に対応",
+      "url": "https://www.havoptic.com/r/openai-codex-rust-v0.173.0",
+      "source": "Havoptic (OpenAI Codex CLI changelog)",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "12月2日リリースのrust-v0.173.0で、同期的なPreToolUseフックの失敗でツール実行を止められるブロッキングフックが追加され、MCP接続が既定で共有されるようになった。カスタムステータスラインの左寄せ・中央・右寄せ配置や、config serverからのOAuthエンドポイント自動検出にも対応した。"
     },
     {
       "categoryId": "cat-ai-industry",
@@ -526,15 +643,6 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
-      "title": "データ基盤のEonが評価額70億ドルで2.5億ドルを調達",
-      "url": "https://www.ynetnews.com/business/article/rk4zsuayqx",
-      "source": "ynetnews",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "イスラエル発のデータインフラ企業Eonが、Georgian主導で2.5億ドルを調達し評価額70億ドル(前年の40億ドルから上昇)に達したと12月2日に報じられた。データバックアップ・AI向けデータ整備に加え、AIエージェントを模擬環境でテストするEraというプラットフォームも提供する。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
       "title": "Amazon・Anthropic・Google・OpenAIなど9社がポスト量子暗号移行へ共同声明",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "source": "Anthropic公式ニュース",
@@ -542,31 +650,13 @@
       "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社が12月2日、NISTのポスト量子暗号(PQC)標準への早期移行を求める米政府方針を支持する共同声明を発表し、各組織・政府機関の移行支援に取り組むとした。"
     },
     {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "2026年12月のAI資金調達、Outset・Ora・KERNELなど大型シリーズが相次ぐ",
-      "url": "https://aifunding.me/insights/december-2026",
-      "source": "aifunding.me",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "2026年12月の資金調達まとめによると、エンタープライズAIのOutsetが8000万ドルのシリーズC(Scale Venture Partners主導)、AIインフラのOraが評価額4.35億ドルで5000万ドルのシリーズA(Bessemer主導)、同じくAIインフラのKERNELが評価額6億ドルで6000万ドルのシリーズB(Lightspeed主導)を調達するなど、月初から大型ラウンドが相次いでいる。"
-    },
-    {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "ChatGPTのプロアクティブアシスタント「dots」が全世界のPlusに展開",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "ChatGPTの常駐型プロアクティブアシスタント「dots」が、請求書の追跡や約束事のフォローアップ、連携アプリ・サイトを横断したメッセージ下書き作成などを行う機能として、Plusプラン全世界・Pro/Businessプランへ展開され、Enterpriseでは既定で有効になる。承認制のチェックアウトやSlack/iMessage経由でのアクセス、アクティビティ表示なども追加された。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "OpenAIとSalesforceが提携を拡大し、営業・マーケティング・収益管理のワークフローをChatGPTに統合する強化版Salesforceプラグイン(ベータ)や音声機能、プロアクティブエージェント「dots」を導入する。Salesforceは自社の全従業員にChatGPT EnterpriseとCodexを提供し、OpenAIのセキュリティパートナープログラム「Daybreak」にも参加する。"
+      "title": "ClaudeがApple Watchに対応、全プランで利用可能に",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "12/1付で、ClaudeアプリがApple Watchに対応し、全プランで利用できるようになった。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -587,22 +677,13 @@
       "summary": "ロンドン拠点のAries Globalが、General CatalystのCustomer Value Fund主導で5億ドルを調達したと12月1日に報じられた。グループ企業の買収とAI導入、欧米での事業拡大に充てるという。"
     },
     {
-      "categoryId": "cat-ai-products",
+      "categoryId": "cat-claude-code",
       "kind": "news",
-      "title": "ClaudeがApple Watchに対応、全プランで利用可能に",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
+      "title": "/modelに検索ボックス、auto-compactの既定値が400K付近に変更",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "12/1付で、ClaudeアプリがApple Watchに対応し、全プランで利用できるようになった。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Claude DesignがClaude本体に統合、単体サイトは12/14終了",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "12/1付で、スタンドアロンだったClaude DesignがClaude本体の機能として統合された。単体サイト(claude.ai/design)は12月14日に終了する。"
+      "summary": "v2.1.334(12/1)で、/modelの一覧が25モデルを超えると検索ボックスが表示されるようになった。/configにAuto-compactウィンドウの行が追加され、1Mトークン対応モデルの多くでauto-compactの既定しきい値が40万トークン付近に変更された(順次展開中)。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -623,40 +704,31 @@
       "summary": "OpenAIとAWSが提携を拡大し、Amazon Bedrock上でOpenAIのサイバーセキュリティ向けモデルを提供するほか、対象顧客向けに最大2,500万ドル相当のAWSクレジットを用意し、共同のフォワードデプロイ型エンジニアリングプログラムも実施する。"
     },
     {
-      "categoryId": "cat-claude-code",
+      "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "/modelに検索ボックス、auto-compactの既定値が400K付近に変更",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
+      "title": "Claude DesignがClaude本体に統合、単体サイトは12/14終了",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
       "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "v2.1.334(12/1)で、/modelの一覧が25モデルを超えると検索ボックスが表示されるようになった。/configにAuto-compactウィンドウの行が追加され、1Mトークン対応モデルの多くでauto-compactの既定しきい値が40万トークン付近に変更された(順次展開中)。"
+      "summary": "12/1付で、スタンドアロンだったClaude DesignがClaude本体の機能として統合された。単体サイト(claude.ai/design)は12月14日に終了する。"
     },
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "クラウド経由のSonnet 5/5.5セッションが既定でAuto Mode起動に",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.332",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-30",
-      "summary": "v2.1.332で、Bedrock Mantle・Agent Platform・FoundryでSonnet 5または5.5に切り替えたターミナル/VS Codeセッションは、モード未設定の場合に既定でAuto Modeとして起動するようになった。元の挙動を維持したい場合はdisableAutoModeを設定しておく必要がある。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "claude doctorにAPI接続確認セクションが追加",
+      "title": "VS Codeにマージコンフリクト解消のショートカットが追加",
       "url": "https://www.havoptic.com/r/claude-code-2.1.331",
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-30",
-      "summary": "v2.1.331で、claude doctorコマンドがAPIに到達できるかどうかをHTTPステータスやエラー内容とともに報告する新セクションを表示するようになった。ネットワークやプロキシ経由の接続トラブルを疑ったときに、まず確認すべき場所が一つ増える。"
+      "summary": "v2.1.331で、コンフリクトのあるファイルのエディタタイトルやMerge Changesグループに「Resolve Merge Conflicts」ボタンが表示されるようになった。クリックするとそのファイルのコンフリクト解消をClaude Codeに直接依頼できる。"
     },
     {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Code ModeがBedrock/Agent Platform/Foundryのターミナルでも利用可能に",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-30",
-      "summary": "v2.1.331で、JavaScriptコードでツールをまとめて呼び出す実験的なCode Modeが、Amazon Bedrock・Google Cloud Agent Platform・Microsoft Foundry・AWS版Claude Platformのターミナルセッションでも使えるようになった。Anthropic直接契約以外の環境でも、繰り返しの多いツール呼び出しをスクリプト化してレイテンシとトークン消費を抑えられる。"
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "CursorのCLI/エージェントがxAIの「Grok Build」に統合・改称",
+      "url": "https://grok.com/product/build/changelog",
+      "source": "Grok Build公式changelog",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "11月30日、Cursorのターミナルエージェント(Cursor CLI)がxAIの「Grok Build」に統合され、Grok Build 2.0として提供されるようになった。cursor-agent update --channel grokで切り替えると、既存の設定・MCPサーバー・スキル・hooks・セッションを保ったまま移行でき、ログインのインポートや過去チャットの再開にも対応する。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -670,20 +742,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "音声入力(tap-mode)のタイムアウトが60秒/10分に延長",
+      "title": "クラウド経由のSonnet 5/5.5セッションが既定でAuto Mode起動に",
       "url": "https://www.havoptic.com/r/claude-code-2.1.332",
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-30",
-      "summary": "v2.1.332で、tap-modeの音声入力が自動停止するまでの時間が、無音15秒→60秒、合計上限2分→10分へと延長された。考えながら話しても途中で入力が打ち切られにくくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "管理対象プラグインマーケットプレイスが11/30から自動更新に",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-30",
-      "summary": "v2.1.331の告知通り、2026年11月30日以降、管理設定(managed settings)のextraKnownMarketplacesに登録したプラグインマーケットプレイスは既定で自動更新されるようになる。社内/サードパーティのマーケットプレイスを意図せず自動更新させたくない場合は、該当エントリに\"autoUpdate\": falseを設定しておく必要がある。"
+      "summary": "v2.1.332で、Bedrock Mantle・Agent Platform・FoundryでSonnet 5または5.5に切り替えたターミナル/VS Codeセッションは、モード未設定の場合に既定でAuto Modeとして起動するようになった。元の挙動を維持したい場合はdisableAutoModeを設定しておく必要がある。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -693,6 +756,51 @@
       "source": "Claude Code Changelog (GitHub)",
       "publishedAt": "2026-11-30",
       "summary": "v2.1.332で、MCPサーバー自身がスキルを同梱して配布できるbeta機能が追加された。/メニューには「サーバー名:スキル名」の形式で表示され、通常のスキルと区別しつつ併用できる。MCPサーバーを一つ導入するだけで、専用ツールとその使い方の説明(スキル)がセットで手に入るようになる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Code ModeがBedrock/Agent Platform/Foundryのターミナルでも利用可能に",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-30",
+      "summary": "v2.1.331で、JavaScriptコードでツールをまとめて呼び出す実験的なCode Modeが、Amazon Bedrock・Google Cloud Agent Platform・Microsoft Foundry・AWS版Claude Platformのターミナルセッションでも使えるようになった。Anthropic直接契約以外の環境でも、繰り返しの多いツール呼び出しをスクリプト化してレイテンシとトークン消費を抑えられる。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "VS Codeノートブックのセルをワンクリックでチャットに追加",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-30",
+      "summary": "v2.1.331で、ノートブックのセルメニューに「Add Cell to Chat」が追加され、出力やエラーを含むセルをそのままチャットへ添付できるようになった。Jupyter Notebookでのデバッグ依頼が、セル内容をコピペせずに済む分スムーズになる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "VS Codeの「Fix with Claude Code」でエラーをワンクリック相談",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-30",
+      "summary": "v2.1.331のVS Code拡張に、エラー・警告・失敗したテストに対するクイックフィックス「Fix with Claude Code」が追加された。該当箇所の情報がそのままチャット欄に投げ込まれるため、エラーメッセージをコピペして説明する手間が省ける。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "管理対象プラグインマーケットプレイスが11/30から自動更新に",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-30",
+      "summary": "v2.1.331の告知通り、2026年11月30日以降、管理設定(managed settings)のextraKnownMarketplacesに登録したプラグインマーケットプレイスは既定で自動更新されるようになる。社内/サードパーティのマーケットプレイスを意図せず自動更新させたくない場合は、該当エントリに\"autoUpdate\": falseを設定しておく必要がある。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -715,47 +823,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "VS Codeの「Fix with Claude Code」でエラーをワンクリック相談",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
+      "title": "音声入力(tap-mode)のタイムアウトが60秒/10分に延長",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.332",
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-30",
-      "summary": "v2.1.331のVS Code拡張に、エラー・警告・失敗したテストに対するクイックフィックス「Fix with Claude Code」が追加された。該当箇所の情報がそのままチャット欄に投げ込まれるため、エラーメッセージをコピペして説明する手間が省ける。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "VS Codeノートブックのセルをワンクリックでチャットに追加",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-30",
-      "summary": "v2.1.331で、ノートブックのセルメニューに「Add Cell to Chat」が追加され、出力やエラーを含むセルをそのままチャットへ添付できるようになった。Jupyter Notebookでのデバッグ依頼が、セル内容をコピペせずに済む分スムーズになる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "VS Codeにマージコンフリクト解消のショートカットが追加",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-30",
-      "summary": "v2.1.331で、コンフリクトのあるファイルのエディタタイトルやMerge Changesグループに「Resolve Merge Conflicts」ボタンが表示されるようになった。クリックするとそのファイルのコンフリクト解消をClaude Codeに直接依頼できる。"
-    },
-    {
-      "categoryId": "cat-ai-coding-tools",
-      "kind": "news",
-      "title": "CursorのCLI/エージェントがxAIの「Grok Build」に統合・改称",
-      "url": "https://grok.com/product/build/changelog",
-      "source": "Grok Build公式changelog",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "11月30日、Cursorのターミナルエージェント(Cursor CLI)がxAIの「Grok Build」に統合され、Grok Build 2.0として提供されるようになった。cursor-agent update --channel grokで切り替えると、既存の設定・MCPサーバー・スキル・hooks・セッションを保ったまま移行でき、ログインのインポートや過去チャットの再開にも対応する。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
+      "summary": "v2.1.332で、tap-modeの音声入力が自動停止するまでの時間が、無音15秒→60秒、合計上限2分→10分へと延長された。考えながら話しても途中で入力が打ち切られにくくなる。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -765,6 +837,15 @@
       "source": "Bruce Schneier (schneier.com)",
       "publishedAt": "2026-11-30T00:00:00Z",
       "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "claude doctorにAPI接続確認セクションが追加",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.331",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-30",
+      "summary": "v2.1.331で、claude doctorコマンドがAPIに到達できるかどうかをHTTPステータスやエラー内容とともに報告する新セクションを表示するようになった。ネットワークやプロキシ経由の接続トラブルを疑ったときに、まず確認すべき場所が一つ増える。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -778,11 +859,65 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "信頼確認ダイアログがフックの宣言元を警告表示",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.329",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-23",
+      "summary": "v2.1.329(11/19)で、新しいディレクトリを信頼するかどうかの確認ダイアログに、そのフォルダのhooksがどこで宣言されているかを示す警告が追加された。外部から渡されたリポジトリに仕込まれた不審なフックに気付きやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/tasksが定期タスク・loop・forkも一覧表示するように",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.329",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-23",
+      "summary": "v2.1.329(11/19)で、/tasksコマンドがこのセッションの定期タスク・/loopの次回実行・ゴール・会話内のforkまで一覧表示するようになった。xキーで確認の上いずれかを停止できるほか、ヘッダーとフッターの実行中カウントもシェル・モニター・MCP呼び出し・エージェント・ワークフロー・定期タスクを合算した1つの数字にまとめられた。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "ルート直下等へのrmコマンドに承認が必須化",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.330",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-23",
+      "summary": "v2.1.330(11/20)で、ルートディレクトリやホーム、トップレベルフォルダ、作業フォルダを対象にしたrmコマンドの実行に承認が必須になった。無人実行で承認者がいない場合は拒否されるため、自動化中の誤削除事故を防ぎやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "Code Modeがエージェントチーム有効時にも利用可能に",
       "url": "https://www.havoptic.com/r/claude-code-2.1.326",
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-23",
       "summary": "v2.1.326(11/16)で、agent teams機能を有効にした状態でもCode Mode(ClaudeがAPI呼び出しの代わりにJavaScriptコードでツールを呼び出す実験的機能)をオンにできるようになった。両方が有効な既存セッションは自動的にCode Modeで開始されるようになり、今後agent teamsは既定でCode Modeから始まる方向になった。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "2026年11月のAI資金調達、OpenAIの110億ドルなど大型ラウンドが相次ぐ",
+      "url": "https://aifunding.me/insights/november-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "summary": "2026年11月のAI業界資金調達まとめによると、OpenAIが11月6日に110億ドル(ステージ非公表)を調達し月間最大規模に。創薬AIのIsomorphic Labsが11月17日に50億ドルのシリーズCを、AIエージェント企業Sierraが11月23日に評価額300億ドルで18億ドルのシリーズFを調達するなど、記録された175件のラウンド合計で322億ドル規模の資金調達があった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "定期タスク/loopの実行期間が最大30日に延長",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.330",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-23",
+      "summary": "v2.1.330(11/20)で、繰り返し実行される定期タスク(Routines)と/loopの最大実行期間が7日から30日に延長された。ただしこのリリース以前に作成済みのタスクは引き続き7日で終了するため、長期運用したい場合は再作成が必要になる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "ExitWorktreeが未保存の変更があるworktree削除前に確認",
+      "url": "https://www.havoptic.com/r/claude-code-2.1.327",
+      "source": "Havoptic (Claude Code changelog)",
+      "publishedAt": "2026-11-23",
+      "summary": "v2.1.327(11/17)で、ExitWorktreeツールが、コミットされていない変更が残っている可能性のあるworktreeを削除する前に確認を求めるよう変更された。don't-askモードや承認者がいない場合は削除自体が拒否されるため、並列作業中の変更を誤って失うリスクが減る(allowルール・auto mode・bypass permissionsモードでは従来通り許可可能)。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -794,22 +929,13 @@
       "summary": "v2.1.329(11/19)で、対象を指定せずに/code-reviewを実行した場合、多くのモデルでデフォルトブランチとの差分全体をレビューするようになった(複数コミットのブランチで差分を見失う不具合も修正)。また/code-review <PR番号> --fixやPR URLでgh pr diffが失敗・拒否された場合は、レビューを中断して黙って誤った対象をレビューしないよう修正された。"
     },
     {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "easelでMCP結果等をチャート化するmodが標準搭載",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.330",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-23",
-      "summary": "v2.1.330(11/20)で、求められた時やMCPの集計結果に対して自動でチャートを描く組み込みmod「easel」が追加された。Pro/MaxおよびTeam/Enterprise(環境により)のmacOS/Linuxで動作し、自動チャート表示は/configでオフにできる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "ExitWorktreeが未保存の変更があるworktree削除前に確認",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.327",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-23",
-      "summary": "v2.1.327(11/17)で、ExitWorktreeツールが、コミットされていない変更が残っている可能性のあるworktreeを削除する前に確認を求めるよう変更された。don't-askモードや承認者がいない場合は削除自体が拒否されるため、並列作業中の変更を誤って失うリスクが減る(allowルール・auto mode・bypass permissionsモードでは従来通り許可可能)。"
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -832,15 +958,6 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "ルート直下等へのrmコマンドに承認が必須化",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.330",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-23",
-      "summary": "v2.1.330(11/20)で、ルートディレクトリやホーム、トップレベルフォルダ、作業フォルダを対象にしたrmコマンドの実行に承認が必須になった。無人実行で承認者がいない場合は拒否されるため、自動化中の誤削除事故を防ぎやすくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
       "title": "セルフホストランナーのgh apiが既定で無効に変更",
       "url": "https://www.havoptic.com/r/claude-code-2.1.328",
       "source": "Havoptic (Claude Code changelog)",
@@ -850,47 +967,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "定期タスク/loopの実行期間が最大30日に延長",
+      "title": "easelでMCP結果等をチャート化するmodが標準搭載",
       "url": "https://www.havoptic.com/r/claude-code-2.1.330",
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-23",
-      "summary": "v2.1.330(11/20)で、繰り返し実行される定期タスク(Routines)と/loopの最大実行期間が7日から30日に延長された。ただしこのリリース以前に作成済みのタスクは引き続き7日で終了するため、長期運用したい場合は再作成が必要になる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/tasksが定期タスク・loop・forkも一覧表示するように",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.329",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-23",
-      "summary": "v2.1.329(11/19)で、/tasksコマンドがこのセッションの定期タスク・/loopの次回実行・ゴール・会話内のforkまで一覧表示するようになった。xキーで確認の上いずれかを停止できるほか、ヘッダーとフッターの実行中カウントもシェル・モニター・MCP呼び出し・エージェント・ワークフロー・定期タスクを合算した1つの数字にまとめられた。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "信頼確認ダイアログがフックの宣言元を警告表示",
-      "url": "https://www.havoptic.com/r/claude-code-2.1.329",
-      "source": "Havoptic (Claude Code changelog)",
-      "publishedAt": "2026-11-23",
-      "summary": "v2.1.329(11/19)で、新しいディレクトリを信頼するかどうかの確認ダイアログに、そのフォルダのhooksがどこで宣言されているかを示す警告が追加された。外部から渡されたリポジトリに仕込まれた不審なフックに気付きやすくなる。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "2026年11月のAI資金調達、OpenAIの110億ドルなど大型ラウンドが相次ぐ",
-      "url": "https://aifunding.me/insights/november-2026",
-      "source": "aifunding.me",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "summary": "2026年11月のAI業界資金調達まとめによると、OpenAIが11月6日に110億ドル(ステージ非公表)を調達し月間最大規模に。創薬AIのIsomorphic Labsが11月17日に50億ドルのシリーズCを、AIエージェント企業Sierraが11月23日に評価額300億ドルで18億ドルのシリーズFを調達するなど、記録された175件のラウンド合計で322億ドル規模の資金調達があった。"
+      "summary": "v2.1.330(11/20)で、求められた時やMCPの集計結果に対して自動でチャートを描く組み込みmod「easel」が追加された。Pro/MaxおよびTeam/Enterprise(環境により)のmacOS/Linuxで動作し、自動チャート表示は/configでオフにできる。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -911,15 +992,6 @@
       "summary": "OpenAI Codex CLIのrust-v0.171.0(11/20)で、軽量モデルGPT-6.2 Solが既定の使用モデルになり、TUIワークスペースが標準で有効化された。プロンプト入力のUndo/Redoや、リモートセッション・ステータスライン関連のオプションも追加されている。"
     },
     {
-      "categoryId": "cat-ai-coding-tools",
-      "kind": "news",
-      "title": "Cursor 3.31でサインイントークンをOSのシークレット管理に暗号化保存",
-      "url": "https://cursor.com/docs/release-notes/ide",
-      "source": "Cursor公式リリースノート",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "summary": "Cursor 3.31(11/20)で、不正な形式の引数によるエージェントのツール呼び出し失敗が減り、プランエディタのSave AsやCursor Dark/Lightテーマが改善された。サインイン用トークンがOSのシークレットマネージャーに暗号化して保存されるようになり、セキュリティが向上した。"
-    },
-    {
       "categoryId": "cat-ai-industry",
       "kind": "news",
       "title": "AnthropicがIPOを完了、私募込みの調達総額は約1195億ドル",
@@ -927,6 +999,15 @@
       "source": "Anthropic公式ニュース",
       "publishedAt": "2026-11-20T00:00:00Z",
       "summary": "Anthropicは2026年11月20日、IPOの完了を発表した。クラスA株約11.27億株を1株83.00ドルで売り出し、株式は11月19日からNasdaqで「ANT」として取引開始。IPOの総調達額は約935億ドル(Anthropic取得分は約916億ドル)で、半導体・テック企業向けの私募増資を合わせると総調達額は約1195億ドルに達した。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Cursor 3.31でサインイントークンをOSのシークレット管理に暗号化保存",
+      "url": "https://cursor.com/docs/release-notes/ide",
+      "source": "Cursor公式リリースノート",
+      "publishedAt": "2026-11-20T00:00:00Z",
+      "summary": "Cursor 3.31(11/20)で、不正な形式の引数によるエージェントのツール呼び出し失敗が減り、プランエディタのSave AsやCursor Dark/Lightテーマが改善された。サインイン用トークンがOSのシークレットマネージャーに暗号化して保存されるようになり、セキュリティが向上した。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -940,20 +1021,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "LLMゲートウェイ経由のAuto Modeがサーバー判定不可で拒否に変更",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
+      "title": "スケジュールタスク/loopでallowed-tools付きスキル実行時に確認が入るように",
+      "url": "https://www.havoptic.com/releases/claude-code/2026/11",
+      "source": "havoptic.com",
       "publishedAt": "2026-11-16",
-      "summary": "v2.1.319で、テレメトリや機能フラグが無効な環境(LLMゲートウェイの裏など)でAuto Modeがサーバー側の分類器に照会できない場合、これまでは組み込みの分類器にフォールバックしていたが、今後は確認または拒否されるようになった。元の挙動を維持するにはCLAUDE_CODE_AUTO_MODE_SERVER=0を設定する(Bedrock/Vertex/Foundryは対象外)。Auto Modeをゲートウェイ経由で使っている場合は挙動の変化に注意。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "共有DBの『claim方式』タスクキューで大規模マルチエージェントを調整",
-      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
-      "source": "Anthropic Blog",
-      "publishedAt": "2026-11-16",
-      "summary": "Anthropicが公開した、Fable 5.2でリードエージェント1体+ヘルパー999体を28.7時間動かしてFermatの最終定理のLean証明を再現した事例では、エージェント間のチャットを一切使わず、共有Postgresの『未割当タスクを最初に掴んだエージェントがそのタスクの担当になる』方式のテーブルだけで調整していた。自分のサブエージェント構成でも、チャットの代わりに共有ファイルやDBのタスクテーブルを『唯一の正』として使い、担当者なしのタスクをUPDATE ... WHERE status='open' LIMIT 1のようなクエリで原子的に奪い合わせると、重複作業を防ぎやすい。"
+      "summary": "v2.1.325から、スケジュールタスク(Routines)や/loopがallowed-toolsやhooksを宣言したスキルを実行しようとすると、無人実行中でも確認を求められるようになった。確認なしで動かし続けるには、permissions.allowにSkill(name)を追加してそのスキルを明示的に許可しておく必要がある。定期実行ルーティンでスキルを使っている場合は設定を見直したい。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -967,47 +1039,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "denyInsteadOfPromptingで無人実行時の権限待ちを解消",
-      "url": "https://www.developersdigest.tech/blog/claude-code-deny-instead-of-prompting-2026",
-      "source": "Developers Digest",
-      "publishedAt": "2026-11-16",
-      "summary": "v2.1.319で追加されたpermissions.denyInsteadOfPromptingをsettings.jsonで有効にすると、本来なら確認プロンプトで止まるツール呼び出しが自動的に拒否され、ターンが止まらずに続行する。許可は一切与えず拒否のみを行う設定なので、必要なコマンドは別途allowルールに登録しておく必要がある。スケジュールタスクやバックグラウンドのサブエージェント・チームメイトなど、承認者がいない無人実行に向く。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Claude Fable 5.2が既定のFableモデルに",
-      "url": "https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/",
-      "source": "labmemo.com",
-      "publishedAt": "2026-11-16",
-      "summary": "11月9日発表のClaude Fable 5.2(コンテキスト100万トークン、価格は5.1比で入出力ともに約20%安い)が、v2.1.321でClaude Codeの既定Fableモデルになった。Pro/Maxでは即時切替、Team/Enterpriseは組織の許可後に切替。以前のFable 5.1を使い続けたい場合は/model claude-fable-5-1で戻せる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/loopが再スケジュールなしで終了する挙動に変更",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-11-16",
-      "summary": "v2.1.319から、自分でペースを決めて繰り返す/loopは、1ターンが『次を予約せず』に終わるとそこでループ自体が終了するようになった。以前のように毎ターン必ず次を予約し続けたい場合はCLAUDE_CODE_LOOP_KEEPALIVE=1を設定すると元の挙動に戻せる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
       "title": "長時間のMCPタスクが自動でバックグラウンド化",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-11-16",
       "summary": "v2.1.319から、時間のかかるMCPタスクの呼び出しは自動的にバックグラウンドに回され、完了するとClaudeに通知が入るようになった。これまでのように呼び出しが完了するまで応答をブロックされずに他の作業を並行して進められる。元の『完了まで待つ』挙動に戻すにはCLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUNDを設定する。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "MCPサーバー導入前にPyPIのSecurityタブで出自を確認",
-      "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
-      "source": "PyPI Blog",
-      "publishedAt": "2026-11-16",
-      "summary": "PyPIが11月6日に追加したSecurityタブでは、各配布ファイルを公開したGitHub Actionsワークフローと元のソースコミットを確認できる。MCPサーバーやその依存パッケージをpip経由で導入する前にこのタブを見て、出自(provenance)の有無や警告の表示をチェックしておくと、サプライチェーンリスクを減らせる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1030,11 +1066,38 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "スケジュールタスク/loopでallowed-tools付きスキル実行時に確認が入るように",
-      "url": "https://www.havoptic.com/releases/claude-code/2026/11",
-      "source": "havoptic.com",
+      "title": "共有DBの『claim方式』タスクキューで大規模マルチエージェントを調整",
+      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+      "source": "Anthropic Blog",
       "publishedAt": "2026-11-16",
-      "summary": "v2.1.325から、スケジュールタスク(Routines)や/loopがallowed-toolsやhooksを宣言したスキルを実行しようとすると、無人実行中でも確認を求められるようになった。確認なしで動かし続けるには、permissions.allowにSkill(name)を追加してそのスキルを明示的に許可しておく必要がある。定期実行ルーティンでスキルを使っている場合は設定を見直したい。"
+      "summary": "Anthropicが公開した、Fable 5.2でリードエージェント1体+ヘルパー999体を28.7時間動かしてFermatの最終定理のLean証明を再現した事例では、エージェント間のチャットを一切使わず、共有Postgresの『未割当タスクを最初に掴んだエージェントがそのタスクの担当になる』方式のテーブルだけで調整していた。自分のサブエージェント構成でも、チャットの代わりに共有ファイルやDBのタスクテーブルを『唯一の正』として使い、担当者なしのタスクをUPDATE ... WHERE status='open' LIMIT 1のようなクエリで原子的に奪い合わせると、重複作業を防ぎやすい。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Claude Fable 5.2が既定のFableモデルに",
+      "url": "https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/",
+      "source": "labmemo.com",
+      "publishedAt": "2026-11-16",
+      "summary": "11月9日発表のClaude Fable 5.2(コンテキスト100万トークン、価格は5.1比で入出力ともに約20%安い)が、v2.1.321でClaude Codeの既定Fableモデルになった。Pro/Maxでは即時切替、Team/Enterpriseは組織の許可後に切替。以前のFable 5.1を使い続けたい場合は/model claude-fable-5-1で戻せる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "denyInsteadOfPromptingで無人実行時の権限待ちを解消",
+      "url": "https://www.developersdigest.tech/blog/claude-code-deny-instead-of-prompting-2026",
+      "source": "Developers Digest",
+      "publishedAt": "2026-11-16",
+      "summary": "v2.1.319で追加されたpermissions.denyInsteadOfPromptingをsettings.jsonで有効にすると、本来なら確認プロンプトで止まるツール呼び出しが自動的に拒否され、ターンが止まらずに続行する。許可は一切与えず拒否のみを行う設定なので、必要なコマンドは別途allowルールに登録しておく必要がある。スケジュールタスクやバックグラウンドのサブエージェント・チームメイトなど、承認者がいない無人実行に向く。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/loopが再スケジュールなしで終了する挙動に変更",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-11-16",
+      "summary": "v2.1.319から、自分でペースを決めて繰り返す/loopは、1ターンが『次を予約せず』に終わるとそこでループ自体が終了するようになった。以前のように毎ターン必ず次を予約し続けたい場合はCLAUDE_CODE_LOOP_KEEPALIVE=1を設定すると元の挙動に戻せる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1048,6 +1111,15 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "LLMゲートウェイ経由のAuto Modeがサーバー判定不可で拒否に変更",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-11-16",
+      "summary": "v2.1.319で、テレメトリや機能フラグが無効な環境(LLMゲートウェイの裏など)でAuto Modeがサーバー側の分類器に照会できない場合、これまでは組み込みの分類器にフォールバックしていたが、今後は確認または拒否されるようになった。元の挙動を維持するにはCLAUDE_CODE_AUTO_MODE_SERVER=0を設定する(Bedrock/Vertex/Foundryは対象外)。Auto Modeをゲートウェイ経由で使っている場合は挙動の変化に注意。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "v2.1.321でMCP OAuth漏洩・cp/mvのdeny回避などを修正",
       "url": "https://labmemo.com/claude-code-v2-1-321-fable-5-2-default-security-fixes-2026-11/",
       "source": "labmemo.com",
@@ -1057,47 +1129,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "claude auth statusにログイン期限表示",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
-      "source": "Claude Code Changelog (GitHub Releases v2.1.318)",
-      "publishedAt": "2026-11-09",
-      "summary": "v2.1.318で`claude auth status`や`claude -p`のJSON出力に、保存されたclaude.aiログインの失効日時(loginExpiresAt/credential_expires_at)が追加された。失効10日前からは`claude -p`のテキスト出力にも警告が出るため、ヘッドレス実行中に突然ログイン切れで止まる事故を事前に察知できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "バックグラウンドのシェルは3分でキャッシュ保護",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
-      "source": "Claude Code Changelog (GitHub Releases v2.1.318)",
-      "publishedAt": "2026-11-09",
-      "summary": "v2.1.318で、バックグラウンド実行されたサブエージェントが動かすシェルコマンドが、全プロバイダーで3分経過すると自動的にバックグラウンド化される挙動に変更された。長時間コマンドの実行待ちでプロンプトキャッシュが切れてしまい、再処理コストが跳ね上がる事態を防げる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "メールアドレス送信前に確認を求める機能",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-      "source": "Claude Code Changelog (GitHub Releases v2.1.317)",
-      "publishedAt": "2026-11-09",
-      "summary": "v2.1.317で、WebツールやShellツールの呼び出しがユーザーのアカウントメールアドレスをネットワーク越しに送信しようとする場合、実行前に確認を求めるチェックが追加された。外部サービスへ意図せずメールアドレスが渡ってしまう事故を防げる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "IDEターミナル起動時の拡張機能自動更新が停止",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
-      "source": "Claude Code Changelog (GitHub Releases v2.1.318)",
-      "publishedAt": "2026-11-09",
-      "summary": "v2.1.318から、IDEの内蔵ターミナルでClaude Codeを起動した場合に拡張機能の自動インストール・更新を行わなくなった。拡張機能を導入・更新したい場合は外部ターミナルから`/ide`コマンドを実行するか、エディタ側の拡張機能ビューから手動で操作する必要がある。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Max 20xが「Ultra」に改称、5時間枠撤廃",
-      "url": "https://smartscope.blog/en/blog/claude-max-20x-renamed-ultra-5-hour-limit-2026/",
-      "source": "SmartScope Blog",
-      "publishedAt": "2026-11-09",
-      "summary": "10月31日、Anthropicは個人向けプランのMax 20x($200/月)を「Ultra」に、Max 5x($100/月)を「Max」に改称したと発表した。価格は変わらないが、本人確認済みのUltraアカウントのみ5時間ごとの利用上限が撤廃され(週次上限はPro比10倍で変更なし)、未確認アカウントには一時的な上限がかかり確認完了後に自動解除・メール通知される。"
+      "title": "MCPサーバー導入前にPyPIのSecurityタブで出自を確認",
+      "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
+      "source": "PyPI Blog",
+      "publishedAt": "2026-11-16",
+      "summary": "PyPIが11月6日に追加したSecurityタブでは、各配布ファイルを公開したGitHub Actionsワークフローと元のソースコミットを確認できる。MCPサーバーやその依存パッケージをpip経由で導入する前にこのタブを見て、出自(provenance)の有無や警告の表示をチェックしておくと、サプライチェーンリスクを減らせる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1111,20 +1147,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Opus 5.5、既存ゲーム再現の拒否を強化",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks",
-      "source": "Tom's Hardware",
+      "title": "IDEターミナル起動時の拡張機能自動更新が停止",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+      "source": "Claude Code Changelog (GitHub Releases v2.1.318)",
       "publishedAt": "2026-11-09",
-      "summary": "Anthropic社員の説明によると10月30日頃、Claude CodeのOpus 5.5向けシステムプロンプトに『名前を変えても既存の特定ゲームの再現は作らない』という文言が追加され、著作権侵害目的の利用規約違反を防ぐ狙いだという。オリジナル作品やジャンルものの開発は引き続き問題なく動くとされる一方、一部ユーザーからは正当なリバースエンジニアリング作業まで拒否されたとの報告もあり、Anthropicは調整を続けるとしている。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/scheduleが想定外のコネクタ追加を警告",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-      "source": "Claude Code Changelog (GitHub Releases v2.1.317)",
-      "publishedAt": "2026-11-09",
-      "summary": "v2.1.317で、クラウドの定期タスク(Routines/scheduled tasks)を新規作成した際、ユーザーが明示的に要求していないコネクタが自動的に付与されていた場合、/scheduleがその旨と削除方法を警告するようになった。意図しないデータアクセス権限の付与に気付きやすくなる。"
+      "summary": "v2.1.318から、IDEの内蔵ターミナルでClaude Codeを起動した場合に拡張機能の自動インストール・更新を行わなくなった。拡張機能を導入・更新したい場合は外部ターミナルから`/ide`コマンドを実行するか、エディタ側の拡張機能ビューから手動で操作する必要がある。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1138,6 +1165,69 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "Max 20xが「Ultra」に改称、5時間枠撤廃",
+      "url": "https://smartscope.blog/en/blog/claude-max-20x-renamed-ultra-5-hour-limit-2026/",
+      "source": "SmartScope Blog",
+      "publishedAt": "2026-11-09",
+      "summary": "10月31日、Anthropicは個人向けプランのMax 20x($200/月)を「Ultra」に、Max 5x($100/月)を「Max」に改称したと発表した。価格は変わらないが、本人確認済みのUltraアカウントのみ5時間ごとの利用上限が撤廃され(週次上限はPro比10倍で変更なし)、未確認アカウントには一時的な上限がかかり確認完了後に自動解除・メール通知される。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "バックグラウンドのシェルは3分でキャッシュ保護",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+      "source": "Claude Code Changelog (GitHub Releases v2.1.318)",
+      "publishedAt": "2026-11-09",
+      "summary": "v2.1.318で、バックグラウンド実行されたサブエージェントが動かすシェルコマンドが、全プロバイダーで3分経過すると自動的にバックグラウンド化される挙動に変更された。長時間コマンドの実行待ちでプロンプトキャッシュが切れてしまい、再処理コストが跳ね上がる事態を防げる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "claude auth statusにログイン期限表示",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+      "source": "Claude Code Changelog (GitHub Releases v2.1.318)",
+      "publishedAt": "2026-11-09",
+      "summary": "v2.1.318で`claude auth status`や`claude -p`のJSON出力に、保存されたclaude.aiログインの失効日時(loginExpiresAt/credential_expires_at)が追加された。失効10日前からは`claude -p`のテキスト出力にも警告が出るため、ヘッドレス実行中に突然ログイン切れで止まる事故を事前に察知できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Opus 5.5、既存ゲーム再現の拒否を強化",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-09",
+      "summary": "Anthropic社員の説明によると10月30日頃、Claude CodeのOpus 5.5向けシステムプロンプトに『名前を変えても既存の特定ゲームの再現は作らない』という文言が追加され、著作権侵害目的の利用規約違反を防ぐ狙いだという。オリジナル作品やジャンルものの開発は引き続き問題なく動くとされる一方、一部ユーザーからは正当なリバースエンジニアリング作業まで拒否されたとの報告もあり、Anthropicは調整を続けるとしている。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "メールアドレス送信前に確認を求める機能",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+      "source": "Claude Code Changelog (GitHub Releases v2.1.317)",
+      "publishedAt": "2026-11-09",
+      "summary": "v2.1.317で、WebツールやShellツールの呼び出しがユーザーのアカウントメールアドレスをネットワーク越しに送信しようとする場合、実行前に確認を求めるチェックが追加された。外部サービスへ意図せずメールアドレスが渡ってしまう事故を防げる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/scheduleが想定外のコネクタ追加を警告",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+      "source": "Claude Code Changelog (GitHub Releases v2.1.317)",
+      "publishedAt": "2026-11-09",
+      "summary": "v2.1.317で、クラウドの定期タスク(Routines/scheduled tasks)を新規作成した際、ユーザーが明示的に要求していないコネクタが自動的に付与されていた場合、/scheduleがその旨と削除方法を警告するようになった。意図しないデータアクセス権限の付与に気付きやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "memsaga:CLAUDE.md/メモリ/スキルをgitで管理・同期",
+      "url": "https://github.com/grimmerk/memsaga",
+      "source": "GitHub (grimmerk/memsaga) / Hacker News",
+      "publishedAt": "2026-11-02",
+      "summary": "「memsaga」はCLAUDE.mdや自動メモリファイル、スキルの変更をセッションIDやタイトル付きでgitリポジトリにコミットし、差分プレビュー付きで復元したり複数端末間で同期したりできるツール。過去のセッション記録を再生して履歴を再構築する機能も備える。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "Agent Skills標準がAgentic AI Foundationに移管",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "source": "Anthropic News",
@@ -1147,29 +1237,29 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "書き込みを作業ディレクトリ外に拒否する設定",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-      "source": "Claude Code Changelog (GitHub)",
+      "title": "ultrathinkがxhigh effortに直結(主要モデル限定)",
+      "url": "https://code.claude.com/docs/en/changelog.md",
+      "source": "Claude Code公式changelog",
       "publishedAt": "2026-11-02",
-      "summary": "v2.1.314(10/30)で追加されたpermissions.blockWritesOutsideWorkingDirectoriesを有効にすると、Write/Edit/NotebookEditがどの権限モードでも作業ディレクトリ外へのファイル書き込みを拒否するようになる。既存のblockReadsOutsideWorkingDirectoriesと組み合わせれば読み書き両方を作業ディレクトリ内に閉じ込められる。"
+      "summary": "v2.1.311(10/26)で、ターミナルでの「ultrathink」キーワードがOpus 5.5・Sonnet 5.5・Haiku 5.5・Fable 5.1上でそのターンをxhigh effortで実行するようになった。作業中に入力した場合は残りのターンのeffortを上げる効果もあり、対応モデルの場合のみ虹色表示される。"
     },
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "ccfleet:複数のClaude Codeセッションをtmuxで一覧管理",
-      "url": "https://github.com/jdbrewer/ccfleet",
-      "source": "GitHub (jdbrewer/ccfleet) / Hacker News",
+      "title": "性能改善は『計測→診断→遅延化→再計測』で依頼する",
+      "url": "https://www.nickyt.co/blog/how-i-used-claude-code-to-speed-up-my-shell-startup-by-95percent",
+      "source": "nickyt.co(Hacker News経由)",
       "publishedAt": "2026-11-02",
-      "summary": "「ccfleet」はtmux上で複数のClaude Codeセッションをダッシュボード表示するツール。どのペインが返信待ちか、完了したか、作業中か(10分以上動きがなければアイドル扱い)、他セッションとファイル/ブランチが衝突していないかを一目で確認でき、1キーで該当ペインへジャンプできる。フックやデーモンは不要でClaude自身のセッションファイルとtmuxだけを読む。"
+      "summary": "シェル起動時間を95%短縮した実例で示された手法。まずClaudeに触らせる前に自分で複数回計測して基準値を取り、次にどの行がどれだけ重いかを具体的に診断させ、重い初期化処理は初回使用時まで遅延実行する関数に包ませ、安定した出力はソースが変わるまでキャッシュさせ、最後に数値で再計測して効果を検証させる。改善を『感覚』でなく毎回数値で確認させるのがポイント。"
     },
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "claude-chalk:ターミナル応答を色付けするmod",
-      "url": "https://github.com/adamkdean/claude-chalk",
-      "source": "GitHub (adamkdean/claude-chalk) / Hacker News",
+      "title": "Opus 4.8のFast modeが廃止予定に",
+      "url": "https://platform.claude.com/docs/en/release-notes/api",
+      "source": "Claude Platform API Release Notes",
       "publishedAt": "2026-11-02",
-      "summary": "「claude-chalk」はClaude Codeのmod機能を使い、Claudeの地の文の応答にchalk-template記法(例:{red Build failed})で色をつけさせ、別のフックで実際のターミナル色として描画するプラグイン。成功・失敗・警告などが視覚的に区別しやすくなり、コードブロックやヘッドレス実行(claude -p)には影響しない。"
+      "summary": "Claude Code / Claude Platform API共通の告知として、Claude Opus 4.8のFast modeが2026年10月30日付で非推奨となり、2026年11月30日に提供終了する予定。Fast modeを使っている場合はOpus 5.5への移行を早めに検討する必要がある。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1183,20 +1273,29 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "APIの最大リクエストサイズが32MBから128MBに拡大",
-      "url": "https://platform.claude.com/docs/en/release-notes/api",
-      "source": "Claude Platform API Release Notes",
+      "title": "サブエージェント既定effortを環境変数で指定",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "source": "Claude Code Changelog (GitHub)",
       "publishedAt": "2026-11-02",
-      "summary": "10月28日、Claude Platform(第一パーティAPI)のMessages APIおよびToken Counting APIの最大リクエストサイズが32MBから128MBに引き上げられた。大きな添付ファイルや長大なプロンプトを送る用途で上限に引っかかりにくくなる。"
+      "summary": "v2.1.316(10/31)で追加された環境変数CLAUDE_CODE_SUBAGENT_EFFORTを設定すると、メインセッションのeffortレベルとは独立して、起動する全サブエージェントの既定effortレベルを一括指定できる。個々のAgent呼び出しごとのeffort指定や既存のmaxEffortLevelと組み合わせて使い分けられる。"
     },
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "memsaga:CLAUDE.md/メモリ/スキルをgitで管理・同期",
-      "url": "https://github.com/grimmerk/memsaga",
-      "source": "GitHub (grimmerk/memsaga) / Hacker News",
+      "title": "書き込みを作業ディレクトリ外に拒否する設定",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "source": "Claude Code Changelog (GitHub)",
       "publishedAt": "2026-11-02",
-      "summary": "「memsaga」はCLAUDE.mdや自動メモリファイル、スキルの変更をセッションIDやタイトル付きでgitリポジトリにコミットし、差分プレビュー付きで復元したり複数端末間で同期したりできるツール。過去のセッション記録を再生して履歴を再構築する機能も備える。"
+      "summary": "v2.1.314(10/30)で追加されたpermissions.blockWritesOutsideWorkingDirectoriesを有効にすると、Write/Edit/NotebookEditがどの権限モードでも作業ディレクトリ外へのファイル書き込みを拒否するようになる。既存のblockReadsOutsideWorkingDirectoriesと組み合わせれば読み書き両方を作業ディレクトリ内に閉じ込められる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "claude-chalk:ターミナル応答を色付けするmod",
+      "url": "https://github.com/adamkdean/claude-chalk",
+      "source": "GitHub (adamkdean/claude-chalk) / Hacker News",
+      "publishedAt": "2026-11-02",
+      "summary": "「claude-chalk」はClaude Codeのmod機能を使い、Claudeの地の文の応答にchalk-template記法(例:{red Build failed})で色をつけさせ、別のフックで実際のターミナル色として描画するプラグイン。成功・失敗・警告などが視覚的に区別しやすくなり、コードブロックやヘッドレス実行(claude -p)には影響しない。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1219,20 +1318,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Opus 4.8のFast modeが廃止予定に",
-      "url": "https://platform.claude.com/docs/en/release-notes/api",
-      "source": "Claude Platform API Release Notes",
+      "title": "ccfleet:複数のClaude Codeセッションをtmuxで一覧管理",
+      "url": "https://github.com/jdbrewer/ccfleet",
+      "source": "GitHub (jdbrewer/ccfleet) / Hacker News",
       "publishedAt": "2026-11-02",
-      "summary": "Claude Code / Claude Platform API共通の告知として、Claude Opus 4.8のFast modeが2026年10月30日付で非推奨となり、2026年11月30日に提供終了する予定。Fast modeを使っている場合はOpus 5.5への移行を早めに検討する必要がある。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "性能改善は『計測→診断→遅延化→再計測』で依頼する",
-      "url": "https://www.nickyt.co/blog/how-i-used-claude-code-to-speed-up-my-shell-startup-by-95percent",
-      "source": "nickyt.co(Hacker News経由)",
-      "publishedAt": "2026-11-02",
-      "summary": "シェル起動時間を95%短縮した実例で示された手法。まずClaudeに触らせる前に自分で複数回計測して基準値を取り、次にどの行がどれだけ重いかを具体的に診断させ、重い初期化処理は初回使用時まで遅延実行する関数に包ませ、安定した出力はソースが変わるまでキャッシュさせ、最後に数値で再計測して効果を検証させる。改善を『感覚』でなく毎回数値で確認させるのがポイント。"
+      "summary": "「ccfleet」はtmux上で複数のClaude Codeセッションをダッシュボード表示するツール。どのペインが返信待ちか、完了したか、作業中か(10分以上動きがなければアイドル扱い)、他セッションとファイル/ブランチが衝突していないかを一目で確認でき、1キーで該当ペインへジャンプできる。フックやデーモンは不要でClaude自身のセッションファイルとtmuxだけを読む。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1246,20 +1336,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "サブエージェント既定effortを環境変数で指定",
-      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-      "source": "Claude Code Changelog (GitHub)",
+      "title": "APIの最大リクエストサイズが32MBから128MBに拡大",
+      "url": "https://platform.claude.com/docs/en/release-notes/api",
+      "source": "Claude Platform API Release Notes",
       "publishedAt": "2026-11-02",
-      "summary": "v2.1.316(10/31)で追加された環境変数CLAUDE_CODE_SUBAGENT_EFFORTを設定すると、メインセッションのeffortレベルとは独立して、起動する全サブエージェントの既定effortレベルを一括指定できる。個々のAgent呼び出しごとのeffort指定や既存のmaxEffortLevelと組み合わせて使い分けられる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "ultrathinkがxhigh effortに直結(主要モデル限定)",
-      "url": "https://code.claude.com/docs/en/changelog.md",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-11-02",
-      "summary": "v2.1.311(10/26)で、ターミナルでの「ultrathink」キーワードがOpus 5.5・Sonnet 5.5・Haiku 5.5・Fable 5.1上でそのターンをxhigh effortで実行するようになった。作業中に入力した場合は残りのターンのeffortを上げる効果もあり、対応モデルの場合のみ虹色表示される。"
+      "summary": "10月28日、Claude Platform(第一パーティAPI)のMessages APIおよびToken Counting APIの最大リクエストサイズが32MBから128MBに引き上げられた。大きな添付ファイルや長大なプロンプトを送る用途で上限に引っかかりにくくなる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1273,11 +1354,20 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "/auto-mode-setupでオートモード導入をガイド付きで設定",
+      "title": "5時間枠の大半を使う会話再開時にPro/Maxへ警告",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-10-26",
-      "summary": "v2.1.304(10/19)で/auto-mode-setupコマンドが追加され、Claudeが権限判断を代行する『オートモード』の有効化・設定をガイド付きで進められるようになった。初めて自動承認モードを試す際の設定ミスを減らせる。"
+      "summary": "v2.1.304(10/19)で、Pro/Maxプランで非アクティブだった会話を再開する際、それが5時間利用枠の大きな割合を消費しそうな場合に事前警告が出るようになった。意図せず利用枠を使い切ってしまう事態を防ぎやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "git worktree作成時の余計なfetchが解消され高速化",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-26",
+      "summary": "v2.1.309(10/22)で、git worktreeを作成する際にオブジェクトを都度オンデマンドでfetchしてしまう挙動が修正され、worktreeの作成が速くなった。並列セッション用にworktreeを多用する運用で待ち時間が減る。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1291,15 +1381,6 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Code Reviewが正式リリース、3段階のレベル制に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog / DigitalApplied",
-      "publishedAt": "2026-10-26",
-      "summary": "v2.1.304(10/19)でGitHub PR向けのマネージドCode ReviewにQuick・Standard・Deepの3段階のレビューレベルが追加され、組織単位・リポジトリ単位で設定できるようになった。まずStandardで始めて平均コストを確認し、決済・認証・データ移行など重要な変更にはDeep、社内ツールなど軽いリポジトリにはQuickを使う、という使い分けが実務的とされている。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
       "title": "再レビューで未解決の指摘が残るのにLGTMと出る不具合を修正",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
@@ -1309,20 +1390,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Code Reviewを組織内の全リポジトリに一括設定",
+      "title": "/auto-mode-setupでオートモード導入をガイド付きで設定",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-10-26",
-      "summary": "v2.1.304(10/19)で、GitHub organization内の全リポジトリをまとめてCode Review対象として追加できるオプションが追加された。リポジトリが多い組織で1つずつ有効化する手間を省ける。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "PRコメントの@claude review stopでレビューを中断",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-26",
-      "summary": "v2.1.307(10/21)で、GitHub PR上のマネージドCode Reviewに対して@claude review stopとコメントするだけで進行中のレビューを止められるようになった。大きすぎるPRや誤って起動したレビューを、CLIに戻らずその場で止められる。"
+      "summary": "v2.1.304(10/19)で/auto-mode-setupコマンドが追加され、Claudeが権限判断を代行する『オートモード』の有効化・設定をガイド付きで進められるようになった。初めて自動承認モードを試す際の設定ミスを減らせる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1336,29 +1408,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Enterpriseのカスタムロールでクラウドセッション/Remote Controlへのアクセスを制御可能に",
+      "title": "Code Reviewが正式リリース、3段階のレベル制に",
       "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
+      "source": "Claude Code公式changelog / DigitalApplied",
       "publishedAt": "2026-10-26",
-      "summary": "v2.1.310(10/23)で、Enterpriseのカスタムロール機能から、Claude Codeのクラウドセッションおよびリモートコントロール機能へのアクセス権を個別に設定できるようになった。組織内で誰がクラウド実行やリモート操作を使えるかを権限レベルで細かく管理したい場合に有効。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "5時間枠の大半を使う会話再開時にPro/Maxへ警告",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-26",
-      "summary": "v2.1.304(10/19)で、Pro/Maxプランで非アクティブだった会話を再開する際、それが5時間利用枠の大きな割合を消費しそうな場合に事前警告が出るようになった。意図せず利用枠を使い切ってしまう事態を防ぎやすくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "MonitorツールがBedrock/Vertex/Foundry・テレメトリ無効環境にも対応",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-26",
-      "summary": "v2.1.310(10/23)で、バックグラウンドのスクリプトやプロセスからイベントをリアルタイムに受け取れるMonitorツール(およびプラグインのmonitor機能)が、Amazon Bedrock・Google Vertex・Microsoft Foundry経由のセッションや、テレメトリを無効化したセッションでも使えるようになった。クラウドプロバイダ経由で使っている環境でも、長時間のビルドやテスト実行を待たせずに監視できる。"
+      "summary": "v2.1.304(10/19)でGitHub PR向けのマネージドCode ReviewにQuick・Standard・Deepの3段階のレビューレベルが追加され、組織単位・リポジトリ単位で設定できるようになった。まずStandardで始めて平均コストを確認し、決済・認証・データ移行など重要な変更にはDeep、社内ツールなど軽いリポジトリにはQuickを使う、という使い分けが実務的とされている。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1372,6 +1426,33 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "Enterpriseのカスタムロールでクラウドセッション/Remote Controlへのアクセスを制御可能に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-26",
+      "summary": "v2.1.310(10/23)で、Enterpriseのカスタムロール機能から、Claude Codeのクラウドセッションおよびリモートコントロール機能へのアクセス権を個別に設定できるようになった。組織内で誰がクラウド実行やリモート操作を使えるかを権限レベルで細かく管理したい場合に有効。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "PRコメントの@claude review stopでレビューを中断",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-26",
+      "summary": "v2.1.307(10/21)で、GitHub PR上のマネージドCode Reviewに対して@claude review stopとコメントするだけで進行中のレビューを止められるようになった。大きすぎるPRや誤って起動したレビューを、CLIに戻らずその場で止められる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "MonitorツールがBedrock/Vertex/Foundry・テレメトリ無効環境にも対応",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-26",
+      "summary": "v2.1.310(10/23)で、バックグラウンドのスクリプトやプロセスからイベントをリアルタイムに受け取れるMonitorツール(およびプラグインのmonitor機能)が、Amazon Bedrock・Google Vertex・Microsoft Foundry経由のセッションや、テレメトリを無効化したセッションでも使えるようになった。クラウドプロバイダ経由で使っている環境でも、長時間のビルドやテスト実行を待たせずに監視できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "sed -iが標準的なBashコマンドとして扱われるように",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
@@ -1381,11 +1462,20 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "git worktree作成時の余計なfetchが解消され高速化",
+      "title": "Code Reviewを組織内の全リポジトリに一括設定",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-10-26",
-      "summary": "v2.1.309(10/22)で、git worktreeを作成する際にオブジェクトを都度オンデマンドでfetchしてしまう挙動が修正され、worktreeの作成が速くなった。並列セッション用にworktreeを多用する運用で待ち時間が減る。"
+      "summary": "v2.1.304(10/19)で、GitHub organization内の全リポジトリをまとめてCode Review対象として追加できるオプションが追加された。リポジトリが多い組織で1つずつ有効化する手間を省ける。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "MCPツール説明文の文字数上限が2倍に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-19",
+      "summary": "v2.1.296(10/9)で、MCPツールの説明文やサーバー指示文のデフォルト文字数上限が2,048文字から4,096文字に引き上げられた。複雑なMCPサーバーを自作している場合、詳細な説明を書いても切り捨てられにくくなった。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1408,65 +1498,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Forkサブエージェントがターミナル外でも既定で有効化",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-19",
-      "summary": "v2.1.302(10/16)で、呼び出し元の会話をそのまま継承するForkサブエージェント(subagent_type: \"fork\")が、ターミナル以外のクライアントでも既定で有効になった。不要な場合は環境変数CLAUDE_CODE_FORK_SUBAGENT=0で無効化できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
       "title": "アイドル時自動要約(Idle Compaction)機能",
       "url": "https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/",
       "source": "Classmethod (dev.classmethod.jp)",
       "publishedAt": "2026-10-19",
       "summary": "v2.1.299(10/14)で追加。20万トークン超の会話を約54分放置すると、1時間で失効するプロンプトキャッシュが切れる直前に自動で要約され、再開時に会話全体を再処理せずに済む。細かい文脈が失われる可能性があるため、重要な指示や検証結果を多く含む作業ではsettings.jsonの\"idleCompaction\": falseで無効化するか、CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS(下限10万)でしきい値を調整できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "放置前にチェックポイントを残す運用Tips",
-      "url": "https://www.remio.ai/pl/post/claude-code-idle-compaction-saves-cache-but-resumes-from-a-summary-pl",
-      "source": "remio.ai",
-      "publishedAt": "2026-10-19",
-      "summary": "アイドル時自動要約の導入を受けて、離席前に目標・確定した結論・却下した方針・変更ファイル・テスト状況・次の一手をCLAUDE.mdやメモに書き残しておくと、要約後に細部が失われても作業を再開しやすい。タスクの区切りでは/compactと明示的な指示、/contextでコンテキスト内訳を確認するのも有効。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "MCPツール説明文の文字数上限が2倍に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-19",
-      "summary": "v2.1.296(10/9)で、MCPツールの説明文やサーバー指示文のデフォルト文字数上限が2,048文字から4,096文字に引き上げられた。複雑なMCPサーバーを自作している場合、詳細な説明を書いても切り捨てられにくくなった。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "MCP許可ルールが完全一致方式に変更(破壊的変更)",
-      "url": "https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/",
-      "source": "Classmethod (dev.classmethod.jp)",
-      "publishedAt": "2026-10-19",
-      "summary": "v2.1.299から、mcp__aのような許可ルールはa__bのような類似名の別サーバーにマッチしなくなった。サブエージェントのtools:リストも同様にスコープされるため、ダブルアンダースコアを含むサーバー名を使っている場合は正規化されたフルネームで書き直す必要がある。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "コンテキストが狭いモデルへの切替時に要約を自動挿入",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-19",
-      "summary": "v2.1.301(10/15)から、より小さいコンテキストウィンドウを持つモデルに切り替えた際、切替前にそれまでの会話を自動で要約してから渡すようになった。モデル切替直後にコンテキスト上限超過エラーで会話が破綻するのを防げる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "クラウドRoutineが起動しなかった理由をバナー表示",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-19",
-      "summary": "v2.1.302(10/16)で、スケジュール実行されるクラウドRoutine(定期タスク)が前回実行されなかった場合、同時実行セッション数の上限に達したなどの理由をバナーで説明するようになった。定期調査ルーティンを複数走らせている場合、動かなかった原因の調査がしやすくなる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1489,6 +1525,15 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "放置前にチェックポイントを残す運用Tips",
+      "url": "https://www.remio.ai/pl/post/claude-code-idle-compaction-saves-cache-but-resumes-from-a-summary-pl",
+      "source": "remio.ai",
+      "publishedAt": "2026-10-19",
+      "summary": "アイドル時自動要約の導入を受けて、離席前に目標・確定した結論・却下した方針・変更ファイル・テスト状況・次の一手をCLAUDE.mdやメモに書き残しておくと、要約後に細部が失われても作業を再開しやすい。タスクの区切りでは/compactと明示的な指示、/contextでコンテキスト内訳を確認するのも有効。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "UserPromptSubmitフックの実行順が変更(破壊的変更)",
       "url": "https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/",
       "source": "Classmethod (dev.classmethod.jp)",
@@ -1498,11 +1543,38 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Max/TeamプランにAgent SDK用の月次APIクレジットが付与",
-      "url": "https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan",
-      "source": "Claude公式サポート",
-      "publishedAt": "2026-10-12",
-      "summary": "2026年10月7日の公式サポート記事によると、Claude MaxおよびTeamプランには、Agent SDKやclaude -p、Claude API、Managed Agentsの利用に充てられる月次APIクレジットが新たに含まれるようになった。ただしこれらの利用はサブスクリプションの使用上限にも引き続きカウントされる点に注意。"
+      "title": "MCP許可ルールが完全一致方式に変更(破壊的変更)",
+      "url": "https://dev.classmethod.jp/en/articles/20261014-cc-updates-v2-1-299/",
+      "source": "Classmethod (dev.classmethod.jp)",
+      "publishedAt": "2026-10-19",
+      "summary": "v2.1.299から、mcp__aのような許可ルールはa__bのような類似名の別サーバーにマッチしなくなった。サブエージェントのtools:リストも同様にスコープされるため、ダブルアンダースコアを含むサーバー名を使っている場合は正規化されたフルネームで書き直す必要がある。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Forkサブエージェントがターミナル外でも既定で有効化",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-19",
+      "summary": "v2.1.302(10/16)で、呼び出し元の会話をそのまま継承するForkサブエージェント(subagent_type: \"fork\")が、ターミナル以外のクライアントでも既定で有効になった。不要な場合は環境変数CLAUDE_CODE_FORK_SUBAGENT=0で無効化できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "クラウドRoutineが起動しなかった理由をバナー表示",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-19",
+      "summary": "v2.1.302(10/16)で、スケジュール実行されるクラウドRoutine(定期タスク)が前回実行されなかった場合、同時実行セッション数の上限に達したなどの理由をバナーで説明するようになった。定期調査ルーティンを複数走らせている場合、動かなかった原因の調査がしやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "コンテキストが狭いモデルへの切替時に要約を自動挿入",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-19",
+      "summary": "v2.1.301(10/15)から、より小さいコンテキストウィンドウを持つモデルに切り替えた際、切替前にそれまでの会話を自動で要約してから渡すようになった。モデル切替直後にコンテキスト上限超過エラーで会話が破綻するのを防げる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1516,74 +1588,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Cockpit: セッション状況を一目で見られるmodパネル",
-      "url": "https://github.com/drkokorev/cockpit-for-claude",
-      "source": "GitHub (drkokorev/cockpit-for-claude)",
-      "publishedAt": "2026-10-12",
-      "summary": "/plugin install cockpit@cockpit-for-claude で導入できる、mod機能を使ったライブパネル。コンテキスト残量・レート制限・コスト・サブエージェントの動き・変更ファイル・テスト結果を一画面に表示し、リスクの高いコマンド実行前には確認を求めるガードも備える。v2.1.287以降が必要。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/code-reviewの指摘件数をmax-findingsで調整",
+      "title": "『You should know』モッドで見落とし検知",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-10-12",
-      "summary": "v2.1.288(10/2)で /code-review に --max-findings <n>|all オプションが追加され、通常の上限より多く(またはallで無制限に)指摘を出させられるようになった。一度指定すると --max-findings default で戻すまで設定が引き継がれるため、大規模PRのレビュー時に指摘漏れを減らせる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Haiku 5.5をサブエージェント専用モデルに",
-      "url": "https://apidog.com/blog/claude-haiku-5-5-claude-code/",
-      "source": "apidog Blog",
-      "publishedAt": "2026-10-12",
-      "summary": "10/7リリース(v2.1.293)のClaude Haiku 5.5は1Mコンテキストで価格は$0.10/$0.50(100Kトークンまで)と低コスト。.claude/agents/のagent定義でmodel: haikuを指定するか、settingsのenvでCLAUDE_CODE_SUBAGENT_MODEL=haiku・CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1を設定すれば、検索やテスト実行など軽い繰り返し作業をサブエージェントに安く任せられる。難しい判断はSonnet/Opusに残すのが推奨。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "フック失敗時も確実にブロックするonFailure:block",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-12",
-      "summary": "v2.1.295(10/8)で、コマンド/HTTPフックに onFailure: \"block\" を設定できるようになった。フックがタイムアウトやエラーで失敗した場合に処理が素通りしてしまう事態を防ぎ、失敗時も対象のツール呼び出しを確実にブロックできる。セキュリティ目的のフックでは重要な設定。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "mod機能の具体例:Blast Radius・Token Weatherなど",
-      "url": "https://www.gamebusiness.jp/article/2026/10/03/28210.html",
-      "source": "GameBusiness.jp",
-      "publishedAt": "2026-10-12",
-      "summary": "v2.1.287で追加されたmodはHooksと異なり画面描画やツール呼び出しの書き換えまで行えるJS/TS拡張。削除系コマンド実行前に影響ファイル一覧を表示する『Blast Radius』や、残りコンテキストを天気で表現する『Token Weather』など具体例が紹介されている。コードが書けないユーザーでもClaude自身に欲しいmodを説明して作らせられる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "自作modは読み取り専用から試し、plugin validateで検証",
-      "url": "https://www.tooljunction.io/blog/claude-code-mods",
-      "source": "ToolJunction Blog",
-      "publishedAt": "2026-10-12",
-      "summary": "modはサンドボックス化されず、ユーザー権限でファイル・環境変数・ネットワークにアクセスできてしまうため、まずブランチ名表示のような読み取り専用の小さなmodから試すのが安全とされる。claude plugin validate ./modディレクトリ で実行せずにイベント処理とAPI呼び出しを確認でき、claude --safe-modeで一時的に無効化もできる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "貼り付けた画像をその場で注釈・編集できるmod",
-      "url": "https://github.com/alan890104/claude-code-paste-preview",
-      "source": "GitHub (alan890104/claude-code-paste-preview)",
-      "publishedAt": "2026-10-12",
-      "summary": "ターミナルに画像を貼り付けると通常は[Image #1]としか表示されないが、このmodはサムネイルを表示し、送信前にペンや矢印・テキストで画像に注釈を加えられるエディタを開く。GhosttyやkittyなどKitty Graphics Protocol対応ターミナルでサムネイル表示が可能。要Claude Code 2.1.291以降。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "claude plugin installに--marketplaceフラグ",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-12",
-      "summary": "v2.1.292(10/6)で claude plugin install に --marketplace <source> フラグが追加され、同名プラグインが複数のマーケットプレイスに存在する場合でもインストール元を明示的に指定できるようになった。社内マーケットプレイスと公式マーケットプレイスを併用している場合に便利。"
+      "summary": "v2.1.287(10/1)で追加されたビルトインモッド『You should know』は、裏側で別エージェントが作業を監視し、ユーザーやClaude自身が見落としそうな点をフラグしてくれる。/plugin enable cc-plugin-you-should-know@builtin で有効化できる(テレメトリ有効なfirst-partyセッション向け)。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1597,38 +1606,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "スケジュール済みRoutineがArtifactを確認なしで公開可能に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-12",
-      "summary": "v2.1.292(10/6)で、スケジュール実行されるRoutine(定期タスク)がプライベートなArtifactを、ユーザーへの確認を求めずに公開できるようになった。無人実行中にダッシュボードやナレッジベースのArtifactを自動更新するワークフロー(本タスクのような定期調査ルーティン含む)が組みやすくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Sonnet 5.5のキャッシュ読み取り価格が半額に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-12",
-      "summary": "v2.1.296(10/9)で、Sonnet 5.5のプロンプトキャッシュ読み取り価格が100万トークンあたり$0.20から$0.10へ半額になった。長いCLAUDE.mdやシステムプロンプトを使うセッションほどキャッシュ再利用の恩恵が大きく、実質的なコスト削減につながる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
       "title": "モデルを使い分けてPro枠を節約するサブエージェント構成",
       "url": "https://www.andreagrandi.it/posts/claude-code-subagents-to-save-usage/",
       "source": "Andrea Grandi Blog",
       "publishedAt": "2026-10-12",
       "summary": "メインをOpus、下調べ役scoperをHaiku 5.5、実装役implementerをSonnet 5.5、コミット・PR作成役shipperをHaiku 5.5(low effort)に分けると、Claude Proの5時間枠内で作れるPR数が約10件から16件程度に増え、PRあたりコストも下がったという実践例。リスクの高い変更の時だけOpusのレビュアーサブエージェントを追加で呼ぶ。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "サブエージェントのスキル事前読込は最大32個に制限",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-10-12",
-      "summary": "v2.1.295(10/8)で、サブエージェントが事前に読み込むスキル数が最大32個に制限された。多数のスキルを持つ環境でサブエージェントのコンテキスト消費が意図せず膨らむのを防げる一方、重要なスキルが32個を超える場合は優先順位付けや不要スキルの無効化を見直す必要がある。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1660,11 +1642,110 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "『You should know』モッドで見落とし検知",
+      "title": "フック失敗時も確実にブロックするonFailure:block",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-10-12",
-      "summary": "v2.1.287(10/1)で追加されたビルトインモッド『You should know』は、裏側で別エージェントが作業を監視し、ユーザーやClaude自身が見落としそうな点をフラグしてくれる。/plugin enable cc-plugin-you-should-know@builtin で有効化できる(テレメトリ有効なfirst-partyセッション向け)。"
+      "summary": "v2.1.295(10/8)で、コマンド/HTTPフックに onFailure: \"block\" を設定できるようになった。フックがタイムアウトやエラーで失敗した場合に処理が素通りしてしまう事態を防ぎ、失敗時も対象のツール呼び出しを確実にブロックできる。セキュリティ目的のフックでは重要な設定。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "スケジュール済みRoutineがArtifactを確認なしで公開可能に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-12",
+      "summary": "v2.1.292(10/6)で、スケジュール実行されるRoutine(定期タスク)がプライベートなArtifactを、ユーザーへの確認を求めずに公開できるようになった。無人実行中にダッシュボードやナレッジベースのArtifactを自動更新するワークフロー(本タスクのような定期調査ルーティン含む)が組みやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "mod機能の具体例:Blast Radius・Token Weatherなど",
+      "url": "https://www.gamebusiness.jp/article/2026/10/03/28210.html",
+      "source": "GameBusiness.jp",
+      "publishedAt": "2026-10-12",
+      "summary": "v2.1.287で追加されたmodはHooksと異なり画面描画やツール呼び出しの書き換えまで行えるJS/TS拡張。削除系コマンド実行前に影響ファイル一覧を表示する『Blast Radius』や、残りコンテキストを天気で表現する『Token Weather』など具体例が紹介されている。コードが書けないユーザーでもClaude自身に欲しいmodを説明して作らせられる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/code-reviewの指摘件数をmax-findingsで調整",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-12",
+      "summary": "v2.1.288(10/2)で /code-review に --max-findings <n>|all オプションが追加され、通常の上限より多く(またはallで無制限に)指摘を出させられるようになった。一度指定すると --max-findings default で戻すまで設定が引き継がれるため、大規模PRのレビュー時に指摘漏れを減らせる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Cockpit: セッション状況を一目で見られるmodパネル",
+      "url": "https://github.com/drkokorev/cockpit-for-claude",
+      "source": "GitHub (drkokorev/cockpit-for-claude)",
+      "publishedAt": "2026-10-12",
+      "summary": "/plugin install cockpit@cockpit-for-claude で導入できる、mod機能を使ったライブパネル。コンテキスト残量・レート制限・コスト・サブエージェントの動き・変更ファイル・テスト結果を一画面に表示し、リスクの高いコマンド実行前には確認を求めるガードも備える。v2.1.287以降が必要。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "貼り付けた画像をその場で注釈・編集できるmod",
+      "url": "https://github.com/alan890104/claude-code-paste-preview",
+      "source": "GitHub (alan890104/claude-code-paste-preview)",
+      "publishedAt": "2026-10-12",
+      "summary": "ターミナルに画像を貼り付けると通常は[Image #1]としか表示されないが、このmodはサムネイルを表示し、送信前にペンや矢印・テキストで画像に注釈を加えられるエディタを開く。GhosttyやkittyなどKitty Graphics Protocol対応ターミナルでサムネイル表示が可能。要Claude Code 2.1.291以降。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サブエージェントのスキル事前読込は最大32個に制限",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-12",
+      "summary": "v2.1.295(10/8)で、サブエージェントが事前に読み込むスキル数が最大32個に制限された。多数のスキルを持つ環境でサブエージェントのコンテキスト消費が意図せず膨らむのを防げる一方、重要なスキルが32個を超える場合は優先順位付けや不要スキルの無効化を見直す必要がある。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Haiku 5.5をサブエージェント専用モデルに",
+      "url": "https://apidog.com/blog/claude-haiku-5-5-claude-code/",
+      "source": "apidog Blog",
+      "publishedAt": "2026-10-12",
+      "summary": "10/7リリース(v2.1.293)のClaude Haiku 5.5は1Mコンテキストで価格は$0.10/$0.50(100Kトークンまで)と低コスト。.claude/agents/のagent定義でmodel: haikuを指定するか、settingsのenvでCLAUDE_CODE_SUBAGENT_MODEL=haiku・CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1を設定すれば、検索やテスト実行など軽い繰り返し作業をサブエージェントに安く任せられる。難しい判断はSonnet/Opusに残すのが推奨。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Max/TeamプランにAgent SDK用の月次APIクレジットが付与",
+      "url": "https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan",
+      "source": "Claude公式サポート",
+      "publishedAt": "2026-10-12",
+      "summary": "2026年10月7日の公式サポート記事によると、Claude MaxおよびTeamプランには、Agent SDKやclaude -p、Claude API、Managed Agentsの利用に充てられる月次APIクレジットが新たに含まれるようになった。ただしこれらの利用はサブスクリプションの使用上限にも引き続きカウントされる点に注意。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Sonnet 5.5のキャッシュ読み取り価格が半額に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-12",
+      "summary": "v2.1.296(10/9)で、Sonnet 5.5のプロンプトキャッシュ読み取り価格が100万トークンあたり$0.20から$0.10へ半額になった。長いCLAUDE.mdやシステムプロンプトを使うセッションほどキャッシュ再利用の恩恵が大きく、実質的なコスト削減につながる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "自作modは読み取り専用から試し、plugin validateで検証",
+      "url": "https://www.tooljunction.io/blog/claude-code-mods",
+      "source": "ToolJunction Blog",
+      "publishedAt": "2026-10-12",
+      "summary": "modはサンドボックス化されず、ユーザー権限でファイル・環境変数・ネットワークにアクセスできてしまうため、まずブランチ名表示のような読み取り専用の小さなmodから試すのが安全とされる。claude plugin validate ./modディレクトリ で実行せずにイベント処理とAPI呼び出しを確認でき、claude --safe-modeで一時的に無効化もできる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "claude plugin installに--marketplaceフラグ",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-10-12",
+      "summary": "v2.1.292(10/6)で claude plugin install に --marketplace <source> フラグが追加され、同名プラグインが複数のマーケットプレイスに存在する場合でもインストール元を明示的に指定できるようになった。社内マーケットプレイスと公式マーケットプレイスを併用している場合に便利。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1678,11 +1759,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Bash経由のファイル編集も差分が自動表示に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
+      "title": "/focusコマンドでツール呼び出しの詳細を非表示に",
+      "url": "https://rubric.im/tips/claude-code-focus-view-command",
+      "source": "Rubric Labs",
       "publishedAt": "2026-09-14",
-      "summary": "v2.1.269のbashEditDiffEnabled設定を有効にすると、sedやpythonなどBashツール経由でファイルを編集した際に、その変更差分がツール結果へ自動的に添付されるようになる。Editツールを使わない書き換えでも何がどう変わったか毎回確認しやすくなる。"
+      "summary": "/focusを実行すると、プロンプト・1行の作業サマリー・最終応答だけを表示する集中ビューに切り替わり、長時間の自律作業中に流れる大量のツール呼び出しログを見ずに済む。v2.1.269からはスピナー表示の一部でこのコマンドを使う案内が出るようになり、改めて注目されている。もう一度実行すれば通常表示に戻せる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1696,83 +1777,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "繰り返すツール呼び出しのミスはCLAUDE.mdでピンポイント修正する",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "「run pytestではなくpytestを直接実行する」「不要にcdしない」のように、Claudeが繰り返しがちな具体的なミスを名指しでCLAUDE.mdに書くと、一貫性が大きく改善する。Anthropic社内のRLエンジニアリングチームの実践例。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "繰り返す作業はカスタムスラッシュコマンド化する",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "頻繁に行うワークフローをカスタムスラッシュコマンドにまとめておくと、毎回同じ説明を書かずに済み作業が高速化する。Anthropic社内ではセキュリティエンジニアリングチームが社内カスタムコマンドの半分を占めるほど活用している。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/focusコマンドでツール呼び出しの詳細を非表示に",
-      "url": "https://rubric.im/tips/claude-code-focus-view-command",
-      "source": "Rubric Labs",
-      "publishedAt": "2026-09-14",
-      "summary": "/focusを実行すると、プロンプト・1行の作業サマリー・最終応答だけを表示する集中ビューに切り替わり、長時間の自律作業中に流れる大量のツール呼び出しログを見ずに済む。v2.1.269からはスピナー表示の一部でこのコマンドを使う案内が出るようになり、改めて注目されている。もう一度実行すれば通常表示に戻せる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "一発で完璧な答えを期待せず、反復するパートナーとして扱う",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "Claudeにすぐ完璧な解決を求めるのではなく、少しずつやり取りしながら育てていく協力者として付き合うと結果が安定する。不慣れな領域のバグ調査でも、まず最小限の情報から始めてClaudeに案内してもらうとよい。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "maxEffortLevelで思考の労力に上限を設定",
+      "title": "Workflowツールの同時実行エージェント数上限を拡張",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-09-14",
-      "summary": "v2.1.267で追加されたmaxEffortLevel設定(トップレベルまたはmodelSettings配下でモデルごと)を使うと、Bedrock/Vertex/Foundryを含む全プロバイダーで各リクエストの労力(effort)レベルに上限をかけられる。ユーザー自身はそれより低いレベルを選べるので、コスト超過の防止と柔軟性を両立できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "機密データを扱うときはCLIではなくMCPサーバー経由にする",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "BigQuery CLIのような汎用CLIを直接使わせるより、専用のMCPサーバーを介してアクセスさせる方が、Claude Codeがアクセスできる範囲をきめ細かく制御でき、ログ記録やプライバシー配慮が必要なデータの取り扱いに向く。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/output-styleコマンドがヘッドレスでも使用可能に",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-09-14",
-      "summary": "v2.1.269で/output-style [name]コマンドが、Remote Controlやクラウド・ヘッドレスセッションを含む全セッション種別で出力スタイル(Concise、Explanatory等)を一覧表示・切り替えできるように追加された。ターミナル以外の実行環境からでも応答のトーンや形式をコマンド一つで変えられる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "UIの要望はスクリーンショットや画像貼り付けで伝える",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "作りたい画面のイメージをCommand+Vでスクリーンショットとして直接貼り付けると、テキストで説明するより早く正確に伝わる。モックアップ画像から動くプロトタイプをその場で生成させることもできる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Claude.aiで計画してからClaude Codeで実装する二段階ワークフロー",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "まずClaude.aiの会話でアイデアを練り、まとまった内容を段階的な実装プロンプトに要約させてからClaude Codeに渡すと、一度に圧倒されずに済む。Anthropic社内の法務チームなど非エンジニアのチームで有効だった進め方。"
+      "summary": "v2.1.269で追加された環境変数CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS(1〜256)を設定すると、Workflowツールで1回の実行あたり同時に動かせるエージェント数のデフォルト上限を引き上げられる。推論待ちがボトルネックになる大規模なファンアウト処理を高速化したい場合に使う。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1786,20 +1795,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "ビルド・テスト・lintを自動実行する自己検証ループを組む",
+      "title": "機密データを扱うときはCLIではなくMCPサーバー経由にする",
       "url": "",
       "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
       "publishedAt": "2026-09-14",
-      "summary": "Claudeが自分の作業をビルド・テスト・lintで自動検証できるようにしておくと、より長く自律的に作業させても自分のミスに気づいて修正できる。コードを書く前にテストから書かせると特に効果的。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "『スロットマシン』方式:時間を区切って自律作業→ダメなら最初からやり直す",
-      "url": "",
-      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
-      "publishedAt": "2026-09-14",
-      "summary": "作業前の状態を保存し、Claudeに30分ほど自律的に作業させ、うまくいけば採用、うまくいかなければ手直しせず最初からやり直す。中途半端な結果を人力で直すより、やり直す方が成功率が高いことが多い。"
+      "summary": "BigQuery CLIのような汎用CLIを直接使わせるより、専用のMCPサーバーを介してアクセスさせる方が、Claude Codeがアクセスできる範囲をきめ細かく制御でき、ログ記録やプライバシー配慮が必要なデータの取り扱いに向く。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1813,6 +1813,87 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "『スロットマシン』方式:時間を区切って自律作業→ダメなら最初からやり直す",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
+      "publishedAt": "2026-09-14",
+      "summary": "作業前の状態を保存し、Claudeに30分ほど自律的に作業させ、うまくいけば採用、うまくいかなければ手直しせず最初からやり直す。中途半端な結果を人力で直すより、やり直す方が成功率が高いことが多い。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/output-styleコマンドがヘッドレスでも使用可能に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-14",
+      "summary": "v2.1.269で/output-style [name]コマンドが、Remote Controlやクラウド・ヘッドレスセッションを含む全セッション種別で出力スタイル(Concise、Explanatory等)を一覧表示・切り替えできるように追加された。ターミナル以外の実行環境からでも応答のトーンや形式をコマンド一つで変えられる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "繰り返すツール呼び出しのミスはCLAUDE.mdでピンポイント修正する",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
+      "publishedAt": "2026-09-14",
+      "summary": "「run pytestではなくpytestを直接実行する」「不要にcdしない」のように、Claudeが繰り返しがちな具体的なミスを名指しでCLAUDE.mdに書くと、一貫性が大きく改善する。Anthropic社内のRLエンジニアリングチームの実践例。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Bash経由のファイル編集も差分が自動表示に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-14",
+      "summary": "v2.1.269のbashEditDiffEnabled設定を有効にすると、sedやpythonなどBashツール経由でファイルを編集した際に、その変更差分がツール結果へ自動的に添付されるようになる。Editツールを使わない書き換えでも何がどう変わったか毎回確認しやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "繰り返す作業はカスタムスラッシュコマンド化する",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
+      "publishedAt": "2026-09-14",
+      "summary": "頻繁に行うワークフローをカスタムスラッシュコマンドにまとめておくと、毎回同じ説明を書かずに済み作業が高速化する。Anthropic社内ではセキュリティエンジニアリングチームが社内カスタムコマンドの半分を占めるほど活用している。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "UIの要望はスクリーンショットや画像貼り付けで伝える",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
+      "publishedAt": "2026-09-14",
+      "summary": "作りたい画面のイメージをCommand+Vでスクリーンショットとして直接貼り付けると、テキストで説明するより早く正確に伝わる。モックアップ画像から動くプロトタイプをその場で生成させることもできる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "maxEffortLevelで思考の労力に上限を設定",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-14",
+      "summary": "v2.1.267で追加されたmaxEffortLevel設定(トップレベルまたはmodelSettings配下でモデルごと)を使うと、Bedrock/Vertex/Foundryを含む全プロバイダーで各リクエストの労力(effort)レベルに上限をかけられる。ユーザー自身はそれより低いレベルを選べるので、コスト超過の防止と柔軟性を両立できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "ビルド・テスト・lintを自動実行する自己検証ループを組む",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
+      "publishedAt": "2026-09-14",
+      "summary": "Claudeが自分の作業をビルド・テスト・lintで自動検証できるようにしておくと、より長く自律的に作業させても自分のミスに気づいて修正できる。コードを書く前にテストから書かせると特に効果的。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Claude.aiで計画してからClaude Codeで実装する二段階ワークフロー",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
+      "publishedAt": "2026-09-14",
+      "summary": "まずClaude.aiの会話でアイデアを練り、まとまった内容を段階的な実装プロンプトに要約させてからClaude Codeに渡すと、一度に圧倒されずに済む。Anthropic社内の法務チームなど非エンジニアのチームで有効だった進め方。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "--system-prompt-snapshot offでプロンプトを毎回再描画",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
@@ -1822,173 +1903,11 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "Workflowツールの同時実行エージェント数上限を拡張",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
+      "title": "一発で完璧な答えを期待せず、反復するパートナーとして扱う",
+      "url": "",
+      "source": "Anthropic社内事例集『How Anthropic teams use Claude Code』",
       "publishedAt": "2026-09-14",
-      "summary": "v2.1.269で追加された環境変数CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS(1〜256)を設定すると、Workflowツールで1回の実行あたり同時に動かせるエージェント数のデフォルト上限を引き上げられる。推論待ちがボトルネックになる大規模なファンアウト処理を高速化したい場合に使う。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "安全なコマンドは許可リストに登録して承認疲れを防ぐ",
-      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
-      "source": "SmartScope Blog",
-      "publishedAt": "2026-09-09",
-      "summary": "npm run lint や git status など繰り返し使う安全なコマンドを事前に許可しておくと、毎回の実行確認プロンプトが省略されテンポが上がる。危険コマンドのdenyと組み合わせると安全性と効率を両立できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "非対話モードでcdが持続するよう修正",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-09-09",
-      "summary": "v2.1.265で、-p+stream-jsonやAgent SDK、クラウドセッションなどの非対話セッションがメッセージのたびにシェルの作業ディレクトリをリセットしてしまう不具合が修正され、cdの効果がターンをまたいで保持されるようになった。複数ステップのヘッドレスなワークフローで意図しないパス戻りを気にしなくてよくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "同じ失敗を2回繰り返したら/clearでリセットする",
-      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
-      "source": "SmartScope Blog",
-      "publishedAt": "2026-09-09",
-      "summary": "コンテキストに失敗パターンが蓄積すると、Claudeが同じ誤った方向に引っ張られ続けることがある。2回目の同じ問題が起きた時点で/clearし、学んだ内容を反映した新しい指示で仕切り直すと立て直しが早い。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "危険なBashコマンドを事前にブロックする",
-      "url": "https://www.mindstudio.ai/blog/12-claude-code-settings-enable-now",
-      "source": "MindStudio ブログ",
-      "publishedAt": "2026-09-09",
-      "summary": "settings.jsonのbash.deniedCommandsに rm -rf や git push --force、sudo などを登録しておくと、Claudeがそれらを実行できなくなる。本番環境や共有リポジトリでの誤操作事故を未然に防げる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "デスクトップ通知を有効にして待ち時間を減らす",
-      "url": "https://www.mindstudio.ai/blog/12-claude-code-settings-enable-now",
-      "source": "MindStudio ブログ",
-      "publishedAt": "2026-09-09",
-      "summary": "settings.jsonで notifications: true にすると、長時間の処理が終わった時にシステム通知が届く。ターミナルを常時確認する必要がなくなり、他の作業と並行しやすくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/diffコマンドで変更をリアルタイム表示",
-      "url": "https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/",
-      "source": "DevelopersIO (Classmethod)",
-      "publishedAt": "2026-09-09",
-      "summary": "Claude Code v2.1.260で追加された/diffコマンドは、フルスクリーンモード(幅110列以上)で会話の横に未コミットの変更差分をリアルタイム表示するパネルを開く。編集のたびにgit diffを打たなくても、エージェントが何を書き換えているか常に把握できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "『やってはいけないこと』ではなく理由を説明する",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "source": "Claude Platform Docs",
-      "publishedAt": "2026-09-09",
-      "summary": "『省略記号を使わないで』ではなく『音声読み上げされるため省略記号を使わないで』のように背景・理由を添えると、Claudeはその理由から類似ケースにも一般化して対応しやすくなる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Hooksでルールを『強制』し、CLAUDE.mdの指示だけに頼らない",
-      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
-      "source": "SmartScope Blog",
-      "publishedAt": "2026-09-09",
-      "summary": "『Hooksは強制、CLAUDE.mdは助言』という原則の通り、機密ファイルへの書き込み禁止などはPreToolUseフックでexit code 2にして物理的にブロックするのが確実。プロンプトでお願いするより再現性が高い。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "大きなドキュメントはプロンプトの上部、指示は下部に置く",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "source": "Claude Platform Docs",
-      "publishedAt": "2026-09-09",
-      "summary": "20,000トークンを超えるような長文データを扱う場合、資料を先(上部)、質問や指示を後(下部)に置くと応答品質が最大30%向上するとされる。長文資料は<document>タグ等で区切ると誤解が減る。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "bashOutputMaxCharsで出力上限を拡張",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-09-09",
-      "summary": "v2.1.261で追加されたbashOutputMaxCharsとtaskOutputMaxCharsをsettings.jsonに設定すると、コマンドやバックグラウンドタスクの出力をディスク保存する前に最大128Kまでインラインで受け取れる。長いビルドログやテスト結果を都度ファイル参照せず確認したい場合に有効。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "パーミッションルールの抜け穴を修正(v2.1.260)",
-      "url": "https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/",
-      "source": "DevelopersIO (Classmethod)",
-      "publishedAt": "2026-09-09",
-      "summary": "v2.1.260で、パス中に括弧を含むdenyルールが無効扱いされ読み取り専用にしたいフォルダが書き込み可能になっていた不具合、不正な形式のdenyルールが1つあると全ての編集がエラーになっていた不具合、特定の変数に隠したコマンド置換でパーミッションチェックを回避できてしまう不具合が修正された。細かいdenyルールを組んでいる場合はアップデートして意図通りに保護されているか確認するとよい。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "編集前にPlanモードでレビューする",
-      "url": "https://code.claude.com/docs/en/common-workflows",
-      "source": "Claude Code 公式ドキュメント",
-      "publishedAt": "2026-09-09",
-      "summary": "claude --permission-mode plan、またはセッション中にShift+Tabで切り替えると、Claudeはファイルを読んで計画を提示するだけでディスクへの変更は行わない。変更前に内容を確認・承認したい慎重な作業に向く。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "--plugin-dirでプラグインフォルダを一括読込",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-09-09",
-      "summary": "v2.1.265から--plugin-dirに複数プラグインを含むフォルダを指定できるようになり、マニフェストを持つ各サブフォルダが自動的に読み込まれる。実行中にフォルダへプラグインを追加・削除すると即座に反映されるため、社内プラグイン集の管理や開発中プラグインの試行錯誤が楽になる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "サブエージェント再開でプロンプトキャッシュ維持",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code公式changelog",
-      "publishedAt": "2026-09-09",
-      "summary": "v2.1.265で、フォアグラウンド起動したサブエージェントを再開する際にツール一覧やシステムプロンプト接頭辞が変わってプロンプトキャッシュが効かなくなる不具合、およびエージェントチームのメンバーがSubagentStartフックの内容やプリロード済みスキルをプレフィックス外に移動させてしまう不具合が修正された。作り直すより既存のサブエージェント/チームメイトをresumeする方が、これからはキャッシュヒット率とコスト効率で有利になる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "定期タスクはRoutines/デスクトップ/GitHub Actionsを使い分ける",
-      "url": "https://code.claude.com/docs/en/common-workflows",
-      "source": "Claude Code 公式ドキュメント",
-      "publishedAt": "2026-09-09",
-      "summary": "PCの電源が切れていても実行したい定期タスクはクラウド常駐のRoutines、ローカルファイルや未コミットの変更が必要な作業はデスクトップ側のスケジュールタスク、CI連携が主目的ならGitHub Actionsが向くと公式ドキュメントで整理されている。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "CLAUDE.mdは短く保ち、常時参照が必要な情報だけに絞る",
-      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
-      "source": "SmartScope Blog",
-      "publishedAt": "2026-09-09",
-      "summary": "長大なCLAUDE.mdは指示が無視されやすくなる。『削除したら間違えるか?』を基準に定期的に整理し、頻繁に使わないドメイン知識はSkillsへ移すと、コンテキスト消費を抑えつつ指示の遵守率を高められる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "/skill-doctorで未使用スキルを可視化",
-      "url": "https://ccleaks.com/news/how-to-use-claude-code-skill-doctor-sep-2026",
-      "source": "ccleaks.com",
-      "publishedAt": "2026-09-09",
-      "summary": "v2.1.261で追加された/skill-doctorは、読み込まれているのに使われていないスキルと、それぞれが消費しているコンテキスト量を一覧表示する。同じタスクをスキルの有無で比較しながら「使用実績が少なく消費コストが大きいもの」から順に整理すると、コンテキストの無駄を安全に削減できる。"
-    },
-    {
-      "categoryId": "cat-claude-code",
-      "kind": "tips",
-      "title": "Skills・Subagents・MCPは役割で使い分ける",
-      "url": "https://smithhorngroup.substack.com/p/choosing-between-skills-subagents",
-      "source": "Smith Horn Group (Substack)",
-      "publishedAt": "2026-09-09",
-      "summary": "Skillsは段階的に読み込まれるためトークン効率が良く領域知識の提供に向き、Subagentsは複数ステップの結果をメイン会話に統合するのに向き、MCPは外部システムへの接続を担う。三者を組み合わせる構成が実運用での標準パターンとされている。"
+      "summary": "Claudeにすぐ完璧な解決を求めるのではなく、少しずつやり取りしながら育てていく協力者として付き合うと結果が安定する。不慣れな領域のバグ調査でも、まず最小限の情報から始めてClaudeに案内してもらうとよい。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2002,11 +1921,101 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "サブエージェントのプロンプトをファイルから注入",
+      "title": "危険なBashコマンドを事前にブロックする",
+      "url": "https://www.mindstudio.ai/blog/12-claude-code-settings-enable-now",
+      "source": "MindStudio ブログ",
+      "publishedAt": "2026-09-09",
+      "summary": "settings.jsonのbash.deniedCommandsに rm -rf や git push --force、sudo などを登録しておくと、Claudeがそれらを実行できなくなる。本番環境や共有リポジトリでの誤操作事故を未然に防げる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "パーミッションルールの抜け穴を修正(v2.1.260)",
+      "url": "https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/",
+      "source": "DevelopersIO (Classmethod)",
+      "publishedAt": "2026-09-09",
+      "summary": "v2.1.260で、パス中に括弧を含むdenyルールが無効扱いされ読み取り専用にしたいフォルダが書き込み可能になっていた不具合、不正な形式のdenyルールが1つあると全ての編集がエラーになっていた不具合、特定の変数に隠したコマンド置換でパーミッションチェックを回避できてしまう不具合が修正された。細かいdenyルールを組んでいる場合はアップデートして意図通りに保護されているか確認するとよい。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "git worktreeで並列セッションを衝突なく走らせる",
+      "url": "https://code.claude.com/docs/en/common-workflows",
+      "source": "Claude Code 公式ドキュメント",
+      "publishedAt": "2026-09-09",
+      "summary": "claude --worktree feature-auth のようにgit worktreeごとに別チェックアウトを作れば、片方のターミナルで機能開発、もう片方でバグ修正を同時に進めても編集が衝突しない。複数タスクを並行して進めたい時に有効。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "同じ失敗を2回繰り返したら/clearでリセットする",
+      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
+      "source": "SmartScope Blog",
+      "publishedAt": "2026-09-09",
+      "summary": "コンテキストに失敗パターンが蓄積すると、Claudeが同じ誤った方向に引っ張られ続けることがある。2回目の同じ問題が起きた時点で/clearし、学んだ内容を反映した新しい指示で仕切り直すと立て直しが早い。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サブエージェント再開でプロンプトキャッシュ維持",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-09-09",
-      "summary": "v2.1.261で追加された--append-subagent-system-prompt-fileオプションを使うと、コマンドライン引数に収まらない長いシステムプロンプトをファイルから読み込んでサブエージェントに追記できる。詳細な役割定義や大量のルールを持つカスタムサブエージェントを組む際に便利。"
+      "summary": "v2.1.265で、フォアグラウンド起動したサブエージェントを再開する際にツール一覧やシステムプロンプト接頭辞が変わってプロンプトキャッシュが効かなくなる不具合、およびエージェントチームのメンバーがSubagentStartフックの内容やプリロード済みスキルをプレフィックス外に移動させてしまう不具合が修正された。作り直すより既存のサブエージェント/チームメイトをresumeする方が、これからはキャッシュヒット率とコスト効率で有利になる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/diffコマンドで変更をリアルタイム表示",
+      "url": "https://dev.classmethod.jp/en/articles/20260904-cc-updates-v2-1-260/",
+      "source": "DevelopersIO (Classmethod)",
+      "publishedAt": "2026-09-09",
+      "summary": "Claude Code v2.1.260で追加された/diffコマンドは、フルスクリーンモード(幅110列以上)で会話の横に未コミットの変更差分をリアルタイム表示するパネルを開く。編集のたびにgit diffを打たなくても、エージェントが何を書き換えているか常に把握できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Hooksでルールを『強制』し、CLAUDE.mdの指示だけに頼らない",
+      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
+      "source": "SmartScope Blog",
+      "publishedAt": "2026-09-09",
+      "summary": "『Hooksは強制、CLAUDE.mdは助言』という原則の通り、機密ファイルへの書き込み禁止などはPreToolUseフックでexit code 2にして物理的にブロックするのが確実。プロンプトでお願いするより再現性が高い。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Skills・Subagents・MCPは役割で使い分ける",
+      "url": "https://smithhorngroup.substack.com/p/choosing-between-skills-subagents",
+      "source": "Smith Horn Group (Substack)",
+      "publishedAt": "2026-09-09",
+      "summary": "Skillsは段階的に読み込まれるためトークン効率が良く領域知識の提供に向き、Subagentsは複数ステップの結果をメイン会話に統合するのに向き、MCPは外部システムへの接続を担う。三者を組み合わせる構成が実運用での標準パターンとされている。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "--plugin-dirでプラグインフォルダを一括読込",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-09",
+      "summary": "v2.1.265から--plugin-dirに複数プラグインを含むフォルダを指定できるようになり、マニフェストを持つ各サブフォルダが自動的に読み込まれる。実行中にフォルダへプラグインを追加・削除すると即座に反映されるため、社内プラグイン集の管理や開発中プラグインの試行錯誤が楽になる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "安全なコマンドは許可リストに登録して承認疲れを防ぐ",
+      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
+      "source": "SmartScope Blog",
+      "publishedAt": "2026-09-09",
+      "summary": "npm run lint や git status など繰り返し使う安全なコマンドを事前に許可しておくと、毎回の実行確認プロンプトが省略されテンポが上がる。危険コマンドのdenyと組み合わせると安全性と効率を両立できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "/skill-doctorで未使用スキルを可視化",
+      "url": "https://ccleaks.com/news/how-to-use-claude-code-skill-doctor-sep-2026",
+      "source": "ccleaks.com",
+      "publishedAt": "2026-09-09",
+      "summary": "v2.1.261で追加された/skill-doctorは、読み込まれているのに使われていないスキルと、それぞれが消費しているコンテキスト量を一覧表示する。同じタスクをスキルの有無で比較しながら「使用実績が少なく消費コストが大きいもの」から順に整理すると、コンテキストの無駄を安全に削減できる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2020,6 +2029,33 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "編集前にPlanモードでレビューする",
+      "url": "https://code.claude.com/docs/en/common-workflows",
+      "source": "Claude Code 公式ドキュメント",
+      "publishedAt": "2026-09-09",
+      "summary": "claude --permission-mode plan、またはセッション中にShift+Tabで切り替えると、Claudeはファイルを読んで計画を提示するだけでディスクへの変更は行わない。変更前に内容を確認・承認したい慎重な作業に向く。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "デスクトップ通知を有効にして待ち時間を減らす",
+      "url": "https://www.mindstudio.ai/blog/12-claude-code-settings-enable-now",
+      "source": "MindStudio ブログ",
+      "publishedAt": "2026-09-09",
+      "summary": "settings.jsonで notifications: true にすると、長時間の処理が終わった時にシステム通知が届く。ターミナルを常時確認する必要がなくなり、他の作業と並行しやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "『やってはいけないこと』ではなく理由を説明する",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "source": "Claude Platform Docs",
+      "publishedAt": "2026-09-09",
+      "summary": "『省略記号を使わないで』ではなく『音声読み上げされるため省略記号を使わないで』のように背景・理由を添えると、Claudeはその理由から類似ケースにも一般化して対応しやすくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "週次利用上限、9/14引き下げへの備え",
       "url": "https://fixit.co.jp/tips/claude-code-weekly-limits-2026-09/",
       "source": "FIXIT",
@@ -2029,11 +2065,56 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
-      "title": "git worktreeで並列セッションを衝突なく走らせる",
+      "title": "CLAUDE.mdは短く保ち、常時参照が必要な情報だけに絞る",
+      "url": "https://smartscope.blog/en/generative-ai/claude/claude-code-best-practices-advanced-2026/",
+      "source": "SmartScope Blog",
+      "publishedAt": "2026-09-09",
+      "summary": "長大なCLAUDE.mdは指示が無視されやすくなる。『削除したら間違えるか?』を基準に定期的に整理し、頻繁に使わないドメイン知識はSkillsへ移すと、コンテキスト消費を抑えつつ指示の遵守率を高められる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "bashOutputMaxCharsで出力上限を拡張",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-09",
+      "summary": "v2.1.261で追加されたbashOutputMaxCharsとtaskOutputMaxCharsをsettings.jsonに設定すると、コマンドやバックグラウンドタスクの出力をディスク保存する前に最大128Kまでインラインで受け取れる。長いビルドログやテスト結果を都度ファイル参照せず確認したい場合に有効。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "大きなドキュメントはプロンプトの上部、指示は下部に置く",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "source": "Claude Platform Docs",
+      "publishedAt": "2026-09-09",
+      "summary": "20,000トークンを超えるような長文データを扱う場合、資料を先(上部)、質問や指示を後(下部)に置くと応答品質が最大30%向上するとされる。長文資料は<document>タグ等で区切ると誤解が減る。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サブエージェントのプロンプトをファイルから注入",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-09",
+      "summary": "v2.1.261で追加された--append-subagent-system-prompt-fileオプションを使うと、コマンドライン引数に収まらない長いシステムプロンプトをファイルから読み込んでサブエージェントに追記できる。詳細な役割定義や大量のルールを持つカスタムサブエージェントを組む際に便利。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "非対話モードでcdが持続するよう修正",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-09-09",
+      "summary": "v2.1.265で、-p+stream-jsonやAgent SDK、クラウドセッションなどの非対話セッションがメッセージのたびにシェルの作業ディレクトリをリセットしてしまう不具合が修正され、cdの効果がターンをまたいで保持されるようになった。複数ステップのヘッドレスなワークフローで意図しないパス戻りを気にしなくてよくなる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "定期タスクはRoutines/デスクトップ/GitHub Actionsを使い分ける",
       "url": "https://code.claude.com/docs/en/common-workflows",
       "source": "Claude Code 公式ドキュメント",
       "publishedAt": "2026-09-09",
-      "summary": "claude --worktree feature-auth のようにgit worktreeごとに別チェックアウトを作れば、片方のターミナルで機能開発、もう片方でバグ修正を同時に進めても編集が衝突しない。複数タスクを並行して進めたい時に有効。"
+      "summary": "PCの電源が切れていても実行したい定期タスクはクラウド常駐のRoutines、ローカルファイルや未コミットの変更が必要な作業はデスクトップ側のスケジュールタスク、CI連携が主目的ならGitHub Actionsが向くと公式ドキュメントで整理されている。"
     }
   ]
 }
