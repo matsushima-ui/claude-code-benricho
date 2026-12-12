@@ -61,13 +61,58 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/12 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/13 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>232</span></button><button class="ktab" data-kind="tips">実用Tips <span>158</span></button><button class="ktab" data-kind="news">ニュース <span>63</span></button><button class="ktab" data-kind="concept">考え方 <span>11</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>250</span></button><button class="ktab" data-kind="tips">実用Tips <span>163</span></button><button class="ktab" data-kind="news">ニュース <span>72</span></button><button class="ktab" data-kind="concept">考え方 <span>15</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">165件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">171件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/11</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">claude mcp getが認証トークン等の秘密情報を隠すように変更</a></h3>
+          <p>v2.1.346(12/11)で、claude mcp getコマンドがAuthorizationトークンなど秘密のヘッダー・環境変数の値を[REDACTED]として隠すようになった。これらの値をスクリプトで読み取っている場合は挙動の変化に注意が必要。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/11</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Linuxサンドボックスがbwrap/socatをPATH上の他コマンドより優先する仕様に変更(破壊的)</a></h3>
+          <p>v2.1.346(12/11)で、Linuxのサンドボックスは、PATH上に別のbwrap/socatがあってもシステムにインストールされたものを優先して起動するよう変更された(破壊的変更)。別の実行ファイルを使いたい場合はsandbox.bwrapPath/sandbox.socatPathで明示的に指定する必要がある。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/11</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">サンドボックスがClaude Code自身のプログラムファイルを読み取り専用に</a></h3>
+          <p>v2.1.346(12/11)で、macOS/Linuxのサンドボックスは実行中のClaude Code本体のプログラムファイルを読み取り専用に保つよう変更された。プロジェクト内でClaude CodeやAgent SDKをインストールしている場合、npm ciや更新はサンドボックスの外で実行する必要がある。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/10</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">暗号解読に関わるとフラグされたメッセージで自動的にモデルを切り替え</a></h3>
+          <p>v2.1.345(12/10)で、セーフガードが暗号解読(cryptanalysis)に関わると判定したメッセージについて、Fable 5.2はFable 5.1に、Opus 5.5はOpus 5に自動的に切り替えて処理するようになった。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/10</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Auto Modeがスキル・コマンド・エージェント自身のフックによる承認を無視するように</a></h3>
+          <p>v2.1.345(12/10)で、Auto Modeはスキルやカスタムコマンド、エージェント自身が持つフックからの承認を無視するようになった。設定ファイルやプラグインのフックによる承認は引き続き有効で、無人実行時の安全性が高まる。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -76,6 +121,15 @@
           </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">v2.1.345で/workflowsの再開機能やClaude Tag正式提供など</a></h3>
           <p>v2.1.345(12/10)で、/workflowsの失敗・停止したワークフローをpキーで再開できるようになり(完了済みエージェントは再実行されない)、fast modeが利用クレジットを消費する旨の通知が追加された。Claude TagがSlackで正式提供(GA)になり、/release-notesコマンドは/changelogに改称された。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/10</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Planモードの提案基準が変更、Explore/Planエージェントの使用もClaudeが自己判断</a></h3>
+          <p>v2.1.345(12/10)で、ClaudeがExploreエージェントとPlanエージェントを使うかどうかを自分で判断するようになり、Planモードへの切り替え提案も適切な進め方が不明瞭な時だけ行われるよう変更された。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1556,7 +1610,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">17件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">18件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1602,6 +1656,15 @@
           </div>
           <h3><a href="https://geminicli.com/docs/changelogs/" target="_blank" rel="noopener noreferrer">Gemini CLI v0.73.0でセキュリティチェック強化とsession/close追加</a></h3>
           <p>12月8日リリースのv0.73.0で、セキュリティチェックが強化されたほか、Windows対応の改善やsession/close機能が追加された。直前のv0.72.1はv0.72.0系列への小さなパッチだった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic (Cursor changelog)</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/releases/cursor/2026/12/index.md" target="_blank" rel="noopener noreferrer">Cursorのクラウドエージェントがマルチプレイヤー対応に</a></h3>
+          <p>Cursorの2026.12.07リリースで、Slack・Teams・Linear・GitHub・Jiraなどのチャンネルやスレッドで@Buildをメンションしてクラウドエージェントを起動・操作できるようになった。チーム共有のサービスアカウント上で各ユーザーの認証・使用量として動作し、作業の進捗を投稿したり必要に応じて確認を求めたりする。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1714,7 +1777,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-products">
-      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">23件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">25件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1724,6 +1787,15 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude CoworkのDispatchが廃止、ステータスページの稼働率算出方法も変更</a></h3>
           <p>12月11日、Claude CoworkのDispatch機能が廃止された(データはClaude Desktopアプリから期間限定でエクスポート可能)。あわせて、Claudeのステータスページの稼働率(uptime)算出方法が、APIの各モデルクラス・claude.ai・Claude Codeごとにリクエスト成功率で計測する方式に変更された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ニュース</span>
+            <time>2026/12/11</time>
+          </div>
+          <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">OpenAIが「GPT-6.3 Astra」を発表</a></h3>
+          <p>12月11日、OpenAIは新モデル「GPT-6.3 Astra」を発表し、同時にシステムカードも公開した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1836,6 +1908,15 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/8</time>
+          </div>
+          <h3><a href="https://openai.com/index/vulnerability-response-with-ai/" target="_blank" rel="noopener noreferrer">OpenAI、重大な脆弱性への協調対応をAIで拡大</a></h3>
+          <p>12月8日、OpenAIは重大なセキュリティ脆弱性への協調的な対応をAIを活用して拡大する取り組みについて公開した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
             <span class="src">Claude公式changelog</span>
             <time>2026/12/8</time>
           </div>
@@ -1926,8 +2007,26 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">16件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">21件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/10</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">RogoがシリーズEで4億ドルを調達</a></h3>
+          <p>12月10日、RogoがシリーズEラウンドで4億ドルを調達したと報じられた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/10</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">ZaiNarがシリーズA2で1.9億ドルを調達</a></h3>
+          <p>12月10日、ZaiNarがシリーズA2ラウンドで1.9億ドルを調達したと報じられた。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1936,6 +2035,33 @@
           </div>
           <h3><a href="https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/" target="_blank" rel="noopener noreferrer">AI検索のExaが評価額70億ドルで5億ドルのシリーズDを調達</a></h3>
           <p>Menlo Ventures主導、TCV・Tiger Global・Madrona・Sapphire Venturesなどが参加し、AIエージェント向け検索API企業Exaが評価額70億ドルで5億ドルのシリーズDを調達したと12月9日に報じられた。7か月前の評価額から3倍超に増加している。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://openai.com/index/mazda-openai-automotive-design-astra/" target="_blank" rel="noopener noreferrer">マツダとOpenAI、Astraを使った自動車設計で協業</a></h3>
+          <p>12月9日、OpenAIはマツダと共同で、AIモデルAstraを自動車のデザイン・設計に活用する取り組みについて公開した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">AmcaがシリーズCで6.6億ドルを調達</a></h3>
+          <p>12月9日、AmcaがシリーズCラウンドで6.6億ドルを調達したと報じられた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/8</time>
+          </div>
+          <h3><a href="https://openai.com/index/millennium-expands-openai-access/" target="_blank" rel="noopener noreferrer">ヘッジファンドのMillennium、OpenAIモデルへのアクセスを拡大</a></h3>
+          <p>12月8日、OpenAIは投資会社Millennium Managementへの、OpenAIモデルおよび技術的専門知識の提供を拡大する契約を発表した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2075,8 +2201,17 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">11件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">15件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Anthropic公式ニュース</span>
+            <time>2026/12/10</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic、8月のRisk Reportにおけるアラインメント・AI研究開発リスク評価を更新</a></h3>
+          <p>12月10日、Anthropicは8月に公開したRisk Reportのうち、アラインメントおよびAIによる研究開発(R&amp;D)に関するリスク評価部分を更新したと発表した。</p>
+        </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
@@ -2085,6 +2220,15 @@
           </div>
           <h3><a href="https://schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html" target="_blank" rel="noopener noreferrer">シュナイアー「AIの暗号解読の進展は危険であり好機でもある」</a></h3>
           <p>セキュリティ研究者ブルース・シュナイアーは、AIによる最近の暗号解読の成果それ自体は驚くことではなく、攻撃手法の進歩や部分的な破りも暗号研究の通常の進歩だと論じる。真の好機はAI主導の攻撃から学んでより良いアルゴリズムを設計することであり、真の課題はその進歩が加速する中でcrypto agility(暗号の俊敏な更新)を通じて対策をより速く展開することだとしている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/9</time>
+          </div>
+          <h3><a href="https://openai.com/index/violence-interventions-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI、ChatGPTにおける暴力関連の害を防ぐ取り組みを説明</a></h3>
+          <p>12月9日、OpenAIはChatGPTにおける暴力に関連した害を未然に防ぐための介入の取り組みについて説明する記事を公開した。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
@@ -2103,6 +2247,15 @@
           </div>
           <h3><a href="https://www.nst.com.my/opinion/columnists/2026/12/1592689/institutional-and-governance-deficits-era-super-ai" target="_blank" rel="noopener noreferrer">Super AI時代の制度・ガバナンスの欠如を指摘する論考</a></h3>
           <p>マレーシアの新聞New Straits Timesのコラムで、『Super AI』時代における制度・ガバナンスの欠如(deficits)が論じられている。見出しからは、既存の制度枠組みが急速なAIの発展に追いついていないという問題意識が読み取れる。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Bruce Schneier (schneier.com)</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" target="_blank" rel="noopener noreferrer">シュナイアー「LLMにおけるプライバシー侵害」</a></h3>
+          <p>セキュリティ研究者ブルース・シュナイアーは、AIプロバイダーが追跡可能な秘密情報を仕込んだプロンプトを扱う際にプライバシーを侵害する事例を報告する記事を取り上げている。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
@@ -2130,6 +2283,15 @@
           </div>
           <h3><a href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI、AIの「アラインメント」を測る3つの手法を解説</a></h3>
           <p>OpenAIは、既知の失敗パターンに対する静的評価、学習中・実運用中のモニタリング(実際の会話を匿名化して行う擬似デプロイを含む)、まれな問題行動を引き出そうとするAIエージェントによる敵対的監査という3つの手法でアラインメントを測定していると説明した。モデルがテストされていることを察知してしまうなど各手法に限界があるとしつつ、組み合わせることで単独より強い裏付けが得られるとしている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Bruce Schneier (schneier.com)</span>
+            <time>2026/12/1</time>
+          </div>
+          <h3><a href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html" target="_blank" rel="noopener noreferrer">シュナイアー「AI規制のための3点プラン」</a></h3>
+          <p>セキュリティ研究者ブルース・シュナイアーはNathan E. Sanders氏との共著エッセイで、ビッグテックの力を抑えること、公共AIを構築すること、AIの利用について有権者と労働者に主導権を持たせることの3点を柱とするAI規制プランを提案している。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">

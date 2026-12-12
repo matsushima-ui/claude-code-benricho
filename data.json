@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T23:06:24.767Z",
+  "syncedAt": "2026-12-12T23:06:11.637Z",
   "categories": [
     {
       "id": "cat-claude-code",
@@ -47,6 +47,42 @@
       "summary": "12月11日、Claude CoworkのDispatch機能が廃止された(データはClaude Desktopアプリから期間限定でエクスポート可能)。あわせて、Claudeのステータスページの稼働率(uptime)算出方法が、APIの各モデルクラス・claude.ai・Claude Codeごとにリクエスト成功率で計測する方式に変更された。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "claude mcp getが認証トークン等の秘密情報を隠すように変更",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "v2.1.346(12/11)で、claude mcp getコマンドがAuthorizationトークンなど秘密のヘッダー・環境変数の値を[REDACTED]として隠すようになった。これらの値をスクリプトで読み取っている場合は挙動の変化に注意が必要。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "OpenAIが「GPT-6.3 Astra」を発表",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI公式ニュース",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "12月11日、OpenAIは新モデル「GPT-6.3 Astra」を発表し、同時にシステムカードも公開した。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Linuxサンドボックスがbwrap/socatをPATH上の他コマンドより優先する仕様に変更(破壊的)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "v2.1.346(12/11)で、Linuxのサンドボックスは、PATH上に別のbwrap/socatがあってもシステムにインストールされたものを優先して起動するよう変更された(破壊的変更)。別の実行ファイルを使いたい場合はsandbox.bwrapPath/sandbox.socatPathで明示的に指定する必要がある。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "サンドボックスがClaude Code自身のプログラムファイルを読み取り専用に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "v2.1.346(12/11)で、macOS/Linuxのサンドボックスは実行中のClaude Code本体のプログラムファイルを読み取り専用に保つよう変更された。プロジェクト内でClaude CodeやAgent SDKをインストールしている場合、npm ciや更新はサンドボックスの外で実行する必要がある。"
+    },
+    {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
       "title": "Codex CLI 0.177.0で/pluginsのクラウド検索や会話切替の改善など",
@@ -56,6 +92,15 @@
       "summary": "12月11日リリースの0.177.0で、Cloud上でインストール済みのChatGPTプラグインを/pluginsで検索しオートコンプリートで言及できるようになり、会話・サイドチャット・Command Centerタスクをライブ出力や編集状態を保ったまま切り替えられるようになった。Vimモードは3wのような数値指定や新しいキーバインドにも対応した。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "暗号解読に関わるとフラグされたメッセージで自動的にモデルを切り替え",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "v2.1.345(12/10)で、セーフガードが暗号解読(cryptanalysis)に関わると判定したメッセージについて、Fable 5.2はFable 5.1に、Opus 5.5はOpus 5に自動的に切り替えて処理するようになった。"
+    },
+    {
       "categoryId": "cat-ai-products",
       "kind": "news",
       "title": "Claude Duetがリサーチプレビュー終了、Pro/Max/Ultra/Teamで利用可能に",
@@ -63,6 +108,33 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-10T00:00:00Z",
       "summary": "常時稼働型のプロアクティブエージェント「Claude Duet」が12月10日にリサーチプレビューを終了し、Pro・Max・Ultra・Teamの各プランで利用できるようになった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Auto Modeがスキル・コマンド・エージェント自身のフックによる承認を無視するように",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "v2.1.345(12/10)で、Auto Modeはスキルやカスタムコマンド、エージェント自身が持つフックからの承認を無視するようになった。設定ファイルやプラグインのフックによる承認は引き続き有効で、無人実行時の安全性が高まる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "RogoがシリーズEで4億ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "12月10日、RogoがシリーズEラウンドで4億ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "Anthropic、8月のRisk Reportにおけるアラインメント・AI研究開発リスク評価を更新",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic公式ニュース",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "12月10日、Anthropicは8月に公開したRisk Reportのうち、アラインメントおよびAIによる研究開発(R&D)に関するリスク評価部分を更新したと発表した。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -83,6 +155,15 @@
       "summary": "v2.1.345(12/10)で、/workflowsの失敗・停止したワークフローをpキーで再開できるようになり(完了済みエージェントは再実行されない)、fast modeが利用クレジットを消費する旨の通知が追加された。Claude TagがSlackで正式提供(GA)になり、/release-notesコマンドは/changelogに改称された。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Planモードの提案基準が変更、Explore/Planエージェントの使用もClaudeが自己判断",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "v2.1.345(12/10)で、ClaudeがExploreエージェントとPlanエージェントを使うかどうかを自分で判断するようになり、Planモードへの切り替え提案も適切な進め方が不明瞭な時だけ行われるよう変更された。"
+    },
+    {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
       "title": "Grok Build Desktop 3.34でメッセージへの絵文字リアクションやワークツリー引き継ぎに対応",
@@ -90,6 +171,15 @@
       "source": "Grok Build公式changelog",
       "publishedAt": "2026-12-10T00:00:00Z",
       "summary": "12月10日リリースのDesktop 3.34で、メッセージへの絵文字リアクション、サイドバーレイアウトの複数端末間同期、画像への描き込み共有、新規ワークツリー作成時の未コミット変更の引き継ぎなどが追加された。チームグループ単位でMarketplaceプラグインへのアクセス権を付与する管理機能も加わった。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "ZaiNarがシリーズA2で1.9億ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "12月10日、ZaiNarがシリーズA2ラウンドで1.9億ドルを調達したと報じられた。"
     },
     {
       "categoryId": "cat-ai-industry",
@@ -164,6 +254,15 @@
       "summary": "v2.1.341で、WindowsではPreToolUseフックが、バックスラッシュを二重にして権限チェックを回避しようとするBashコマンドの大半を拒否するようになった。該当する既存フックがあれば削除が推奨される。"
     },
     {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "マツダとOpenAI、Astraを使った自動車設計で協業",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "12月9日、OpenAIはマツダと共同で、AIモデルAstraを自動車のデザイン・設計に活用する取り組みについて公開した。"
+    },
+    {
       "categoryId": "cat-claude-code",
       "kind": "tips",
       "title": "サンドボックス化コマンドが保存済みSSH/クラウドログインを既定で読まなくなった",
@@ -189,6 +288,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
       "summary": "11月9日以前に追加され「常に確認」設定のままになっているMicrosoft 365コネクタについて、12月9日からこれまで既定オフだった書き込みツールが段階的に有効化される。意図せず書き込み権限が増えることになるため、管理者は設定の確認が必要。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、ChatGPTにおける暴力関連の害を防ぐ取り組みを説明",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "12月9日、OpenAIはChatGPTにおける暴力に関連した害を未然に防ぐための介入の取り組みについて説明する記事を公開した。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -225,6 +333,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
       "summary": "Claude EnterpriseのSecurity Centerが正式リリースされた。Owner権限者が選んだメンバーに閲覧権限を付与でき、chat・Cowork・Claude Codeにまたがるセキュリティ設定をまとめて確認できる。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AmcaがシリーズCで6.6億ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "12月9日、AmcaがシリーズCラウンドで6.6億ドルを調達したと報じられた。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -290,6 +407,15 @@
       "summary": "12月8日リリースのv0.73.0で、セキュリティチェックが強化されたほか、Windows対応の改善やsession/close機能が追加された。直前のv0.72.1はv0.72.0系列への小さなパッチだった。"
     },
     {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "OpenAI、重大な脆弱性への協調対応をAIで拡大",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "12月8日、OpenAIは重大なセキュリティ脆弱性への協調的な対応をAIを活用して拡大する取り組みについて公開した。"
+    },
+    {
       "categoryId": "cat-claude-code",
       "kind": "tips",
       "title": "Skills/commands/agentsのfrontmatterが64KB超で読み込み不可に",
@@ -337,11 +463,29 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
+      "title": "ヘッジファンドのMillennium、OpenAIモデルへのアクセスを拡大",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "12月8日、OpenAIは投資会社Millennium Managementへの、OpenAIモデルおよび技術的専門知識の提供を拡大する契約を発表した。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
       "title": "データキュレーションのDatologyAIが評価額10億ドルで1億ドルのシリーズBを調達",
       "url": "https://aifunding.me/insights/december-2026",
       "source": "aifunding.me / siliconangle.com",
       "publishedAt": "2026-12-07T00:00:00Z",
       "summary": "企業が自社データで独自AIモデルを訓練するのを支援するデータキュレーション企業DatologyAIが、評価額10億ドル(ユニコーン入り)で1億ドルのシリーズBを調達したと12月7日に報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Cursorのクラウドエージェントがマルチプレイヤー対応に",
+      "url": "https://www.havoptic.com/releases/cursor/2026/12/index.md",
+      "source": "Havoptic (Cursor changelog)",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "Cursorの2026.12.07リリースで、Slack・Teams・Linear・GitHub・Jiraなどのチャンネルやスレッドで@Buildをメンションしてクラウドエージェントを起動・操作できるようになった。チーム共有のサービスアカウント上で各ユーザーの認証・使用量として動作し、作業の進捗を投稿したり必要に応じて確認を求めたりする。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -405,6 +549,15 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-07T00:00:00Z",
       "summary": "v2.1.339で、Anthropicに直接またはゲートウェイ経由で接続しサーバー側の新しい安全チェックを受けられないセッション向けに、Auto Modeの組み込み安全チェックが終了予定であることと、ツール入力を書き換えるフックへの影響を知らせる警告が追加された。Auto Modeを使っている場合は対応状況の確認が必要。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー「LLMにおけるプライバシー侵害」",
+      "url": "https://schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIプロバイダーが追跡可能な秘密情報を仕込んだプロンプトを扱う際にプライバシーを侵害する事例を報告する記事を取り上げている。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -675,6 +828,15 @@
       "source": "tech.eu",
       "publishedAt": "2026-12-01T00:00:00Z",
       "summary": "ロンドン拠点のAries Globalが、General CatalystのCustomer Value Fund主導で5億ドルを調達したと12月1日に報じられた。グループ企業の買収とAI導入、欧米での事業拡大に充てるという。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー「AI規制のための3点プラン」",
+      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーはNathan E. Sanders氏との共著エッセイで、ビッグテックの力を抑えること、公共AIを構築すること、AIの利用について有権者と労働者に主導権を持たせることの3点を柱とするAI規制プランを提案している。"
     },
     {
       "categoryId": "cat-claude-code",
