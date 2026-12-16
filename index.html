@@ -61,13 +61,22 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/16 08:05</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/17 08:05</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>286</span></button><button class="ktab" data-kind="tips">実用Tips <span>171</span></button><button class="ktab" data-kind="news">ニュース <span>96</span></button><button class="ktab" data-kind="concept">考え方 <span>19</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>304</span></button><button class="ktab" data-kind="tips">実用Tips <span>174</span></button><button class="ktab" data-kind="news">ニュース <span>108</span></button><button class="ktab" data-kind="concept">考え方 <span>22</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">180件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">184件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">プラグインのサインイン(beta)とClaude PlatformのOpenTelemetry正式提供など</a></h3>
+          <p>12月16日、対応プラグインをClaudeアカウントでサインアップ・サインインできる機能がベータ公開され、Claude PlatformのOpenTelemetry対応が一般提供(GA)となり既存の監視ツールでリクエストをトレースできるようになった。Claude API向けのRust SDKもパブリックベータで公開された。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -76,6 +85,33 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude CodeがMCPサーバーのイベントに反応可能に(beta)</a></h3>
           <p>Claude CodeがMCPサーバーからのイベントに反応できるbeta機能が追加された。Anthropicはこの機能についてユーザーからのフィードバックを求めている。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">UserPromptSubmitフックへのattachments入力と設定復元コマンドを追加</a></h3>
+          <p>v2.1.348で、UserPromptSubmitフックに添付ファイル情報を渡すattachments入力が追加され、~/.claude.jsonが破損した場合はCLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUPを設定すると`claude -p`からバックアップを復元できるようになった。管理対象フックが失敗した際、`claude -p`でもstderrに警告が表示される。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">v2.1.348:/code-reviewの軽微な指摘を既定非表示に、MEMORY.mdの扱いも変更</a></h3>
+          <p>v2.1.348(12/15)で、/code-reviewは--include-nitsや--include-pre-existingを指定しない限り軽微な指摘や既存の問題を既定で表示しなくなった。あわせてMEMORY.mdは厳格な指示としては扱われなくなり、Artifactツールのサイズ上限が23MiBに引き上げられるなど72件のバグ修正が行われた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude Codeで音声会話がベータ提供開始</a></h3>
+          <p>12月15日、Claude Codeのweb版・デスクトップ版でClaudeと音声で会話できる機能がベータ公開された。Pro・Max・Ultra・Teamプランで利用できる。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1691,8 +1727,35 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">23件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">26件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Havoptic (OpenAI Codex CLI changelog)</span>
+            <time>2026/12/17</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/releases/openai-codex/2026/12/index.md" target="_blank" rel="noopener noreferrer">Codex CLIにtui.maxConversationWidth設定とVimモードの数値指定が追加</a></h3>
+          <p>12月のCodex CLI更新で、会話表示の最大幅を調整できるtui.maxConversationWidth設定が追加され、Vimモードで3wのような数値付きキー操作にも対応した。古いcloudコマンド・applyコマンドは廃止されている。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Havoptic (GitHub Copilot CLI changelog)</span>
+            <time>2026/12/17</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/releases/github-copilot/2026/12/index.md" target="_blank" rel="noopener noreferrer">GitHub Copilot CLIでツール呼び出し表示がグループ化、Ctrl+Oで切替可能に</a></h3>
+          <p>12月のGitHub Copilot CLI更新で、ツール呼び出しの表示が既定で1行にグループ化されるようになり、Ctrl+Oで折りたたみ・グループ化・詳細表示を切り替えられるようになった。自由入力プロンプト向けの音声ディクテーション機能も追加されている。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Gemini CLI公式changelog</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://geminicli.com/docs/changelogs/" target="_blank" rel="noopener noreferrer">Gemini CLI v0.74.0でWeb検索のタイムアウトやサンドボックスのセキュリティを強化</a></h3>
+          <p>12月15日リリースのv0.74.0で、Web検索リクエストに時間制限が設けられ中断後の再試行も行われなくなった。コンテナサンドボックスはNode 22ベースの多段ビルドに移行して軽量化され、Google認証情報プロバイダーへのHTTPS必須化などワークスペース・MCP周りのセキュリティも強化された。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1903,8 +1966,44 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-products">
-      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">34件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">40件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Anthropic News</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic、Armと共同でモデル向けハードウェア標準を推進</a></h3>
+          <p>12月16日、AnthropicはArmと協力し、AIモデルが物理的なハードウェアと連携するための標準(Model Hardware Standard)を前進させる取り組みを発表した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">MCPトンネルがEnterpriseで一般提供、Microsoft 365向けセキュリティセンターも追加</a></h3>
+          <p>12月16日、プライベートネットワーク内のMCPサーバーにClaudeを接続できるMCPトンネル機能がClaude Enterpriseで一般提供となった。あわせて、Excel・Word・PowerPoint・OutlookにおけるClaudeのセキュリティ設定を管理者が確認できるMicrosoft 365向けセキュリティセンターも追加された。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude for PowerPointが複数スライド同時生成、Claude for Wordは変更履歴を一覧化</a></h3>
+          <p>12月16日、Claude for PowerPointが複数のスライドをまとめて生成できるようになりデッキ全体の完成が早くなった。Claude for Wordは相手先の変更履歴(マークアップ)を1か所にまとめて一覧表示し、それぞれ個別に承認・却下できるようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude PlatformのOpenTelemetryが一般提供、Rust向けAPI SDKもベータ公開</a></h3>
+          <p>12月16日、Claude Platformの既存の監視ツールでリクエストをトレースできるOpenTelemetry対応が一般提供となり、Rust言語向けのClaude API SDKがパブリックベータで公開された。対応プラグインをClaudeアカウントでサインインできる機能もベータ公開された。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -1922,6 +2021,24 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude profiles(プロフィール・ユーザー名)がMaxプランにも対応</a></h3>
           <p>これまでUltraプラン限定だったClaude profiles・ユーザー名機能(beta)が、Maxプランでも利用できるようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude DesktopでDesignとSlidesが一般提供に</a></h3>
+          <p>12月15日、Claude Desktop(およびサードパーティ連携)でデザインやスライドデッキを作成する機能が一般提供(GA)となった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Anthropic News</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic、ロシアの戦争関連の偽装求人活動でのClaude悪用を阻止したと発表</a></h3>
+          <p>12月15日、Anthropicはロシアのウクライナ侵攻に関連した欺瞞的な求人活動でClaudeが悪用されていたのを発見し、阻止したと発表した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2214,8 +2331,26 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">29件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">31件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://openai.com/news/" target="_blank" rel="noopener noreferrer">企業のAI活用が加速、導入企業間の格差も拡大(OpenAI)</a></h3>
+          <p>12月15日、OpenAIは企業のAI活用が全体として加速する一方、積極的に活用する企業とそうでない企業との差が広がっていると分析する記事を公開した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">農業AIのHalterが評価額非公表のシリーズFで2.55億ドルを調達</a></h3>
+          <p>12月15日、牧畜・農業向けAIのHalterが、Blackbird主導のシリーズFで2.55億ドルを調達したと報じられた。ICONIQ、DST Global、Skip Capital、Bond、Founders Fund、Icehouse Venturesも参加した。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -2480,8 +2615,17 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">20件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">23件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">OpenAI(Hemanth Asirvatham、Elliott Mokski)</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://openai.com/index/the-judgement-bubble/" target="_blank" rel="noopener noreferrer">OpenAIエッセイ「判断のバブル(The judgement bubble)」</a></h3>
+          <p>助言の伝達にはコストがかかるため、超知能AIが存在しても人間が自分で判断を下す領域(判断のバブル)は残り続けると論じるエッセイ。AIがこの領域を狭めるか広げるかは仕事の種類によって異なり、人間の専門性が実用上の価値を保つ限り人が単なる操り人形になることはないと主張している。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -2490,6 +2634,24 @@
           </div>
           <h3><a href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html" target="_blank" rel="noopener noreferrer">シュナイアー「AIが音声から入力内容を復元」</a></h3>
           <p>セキュリティ研究者ブルース・シュナイアーは、Redditユーザーが録音から入力内容を復元するよう「GPT Astra 6.3」に依頼した事例を紹介し、この種の攻撃自体は目新しくないが今や誰でも簡単に行えるようになった点が問題だと指摘している。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Bruce Schneier (schneier.com)</span>
+            <time>2026/12/14</time>
+          </div>
+          <h3><a href="https://schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html" target="_blank" rel="noopener noreferrer">シュナイアー「AIがJ.O. Mauborgneの1915年暗号を解読」</a></h3>
+          <p>セキュリティ研究者ブルース・シュナイアーは、AIモデルが暗号文のみから1915年のJ.O. Mauborgneの暗号の鍵と平文を復元したとされる事例を紹介している。歴史的暗号がAIによって次々と解読される流れの一つとして取り上げられている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">OpenAI公式ブログ</span>
+            <time>2026/12/14</time>
+          </div>
+          <h3><a href="https://openai.com/index/preserving-human-understanding/" target="_blank" rel="noopener noreferrer">OpenAI「超知能時代に人間の理解を保つには」</a></h3>
+          <p>OpenAIは、AIが高度化するほど人間が判断力や制御力を失う恐れがあるとして、理解と説明可能性を明示的な目標に据えるべきだと論じた。解釈可能性研究、安全性ケースによる人間の説明責任の維持、完全な再帰的自己改善を避け人間の監督下に置くことの3方針を示している。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T23:05:47.215Z",
+  "syncedAt": "2026-12-16T23:05:48.675Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -29,6 +29,87 @@
   ],
   "articles": [
     {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Codex CLIにtui.maxConversationWidth設定とVimモードの数値指定が追加",
+      "url": "https://www.havoptic.com/releases/openai-codex/2026/12/index.md",
+      "source": "Havoptic (OpenAI Codex CLI changelog)",
+      "publishedAt": "2026-12-16T22:03:49Z",
+      "summary": "12月のCodex CLI更新で、会話表示の最大幅を調整できるtui.maxConversationWidth設定が追加され、Vimモードで3wのような数値付きキー操作にも対応した。古いcloudコマンド・applyコマンドは廃止されている。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "GitHub Copilot CLIでツール呼び出し表示がグループ化、Ctrl+Oで切替可能に",
+      "url": "https://www.havoptic.com/releases/github-copilot/2026/12/index.md",
+      "source": "Havoptic (GitHub Copilot CLI changelog)",
+      "publishedAt": "2026-12-16T22:03:49Z",
+      "summary": "12月のGitHub Copilot CLI更新で、ツール呼び出しの表示が既定で1行にグループ化されるようになり、Ctrl+Oで折りたたみ・グループ化・詳細表示を切り替えられるようになった。自由入力プロンプト向けの音声ディクテーション機能も追加されている。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Anthropic、Armと共同でモデル向けハードウェア標準を推進",
+      "url": "https://www.anthropic.com/news",
+      "source": "Anthropic News",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "12月16日、AnthropicはArmと協力し、AIモデルが物理的なハードウェアと連携するための標準(Model Hardware Standard)を前進させる取り組みを発表した。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "MCPトンネルがEnterpriseで一般提供、Microsoft 365向けセキュリティセンターも追加",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "12月16日、プライベートネットワーク内のMCPサーバーにClaudeを接続できるMCPトンネル機能がClaude Enterpriseで一般提供となった。あわせて、Excel・Word・PowerPoint・OutlookにおけるClaudeのセキュリティ設定を管理者が確認できるMicrosoft 365向けセキュリティセンターも追加された。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "tips",
+      "title": "Claude for PowerPointが複数スライド同時生成、Claude for Wordは変更履歴を一覧化",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "12月16日、Claude for PowerPointが複数のスライドをまとめて生成できるようになりデッキ全体の完成が早くなった。Claude for Wordは相手先の変更履歴(マークアップ)を1か所にまとめて一覧表示し、それぞれ個別に承認・却下できるようになった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Claude PlatformのOpenTelemetryが一般提供、Rust向けAPI SDKもベータ公開",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "12月16日、Claude Platformの既存の監視ツールでリクエストをトレースできるOpenTelemetry対応が一般提供となり、Rust言語向けのClaude API SDKがパブリックベータで公開された。対応プラグインをClaudeアカウントでサインインできる機能もベータ公開された。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "プラグインのサインイン(beta)とClaude PlatformのOpenTelemetry正式提供など",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "12月16日、対応プラグインをClaudeアカウントでサインアップ・サインインできる機能がベータ公開され、Claude PlatformのOpenTelemetry対応が一般提供(GA)となり既存の監視ツールでリクエストをトレースできるようになった。Claude API向けのRust SDKもパブリックベータで公開された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Gemini CLI v0.74.0でWeb検索のタイムアウトやサンドボックスのセキュリティを強化",
+      "url": "https://geminicli.com/docs/changelogs/",
+      "source": "Gemini CLI公式changelog",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "12月15日リリースのv0.74.0で、Web検索リクエストに時間制限が設けられ中断後の再試行も行われなくなった。コンテナサンドボックスはNode 22ベースの多段ビルドに移行して軽量化され、Google認証情報プロバイダーへのHTTPS必須化などワークスペース・MCP周りのセキュリティも強化された。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAIエッセイ「判断のバブル(The judgement bubble)」",
+      "url": "https://openai.com/index/the-judgement-bubble/",
+      "source": "OpenAI(Hemanth Asirvatham、Elliott Mokski)",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "助言の伝達にはコストがかかるため、超知能AIが存在しても人間が自分で判断を下す領域(判断のバブル)は残り続けると論じるエッセイ。AIがこの領域を狭めるか広げるかは仕事の種類によって異なり、人間の専門性が実用上の価値を保つ限り人が単なる操り人形になることはないと主張している。"
+    },
+    {
       "categoryId": "cat-ai-concept",
       "kind": "news",
       "title": "シュナイアー「AIが音声から入力内容を復元」",
@@ -36,6 +117,24 @@
       "source": "Bruce Schneier (schneier.com)",
       "publishedAt": "2026-12-15T00:00:00Z",
       "summary": "セキュリティ研究者ブルース・シュナイアーは、Redditユーザーが録音から入力内容を復元するよう「GPT Astra 6.3」に依頼した事例を紹介し、この種の攻撃自体は目新しくないが今や誰でも簡単に行えるようになった点が問題だと指摘している。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "企業のAI活用が加速、導入企業間の格差も拡大(OpenAI)",
+      "url": "https://openai.com/news/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "12月15日、OpenAIは企業のAI活用が全体として加速する一方、積極的に活用する企業とそうでない企業との差が広がっていると分析する記事を公開した。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "農業AIのHalterが評価額非公表のシリーズFで2.55億ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "12月15日、牧畜・農業向けAIのHalterが、Blackbird主導のシリーズFで2.55億ドルを調達したと報じられた。ICONIQ、DST Global、Skip Capital、Bond、Founders Fund、Icehouse Venturesも参加した。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -54,6 +153,24 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-15T00:00:00Z",
       "summary": "これまでUltraプラン限定だったClaude profiles・ユーザー名機能(beta)が、Maxプランでも利用できるようになった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Claude DesktopでDesignとSlidesが一般提供に",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "12月15日、Claude Desktop(およびサードパーティ連携)でデザインやスライドデッキを作成する機能が一般提供(GA)となった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Anthropic、ロシアの戦争関連の偽装求人活動でのClaude悪用を阻止したと発表",
+      "url": "https://www.anthropic.com/news",
+      "source": "Anthropic News",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "12月15日、Anthropicはロシアのウクライナ侵攻に関連した欺瞞的な求人活動でClaudeが悪用されていたのを発見し、阻止したと発表した。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -85,11 +202,56 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "UserPromptSubmitフックへのattachments入力と設定復元コマンドを追加",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "v2.1.348で、UserPromptSubmitフックに添付ファイル情報を渡すattachments入力が追加され、~/.claude.jsonが破損した場合はCLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUPを設定すると`claude -p`からバックアップを復元できるようになった。管理対象フックが失敗した際、`claude -p`でもstderrに警告が表示される。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "v2.1.348:/code-reviewの軽微な指摘を既定非表示に、MEMORY.mdの扱いも変更",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "v2.1.348(12/15)で、/code-reviewは--include-nitsや--include-pre-existingを指定しない限り軽微な指摘や既存の問題を既定で表示しなくなった。あわせてMEMORY.mdは厳格な指示としては扱われなくなり、Artifactツールのサイズ上限が23MiBに引き上げられるなど72件のバグ修正が行われた。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "Claude Codeで音声会話がベータ提供開始",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "12月15日、Claude Codeのweb版・デスクトップ版でClaudeと音声で会話できる機能がベータ公開された。Pro・Max・Ultra・Teamプランで利用できる。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "公式サポート記事:Chrome拡張での自己検証と/simplifyによる並列レビュー",
       "url": "https://support.claude.com/en/articles/14554000-advanced-claude-code-usage-tips",
       "source": "Claude公式サポート",
       "publishedAt": "2026-12-14T22:16:25Z",
       "summary": "公式サポートの上級Tips記事では、フロントエンド作業でClaude Code Chrome拡張を導入しブラウザで結果を確認させる自己検証と、プロンプト末尾に/simplifyを付けて複数エージェントに変更差分を並行レビューさせる手法が『最も重要なコツ』として紹介されている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー「AIがJ.O. Mauborgneの1915年暗号を解読」",
+      "url": "https://schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIモデルが暗号文のみから1915年のJ.O. Mauborgneの暗号の鍵と平文を復元したとされる事例を紹介している。歴史的暗号がAIによって次々と解読される流れの一つとして取り上げられている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI「超知能時代に人間の理解を保つには」",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "summary": "OpenAIは、AIが高度化するほど人間が判断力や制御力を失う恐れがあるとして、理解と説明可能性を明示的な目標に据えるべきだと論じた。解釈可能性研究、安全性ケースによる人間の説明責任の維持、完全な再帰的自己改善を避け人間の監督下に置くことの3方針を示している。"
     },
     {
       "categoryId": "cat-ai-products",
