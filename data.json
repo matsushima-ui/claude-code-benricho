@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T23:14:59.742Z",
+  "syncedAt": "2026-12-19T23:06:03.018Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -56,6 +56,15 @@
       "summary": "12月18日、セルフホストランナー上のClaude Codeセッションが、社内APIやツールの認証情報を直接渡されることなく利用できるSelf-hosted Agent Proxy(beta)が追加された。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "Claude Code v2.1.353: MCPサーバー由来のSkillsが正式提供、auto modeのブロックルールを提示",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "v2.1.353で、MCPサーバーから提供されるSkillsが一般提供(GA)になり、auto modeが設定のブロックルール(permissions.deny、autoMode.soft_deny、autoMode.hard_deny)をClaudeに提示するようになった。GhosttyやkittyなどKitty Graphics Protocol対応ターミナルのフルスクリーン表示では画像サムネイルが表示される。"
+    },
+    {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
       "title": "GitHub Copilot CLI v1.0.126でGPT-6.3 Astraがモデル選択に追加",
@@ -83,6 +92,15 @@
       "summary": "12月17日リリースのCodex CLI 0.179.0で、キーボードショートカットで両側のサイドバーをまとめて非表示にできるようになり、会話のテキストをコピーする際にVimスタイルのモーション操作が使えるようになった。"
     },
     {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "GitHub Copilot、Xcode 27.3で一般提供に/Cursorのクラウドエージェントがライブアプリを公開リンクで共有可能に",
+      "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins",
+      "source": "opentools.ai",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "GitHub CopilotがXcode 27.3で全プランに一般提供された。CursorのクラウドエージェントがビルドしたライブアプリをCursor Cloud上で公開リンクとして共有できるようになった。GitHub CLI 2.108ではブラウザサインイン時に短命OAuthトークンがデフォルトになった。"
+    },
+    {
       "categoryId": "cat-ai-concept",
       "kind": "concept",
       "title": "シュナイアー「楕円曲線暗号への新たな解読結果」、AIモデルが研究に関与",
@@ -90,6 +108,24 @@
       "source": "Bruce Schneier (schneier.com)",
       "publishedAt": "2026-12-17T00:00:00Z",
       "summary": "ブルース・シュナイアーは、楕円曲線暗号(ECC)に対する新しい解読結果(Kaiya Zhang氏による成果とEike Kiltz氏によるその翌日の改良)を紹介した。研究者はAIモデルGPT-6.3 Astraを研究に利用したとされ、現時点では定数項が大きく実用的な攻撃には遠いが、成立すれば大きな意味を持つとの評価を伝えている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "Zviによる週刊AI論考『AI #199: Lighting a Fire』",
+      "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire",
+      "source": "LessWrong (Zvi Mowshowitz)",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "ブロガーのZvi Mowshowitz氏による週刊AI論考で、OpenAIの新モデルAstra 6.3や音声操作機能Skydive、AIによる暗号解読研究の加速とそれを受けた米議会の動き、Frontier Model Visibility Actなど米連邦・カリフォルニア州の規制動向を取り上げている。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AIロボティクスのVerticalが評価額非公表のシードで1500万ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "AIロボティクス企業VerticalがFounders Fundなどが参加するシードラウンドで1500万ドルを調達した。同日にはArtly(880万ドル)、Solid(600万ドル)、Minoic Intelligence(590万ドル)などロボティクス系の小型調達も相次いだ。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -144,6 +180,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-17T00:00:00Z",
       "summary": "12月17日、Claude上に構築する企業が、要件を満たす顧客に対してEnterprise Frontier Safeguardsを使ったゼロデータ保持を提供できるようになった(beta)。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "「Sign in with Claude」が22種類のプラグインに対応、Gemini Live Interactions APIがWebRTC/WebSocketに対応",
+      "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins",
+      "source": "opentools.ai",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "Claudeアカウントでのサインインが22個のプラグインに対応し、開発者はConsoleでサインインアプリを作り最大10人でテストできるようになった。Gemini Live Interactions APIがWebRTCとWebSocketによるリアルタイム接続に対応した。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -247,6 +292,24 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
+      "title": "EU、AI法の非同意ヌード化ツール禁止が施行/主要AI企業がフロンティアガバナンス指針に合意",
+      "url": "https://cdt.org/insights/cdt-europes-ai-bulletin-december-2026/",
+      "source": "cdt.org",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "EU AI法による非同意の性的画像・CSAM生成ツールの禁止が12月2日に施行され、欧州委員会はガイドライン案への意見募集を開始した。主要AI企業は英国王との会合を経てフロンティアAIガバナンスの指針「Dumfries House Principles」に合意した。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "Google、FTCとの和解でAI機能なし検索の選択肢を学校・保護者向けに提供へ",
+      "url": "https://labmemo.com/ai-news-roundup-2026-12-17/",
+      "source": "labmemo.com",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "FTCとの和解に基づき、Googleは学校の管理者や保護者がAI Overviews・AI Mode・Google Lensを含まない検索を選べるようにする。和解金は10億ドルと報じられている。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
       "title": "経費管理のRampが30億ドルを調達",
       "url": "https://aifunding.me/insights/december-2026",
       "source": "aifunding.me",
@@ -270,6 +333,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-16T00:00:00Z",
       "summary": "12月16日、Gmail・Googleカレンダー・Googleドライブについて複数アカウントを接続できるようになり、1つのチャットから横断して検索したり予定を作成したりできるようになった(beta)。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Gemini for Home、簡潔な応答スタイルと視覚的な回答強化を追加",
+      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+      "source": "9to5google.com",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Google HomeのGemini for Homeに、要点のみ答える「簡潔な応答スタイル」が追加された。スマートディスプレイでは全画面写真や株価・市場指数・スポーツ結果の表示も数週間以内に強化される予定。年末にはSantaの音声も利用可能になる。"
     },
     {
       "categoryId": "cat-ai-products",
