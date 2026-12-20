@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T23:06:03.018Z",
+  "syncedAt": "2026-12-20T23:06:19.714Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -31,6 +31,51 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
+      "title": "医療AIのElucidがシリーズDで8000万ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "summary": "12月20日、医療AI企業ElucidがGE HealthCareやIAG Capital Partnersなどが参加するシリーズDラウンドで8000万ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "フルスクリーンのキーボードテキスト選択、VS Codeの過去メッセージ復元、ゲートウェイ経由の会社サインインを追加",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "summary": "12月14〜18日の週次まとめとして、Claude Codeのフルスクリーンモードでキーボードによるテキスト選択とリンクオープンに対応し、VS Codeでは古いメッセージを呼び戻せるようになった。管理者はLLMゲートウェイ経由での会社サインインも設定できるようになった。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Kiro CLI 3.13.0でApprove for Meの回数上限設定とSSH時の表示軽量化",
+      "url": "https://kiro.dev/changelog/",
+      "source": "Kiro公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日リリースのCLI 3.13.0で、「Approve for me」が確認を挟むまでに許可するブロック済みステップの回数を選べるようになった。SSHやtmux経由でのフルスクリーン端末UIの出力が軽量化され、Microsoft Entra ID向けのMCPサインイン設定やmacOS/Windowsサンドボックスの強化も加わった。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、エージェント主導の研究における人間の監督を測定する調査を公開",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "OpenAIは、AIエージェントが研究設計の判断を担う場面が増える中、人間の監督は前提にするのではなく測定すべきだと論じた。調査では研究者がCodexエージェントの行動を正しく把握できた割合は45〜51%程度にとどまり、エージェントは重要な判断の約半分しか開示していなかったという。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー「AIがシュレッダー文書を復元」",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、クロスカット裁断された文書をAIモデルが事前情報なしで約20分で4件復元した事例を紹介した。箱とストロボカメラで裁断片を撮影する手法と組み合わせれば大量の写真からの復元も可能だとし、シュレッダーだけに頼る安全性は以前より低下していると指摘している。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
       "title": "CruxがシリーズCで1億ドルを調達",
       "url": "https://aifunding.me/insights/december-2026",
       "source": "aifunding.me",
@@ -40,11 +85,92 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
+      "title": "クラウドブラウザでのログイン保存や二段階認証コード入力など安全機能を追加",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日、Claudeのクラウドブラウザがログイン情報を一度保存すれば以後のアクセスで自動サインインできるようになり(beta)、ブラウザ操作中にPINやAPIキーをチャットではなく専用の安全な入力欄に入力できるようになった。Teamプランでは二段階認証コードを承認の上で見つけて入力する機能も追加された。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "OpenAI、キャンペーン制作を支援する「ChatGPT for Marketing」プラグインを発表",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "OpenAIは、チームのリソースを超えてキャンペーンを計画・制作できるよう支援する「ChatGPT for Marketing」プラグインを発表した。Canva・HubSpot・Notionなどと連携し、ブランドガイドラインや過去のキャンペーンを踏まえて一貫性を保つ。提供状況はプラン・地域・ワークスペース設定により異なる。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "コネクタ経由のファイル転送が一般提供に",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日、Claudeが対応する連携アプリへファイルを送信したり、それらのアプリからファイルを保存したりできる機能が一般提供(GA)となった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Anthropic、次期OpusからLLM事前学習研究へのClaude利用を制限",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic公式ニュース",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日、Anthropicは次期Opusモデルから、データ・トークナイザ・アーキテクチャ・オプティマイザ・スケーリングなどLLM事前学習に関する研究へのClaudeの利用をブロックし、新モデルがLLMの研究開発能力を伸ばす速度を遅らせる学習上の変更を行うと発表した。危険なモデルの拡散や人間の制御を超える速度での能力向上、中国の追い上げに繋がりうる『計算効率の乗数』を防ぐ狙いとしている。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "OpenAI、フルデュプレックス動画対応の音声モデル「GPT-Live-1.2」を発表",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日、OpenAIは新しい音声モデル「GPT-Live-1.2」を発表した。カメラやスクリーン共有を見ながら同時に聞いて話せるネイティブなフルデュプレックス動画対応が主な新機能で、推論精度や発話の自然さも向上し、新しい音声やAPI対応も追加された。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "MCPツールが返す画像をClaudeが直接認識可能に(beta、Messages API)",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日、リモートMCPサーバー上のツールが画像を返した場合、Claudeがテキストの説明ではなく画像そのものを受け取れるようになった(Messages API、beta)。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
       "title": "プロジェクトタグが一般提供開始、対象Enterpriseが使用量をタグ別に確認可能に",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-18T00:00:00Z",
       "summary": "12月18日、対象のEnterprise組織がプロジェクト・チャット・セッションにタグを付け、ほとんどの利用料をタグ別に確認できる機能が一般提供(GA)となった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "オートモードの仕様変更が2027年2月16日に予定、要事前確認",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "12月18日の告知で、2027年2月16日付でオートモードに非推奨化を伴う変更が予定されていることが明らかになった。Claude製品やLLMゲートウェイ経由で利用している場合は、期日までにアップデート・設定確認をしておく必要がある。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "ctrl+x dで拒否して次へ進行、MCPフックは接続喪失時にブロックに",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "v2.1.353で、ブロックされたサイトやコマンドを拒否して次のプロンプトへ進むctrl+x dが追加された。またmcp_toolフックはサーバーとの接続やセッションが失われた場合に対象のアクションをブロックするようになり、従来通り素通りさせたい場合はonFailure:continueを指定する必要がある。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "modの$.mcp.callにasApp:trueオプションが追加、app限定ツールを呼び出し可能に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "v2.1.353で、mod機能の$.mcp.callに{asApp:true}オプションが追加され、_meta.ui.visibility:[\"app\"]でモデルから隠されているapp限定のMCPツールを呼び出せるようになった。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -99,6 +225,15 @@
       "source": "opentools.ai",
       "publishedAt": "2026-12-17T00:00:00Z",
       "summary": "GitHub CopilotがXcode 27.3で全プランに一般提供された。CursorのクラウドエージェントがビルドしたライブアプリをCursor Cloud上で公開リンクとして共有できるようになった。GitHub CLI 2.108ではブラウザサインイン時に短命OAuthトークンがデフォルトになった。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Kiro IDE 1.7.54でTab Autocompleteが廃止",
+      "url": "https://kiro.dev/changelog/",
+      "source": "Kiro公式changelog",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "12月17日リリースのIDE 1.7.54で、入力中にインライン候補を出すTab Autocomplete機能が廃止された。あわせてRHEL 8・Debian 10でのRemote SSHや、Go/Rustのコードインデックス付けに関する不具合も修正された。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -247,6 +382,15 @@
     {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
+      "title": "GitHub Copilot CLI v1.0.128でAgent Plugins 1.1や音声添付に対応",
+      "url": "https://www.havoptic.com/r/github-copilot-v1.0.128",
+      "source": "Havoptic (GitHub Copilot CLI changelog)",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "12月16日リリースのv1.0.128で、ポータブルなhooksやskillsを含むAgent Plugins 1.1とMCPプロファイル・拡張機能への対応が追加された。GPT-6.3 Astra利用時にWAV/MP3/M4A/WebM/Oggの音声ファイルをプロンプトに添付できるようになり、モデルが廃止・無効化された際は利用可能なモデルへ自動切替するようになった。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
       "title": "Grok BuildがAndroid版をベータ公開",
       "url": "https://grok.com/product/build/changelog",
       "source": "Grok Build公式changelog",
@@ -270,6 +414,15 @@
       "source": "Bruce Schneier (schneier.com)",
       "publishedAt": "2026-12-16T00:00:00Z",
       "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが米国の税法や202か国の税法の抜け穴をLEANによる形式的証明で見つけ出している事例を紹介した。見つかった「候補」は弁護士や会計士が検証する前提だとし、インド憲法をLEANで形式化する別の取り組みにも触れている。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "Anthropic、Nvidia製チップ購入資金として170億ドルの負債調達を検討と報道",
+      "url": "https://www.citybiz.co/article/948207/anthropic-weighs-17b-loan-to-buy-nvidia-chips/",
+      "source": "citybiz(Bloomberg報道)",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Bloombergの報道によると、AnthropicはNvidia製AIチップの購入資金として170億ドル規模の負債による資金調達を検討しており、ゴールドマン・サックス、アポロ、ブラックストーンなどが融資の組成について協議しているという。"
     },
     {
       "categoryId": "cat-ai-industry",
@@ -306,6 +459,15 @@
       "source": "labmemo.com",
       "publishedAt": "2026-12-16T00:00:00Z",
       "summary": "FTCとの和解に基づき、Googleは学校の管理者や保護者がAI Overviews・AI Mode・Google Lensを含まない検索を選べるようにする。和解金は10億ドルと報じられている。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "OpenAIの200億ドル調達ラウンドが難航、IPOは2027年に後ずれとの報道",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Fortuneなどの報道によると、OpenAIが目指していた200億ドル規模の資金調達ラウンドで投資家の懐疑が強まり、現時点で集まった資金は目標を下回っているとされる。IPOの時期も2027年に後ずれする可能性が報じられている。"
     },
     {
       "categoryId": "cat-ai-industry",
@@ -441,6 +603,15 @@
       "source": "Gemini CLI公式changelog",
       "publishedAt": "2026-12-15T00:00:00Z",
       "summary": "12月15日リリースのv0.74.0で、Web検索リクエストに時間制限が設けられ中断後の再試行も行われなくなった。コンテナサンドボックスはNode 22ベースの多段ビルドに移行して軽量化され、Google認証情報プロバイダーへのHTTPS必須化などワークスペース・MCP周りのセキュリティも強化された。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、AIがエクスプロイトを実行時に適応させる『動的ウィアードマシンプログラミング』を報告",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "OpenAIは、AIモデルが固定的な手順ではなく対象の実行時状態に適応させてエクスプロイトを作る『動的ウィアードマシンプログラミング』を報告した。NGINXのHTTP/2ヒープ脆弱性に対するテストでは、従来型のエクスプロイトが失敗した試行すべてでAI主導の手法がコード実行に成功したといい、防御側はAI支援のテストで脆弱性の深刻度を再評価すべきだと論じている。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -1633,15 +1804,6 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "ChatGPTのプロアクティブアシスタント「dots」が全世界のPlusに展開",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "ChatGPTの常駐型プロアクティブアシスタント「dots」が、請求書の追跡や約束事のフォローアップ、連携アプリ・サイトを横断したメッセージ下書き作成などを行う機能として、Plusプラン全世界・Pro/Businessプランへ展開され、Enterpriseでは既定で有効になる。承認制のチェックアウトやSlack/iMessage経由でのアクセス、アクティビティ表示なども追加された。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
       "title": "OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
       "source": "OpenAI公式ブログ",
@@ -1674,42 +1836,6 @@
       "source": "tech.eu",
       "publishedAt": "2026-12-01T00:00:00Z",
       "summary": "ロンドン拠点のAries Globalが、General CatalystのCustomer Value Fund主導で5億ドルを調達したと12月1日に報じられた。グループ企業の買収とAI導入、欧米での事業拡大に充てるという。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "ClaudeがApple Watchに対応、全プランで利用可能に",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "12/1付で、ClaudeアプリがApple Watchに対応し、全プランで利用できるようになった。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Claude DesignがClaude本体に統合、単体サイトは12/14終了",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "12/1付で、スタンドアロンだったClaude DesignがClaude本体の機能として統合された。単体サイト(claude.ai/design)は12月14日に終了する。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Claude Managed Agents for Amazon Bedrockがベータ公開",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "12/1付で、Amazon Bedrock上でClaudeのManaged Agents(マネージド型エージェント)がベータ公開された。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "OpenAIとAWSがサイバーセキュリティで提携拡大、Bedrockにモデル提供",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "OpenAIとAWSが提携を拡大し、Amazon Bedrock上でOpenAIのサイバーセキュリティ向けモデルを提供するほか、対象顧客向けに最大2,500万ドル相当のAWSクレジットを用意し、共同のフォワードデプロイ型エンジニアリングプログラムも実施する。"
     },
     {
       "categoryId": "cat-claude-code",
