@@ -61,13 +61,22 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/21 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/22 08:05</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>360</span></button><button class="ktab" data-kind="tips">実用Tips <span>186</span></button><button class="ktab" data-kind="news">ニュース <span>145</span></button><button class="ktab" data-kind="concept">考え方 <span>29</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>370</span></button><button class="ktab" data-kind="tips">実用Tips <span>187</span></button><button class="ktab" data-kind="news">ニュース <span>153</span></button><button class="ktab" data-kind="concept">考え方 <span>30</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">197件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">198件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Opus 5.6/Sonnet 5.6への切替前に確認すべき破壊的変更</a></h3>
+          <p>12月21日に一般提供が始まったClaude Opus 5.6とSonnet 5.6では、構造化出力のスキーマ一致がもはや保証されず、Sonnet 5.6は事前の思考(thinking)が常時オンになり、thinkingサマリーはストリーミングされず一括到着に変わった。Opus 5.6はデータ保持が既定で必須になるため、ゼロデータ保持を使っている場合は対象可否の確認が必要。</p>
+        </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
@@ -1844,8 +1853,17 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">37件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">41件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">ai-tldr.dev</span>
+            <time>2026/12/18</time>
+          </div>
+          <h3><a href="https://ai-tldr.dev/releases/github-copilot-gemini-helium/" target="_blank" rel="noopener noreferrer">GitHub Copilot CLIでGemini Heliumが一般提供に、Kimi K3/MAI-Code-1.1-Flashは廃止</a></h3>
+          <p>12月18日、GitHub Copilot CLIのモデル一覧でGoogleのGemini Heliumが一般提供となり、エージェントのコーディングコストを約3割抑えられるという。同日、Kimi K3とMAI-Code-1.1-Flashはモデル一覧から廃止された。</p>
+        </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
@@ -1894,11 +1912,29 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
+            <span class="src">Kiro公式changelog(beevr.ai経由)</span>
+            <time>2026/12/17</time>
+          </div>
+          <h3><a href="https://kiro.dev/changelog/" target="_blank" rel="noopener noreferrer">Kiro Crew 0.16.0で複数の破壊的変更、ブラウザはプライベートネットワークが既定に</a></h3>
+          <p>12月17日リリースのKiro Crew 0.16.0で複数の破壊的変更が加えられ、ブラウザ機能の既定の動作がプライベートネットワークに変更された。既存の自動化やワークフローへの影響を確認して設定を見直す必要がある。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
             <span class="src">Kiro公式changelog</span>
             <time>2026/12/17</time>
           </div>
           <h3><a href="https://kiro.dev/changelog/" target="_blank" rel="noopener noreferrer">Kiro IDE 1.7.54でTab Autocompleteが廃止</a></h3>
           <p>12月17日リリースのIDE 1.7.54で、入力中にインライン候補を出すTab Autocomplete機能が廃止された。あわせてRHEL 8・Debian 10でのRemote SSHや、Go/Rustのコードインデックス付けに関する不具合も修正された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">beevr.ai(Google Antigravity公式changelog経由)</span>
+            <time>2026/12/17</time>
+          </div>
+          <h3><a href="https://beevr.ai/blog/ai-coding-agent-news-december-2026" target="_blank" rel="noopener noreferrer">Google Antigravityアプリがブラウザの安全性・権限まわりを強化</a></h3>
+          <p>Google Antigravityアプリは12月15日版(2.41.1)でエンタープライズ向けブラウザのURL許可リストを強制するようになり、12月17日版(2.42.0)ではブラウザの安全性・権限まわりがさらに強化された。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1926,6 +1962,15 @@
           </div>
           <h3><a href="https://www.havoptic.com/r/github-copilot-v1.0.128" target="_blank" rel="noopener noreferrer">GitHub Copilot CLI v1.0.128でAgent Plugins 1.1や音声添付に対応</a></h3>
           <p>12月16日リリースのv1.0.128で、ポータブルなhooksやskillsを含むAgent Plugins 1.1とMCPプロファイル・拡張機能への対応が追加された。GPT-6.3 Astra利用時にWAV/MP3/M4A/WebM/Oggの音声ファイルをプロンプトに添付できるようになり、モデルが廃止・無効化された際は利用可能なモデルへ自動切替するようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Devin公式changelog(beevr.ai経由)</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://docs.devin.ai/cli/changelog/stable" target="_blank" rel="noopener noreferrer">Devinのセキュリティスキャンから対話型レビューモードが廃止(破壊的変更)</a></h3>
+          <p>12月16日、Devinのセキュリティスキャン機能から対話型レビューモードが廃止された。v3 APIを使っている利用者には破壊的変更となるため、スキャンの統合方法の見直しが必要になる。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2184,6 +2229,33 @@
     <section class="cat-section" data-cat="cat-ai-products">
       <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">53件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">「Claude 3D Builds」(beta)が登場、説明文から3Dモデルを設計</a></h3>
+          <p>12月21日、物体の説明を入力するとClaudeが3Dモデルを設計し、調整・テスト・組み立てまで行える新機能「Claude 3D Builds」がベータ公開された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Admin APIがClaude Academyの受講状況を取得可能に(GA)</a></h3>
+          <p>12月21日、対象のEnterprise組織がAdmin API経由でメンバーのClaude Academy受講登録・ステータス・修了日を取得できるようになった(一般提供)。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Claude公式changelog / Anthropic公式ニュース</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude Opus 5.6とSonnet 5.6が一般提供開始</a></h3>
+          <p>12月21日、Anthropicは新モデルClaude Opus 5.6とSonnet 5.6を発表した。Opus 5.6は複雑なコーディングや知識労働、インタラクティブなArtifact向け、Sonnet 5.6は日常的なレポート作成・レビュー・バグ修正向けと位置づけられている。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -2633,39 +2705,30 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude Tagが読み取り専用のGitHubアクセスに対応</a></h3>
           <p>12月7日、Team/Enterprise管理者は、SlackでClaudeにGitHubリポジトリについて質問させつつ、変更はさせない読み取り専用アクセスを設定できるようになった。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式サポート / Claude公式changelog</span>
-            <time>2026/12/4</time>
-          </div>
-          <h3><a href="https://support.claude.com/en/articles/16059458-inference-hooks-overview" target="_blank" rel="noopener noreferrer">Inference hooksがclaude.aiへのファイルアップロードを事前チェック可能に(beta)</a></h3>
-          <p>12月4日、組織のエンドポイントが対象ファイルのアップロードをClaudeが保存する前に拒否できるよう、Inference hooksのチェック対象がアップロードファイルにも拡張された(beta)。Claude Enterprise向けのインラインDLP(データ漏洩防止)機能の一部。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude Platform Docs / Claude公式changelog</span>
-            <time>2026/12/3</time>
-          </div>
-          <h3><a href="https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform" target="_blank" rel="noopener noreferrer">Anthropic TerraformプロバイダーでClaude Platformをコード管理可能に(beta)</a></h3>
-          <p>12月3日、Claude PlatformのリソースをTerraformでコードとして管理できる公式プロバイダーがベータ公開された。インフラのコード管理(IaC)の流れでAPIキーやワークスペースなどの設定をバージョン管理・自動化しやすくなる。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">OpenAI公式ブログ</span>
-            <time>2026/12/2</time>
-          </div>
-          <h3><a href="https://openai.com/index/expanding-our-salesforce-partnership/" target="_blank" rel="noopener noreferrer">OpenAIとSalesforceが提携拡大、ChatGPTに営業・マーケ機能を統合</a></h3>
-          <p>OpenAIとSalesforceが提携を拡大し、営業・マーケティング・収益管理のワークフローをChatGPTに統合する強化版Salesforceプラグイン(ベータ)や音声機能、プロアクティブエージェント「dots」を導入する。Salesforceは自社の全従業員にChatGPT EnterpriseとCodexを提供し、OpenAIのセキュリティパートナープログラム「Daybreak」にも参加する。</p>
         </article></div>
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">43件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">45件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Future of Life Institute</span>
+            <time>2026/12/22</time>
+          </div>
+          <h3><a href="https://futureoflife.org/ai-safety-index-winter-2026/" target="_blank" rel="noopener noreferrer">AI Safety Index冬季版、Anthropicは最高評価でもCへ低下、OpenAIはD+に急落</a></h3>
+          <p>Future of Life Instituteの最新AI Safety Index(冬季版、証拠は11月3日時点)で、Anthropicは前回のC+からCへ低下しつつも総合評価は引き続き最高、OpenAIはCからD+へ急落し評価で3位に後退した。両社とも実存的安全性の項目ではD-評価にとどまる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">The Standard(Reuters)</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://www.thestandard.com.hk/finance/article/351255/Anthropic-to-join-tech-heavyweights-in-Nasdaq-100-on-December-21" target="_blank" rel="noopener noreferrer">Anthropic、Nasdaq100指数に採用</a></h3>
+          <p>Nasdaqは、Anthropicが12月21日の取引開始前からNasdaq100指数に採用されると発表した。同時にGeneral Motors、Hilton Worldwide、Kimberly-Clark、Medlineも採用され、CoreWeaveなど5社が除外される。上場企業として初の純粋なAI企業の指数入りで、インデックス連動買いによる株価押し上げが見込まれている。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -3056,8 +3119,35 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">30件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">33件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Anthropic公式ニュース</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic、Claudeのアラインメントに関する技術報告書2本を公開</a></h3>
+          <p>12月21日、Anthropicはアラインメントの学習手法とアラインメント評価それぞれについて、Claudeへの現在のアプローチをまとめた技術報告書2本を公開した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Anthropic公式ニュース</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic、Claudeの『憲法』を改定</a></h3>
+          <p>12月21日、AnthropicはClaudeの訓練にあたって目指す性格・行動を記した文書「Claudeの憲法(constitution)」を更新したと発表した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Bruce Schneier (schneier.com)</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" target="_blank" rel="noopener noreferrer">シュナイアー「MetaがAIチャットボットMuseの会話を広告目的に利用」</a></h3>
+          <p>セキュリティ研究者ブルース・シュナイアーは、MetaのAIチャットボット「Muse」での会話から趣味関心を抽出しInstagramやFacebookの広告ターゲティングに使う「Interests」連携機能を紹介した。既存ユーザーには既定オフ、新規ユーザーには既定オンで提供される。</p>
+        </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
