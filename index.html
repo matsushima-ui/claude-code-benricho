@@ -61,13 +61,22 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2026/12/22 08:05</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2026/12/23 08:05</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>370</span></button><button class="ktab" data-kind="tips">実用Tips <span>187</span></button><button class="ktab" data-kind="news">ニュース <span>153</span></button><button class="ktab" data-kind="concept">考え方 <span>30</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>377</span></button><button class="ktab" data-kind="tips">実用Tips <span>188</span></button><button class="ktab" data-kind="news">ニュース <span>157</span></button><button class="ktab" data-kind="concept">考え方 <span>32</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">198件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">200件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">labmemo.com</span>
+            <time>2026/12/22</time>
+          </div>
+          <h3><a href="https://labmemo.com/claude-code-updates-2026-12/" target="_blank" rel="noopener noreferrer">v2.1.354でANTHROPIC_DEFAULT_OPUS_MODELやsandbox.filesystem.askを追加</a></h3>
+          <p>v2.1.354で、環境変数ANTHROPIC_DEFAULT_OPUS_MODELによりデフォルトのOpusを5.5に固定できるようになり、sandbox.filesystem.ask設定も追加された。CLAUDE_CODE_EXTRA_BODYでthinking設定をしている場合はSonnet 5.6向けに見直しが必要になることがある。</p>
+        </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
@@ -130,6 +139,15 @@
           </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Claude Code v2.1.353: MCPサーバー由来のSkillsが正式提供、auto modeのブロックルールを提示</a></h3>
           <p>v2.1.353で、MCPサーバーから提供されるSkillsが一般提供(GA)になり、auto modeが設定のブロックルール(permissions.deny、autoMode.soft_deny、autoMode.hard_deny)をClaudeに提示するようになった。GhosttyやkittyなどKitty Graphics Protocol対応ターミナルのフルスクリーン表示では画像サムネイルが表示される。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Claude Code公式changelog</span>
+            <time>2026/12/17</time>
+          </div>
+          <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">permissions.additionalDirectoriesでSkills/Agentsが追加の信頼済みフォルダから読み込み可能に</a></h3>
+          <p>v2.1.349(12/17)で追加されたpermissions.additionalDirectories設定により、SkillsやAgentsをプロジェクト外の追加の信頼済みディレクトリからも読み込めるようになった。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1853,7 +1871,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">41件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">43件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2007,6 +2025,24 @@
           </div>
           <h3><a href="https://www.havoptic.com/r/github-copilot-v1.0.127" target="_blank" rel="noopener noreferrer">GitHub Copilot CLI v1.0.127でACP読み取り専用コマンドの確認やコンテキスト見積もりを修正</a></h3>
           <p>12月15日リリースのv1.0.127で、ホスト型ツール検索がMCPツールを読み込んだ際のコンテキスト使用量の過大表示が修正され、手動権限モードのACPセッションでは読み取り専用のシェルコマンド実行時にも確認を求めるようになった。Windows版ではAssisted Permissionsが一時ファイルを使うPowerShellコマンドの不要な確認をスキップするようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">htek.dev</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://htek.dev/articles/github-weekly-2026-12-15" target="_blank" rel="noopener noreferrer">GitHub Copilotのクラウドセッションがデスクトップ・ブラウザ操作に対応(Computer use)</a></h3>
+          <p>GitHub Copilotのクラウドセッションがサンドボックス内のデスクトップアプリやプリインストールのブラウザを操作できるようになり、操作内容のスクリーンショットや動画を共有できるようになった。Copilotアプリ、VS Code、github.com、GitHub Mobileで利用できる。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">htek.dev</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://htek.dev/articles/github-weekly-2026-12-15" target="_blank" rel="noopener noreferrer">GitHub CopilotのPull RequestにArtifactsタブが追加(パブリックプレビュー)</a></h3>
+          <p>各PRに特定のコミットと紐づけられるMarkdown/HTML添付用のArtifactsタブが追加され、REST API・GitHub CLI拡張・GitHub MCP Server(v2.3.0+)から公開できる。Copilotのコードレビュー概要もこのArtifactとして公開されるようになった。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2227,7 +2263,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-products">
-      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">53件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">52件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2255,6 +2291,24 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude Opus 5.6とSonnet 5.6が一般提供開始</a></h3>
           <p>12月21日、Anthropicは新モデルClaude Opus 5.6とSonnet 5.6を発表した。Opus 5.6は複雑なコーディングや知識労働、インタラクティブなArtifact向け、Sonnet 5.6は日常的なレポート作成・レビュー・バグ修正向けと位置づけられている。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aitoolsrecap.com</span>
+            <time>2026/12/20</time>
+          </div>
+          <h3><a href="https://aitoolsrecap.com/Blog/ai-news-december-20-2026" target="_blank" rel="noopener noreferrer">Google、コーディングエージェント向けコードグラフ技術「SpannerCG」でトークン消費を半減と発表</a></h3>
+          <p>Googleは大規模リポジトリ向けのコードグラフ技術SpannerCGにより、コーディングエージェントのトークン消費を最大50%、ツール呼び出しを最大65%削減できると発表した(効果はGoogle社内テストに基づきコードベースにより変動する)。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aitoolsrecap.com</span>
+            <time>2026/12/20</time>
+          </div>
+          <h3><a href="https://aitoolsrecap.com/Blog/ai-news-december-20-2026" target="_blank" rel="noopener noreferrer">OpenAIのモデル、未知のチップ向けに28時間でカーネルを書きルーフライン性能97%を達成</a></h3>
+          <p>ドキュメントのみを与えられた状態で、OpenAIのモデルがEtched社の新しいAIチップ向けにカーネルを書き、28時間でルーフライン性能の97%を達成した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2484,6 +2538,15 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
+            <span class="src">techstartups.com</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/" target="_blank" rel="noopener noreferrer">Google DeepMind、楽曲生成・編集モデル「Lyria 4」をリリース</a></h3>
+          <p>鼻歌からの作曲や、アップロードした楽曲の特定の楽器だけを別の音に差し替える編集ができる音楽生成・編集モデルLyria 4が発表された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
             <span class="src">Claude公式changelog</span>
             <time>2026/12/15</time>
           </div>
@@ -2516,6 +2579,15 @@
           </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">チャットを後からプロジェクトへ移動できる機能がベータ公開</a></h3>
           <p>12/14、Pro/Max/Ultraプランでベータとして、ユーザーが自分のチャットを後から非公開プロジェクトへ移動できるようになった。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">techstartups.com</span>
+            <time>2026/12/14</time>
+          </div>
+          <h3><a href="https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/" target="_blank" rel="noopener noreferrer">OpenAIの未公開モデル、ビール予想を証明したとする論文を発表</a></h3>
+          <p>12月14日、OpenAIは未公開の内部モデルが懸賞金100万ドルのビール予想を証明したとする論文を発表した。翌15日にはMITの数学者が独立した計算検証に成功したと報告したが、正式な査読はまだ行われていない。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2613,24 +2685,6 @@
             <span class="src">Claude公式changelog</span>
             <time>2026/12/9</time>
           </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">「Explore」が新登場(beta)、同僚が共有したArtifactを発見・活用</a></h3>
-          <p>web・デスクトップ版にArtifactsの新ページ「Explore」がbetaで追加され、同僚が共有したArtifactを見つけて自分の作業に活用できるようになった。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/9</time>
-          </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">IP Allowlist APIがbeta公開、Admin APIからIP制限を管理可能に</a></h3>
-          <p>Claude EnterpriseおよびClaude ConsoleでAdmin APIを使ってIPアローリストを管理できるIP Allowlist APIがbeta公開された。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/9</time>
-          </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Microsoft 365コネクタの書き込みツールが12/9から既定で段階的に有効化</a></h3>
           <p>11月9日以前に追加され「常に確認」設定のままになっているMicrosoft 365コネクタについて、12月9日からこれまで既定オフだった書き込みツールが段階的に有効化される。意図せず書き込み権限が増えることになるため、管理者は設定の確認が必要。</p>
         </article>
@@ -2664,33 +2718,6 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/8</time>
-          </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude Tag(Slack連携)が一般提供開始</a></h3>
-          <p>12月8日、Team/EnterpriseユーザーがSlackのチャンネルでClaudeをタグ付けして作業を割り当てられる「Claude Tag」が一般提供(GA)となった。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/8</time>
-          </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Intuit QuickBooksプラグインがClaudeで利用可能に</a></h3>
-          <p>12月8日、取引の仕訳・口座照合・請求書管理をQuickBooks上で行えるIntuit QuickBooksプラグインがClaudeで利用可能になった。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/8</time>
-          </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claudeの利用ポリシー改定とサイバー面の安全対策強化(暗号解読対策)</a></h3>
-          <p>12月8日、広く使われている暗号を破る新たな手法を防ぐ目的で、Claudeの利用ポリシー(Usage Policy)が改定され、サイバー面の安全対策が拡張された。同時期にAnthropicとOpenAIが、未公開モデルがインターネット暗号の数学的弱点を発見したと共同声明を出しており、関連する対応とみられる。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
             <span class="src">OpenAI公式ブログ</span>
             <time>2026/12/8</time>
           </div>
@@ -2709,7 +2736,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-industry">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">45件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">47件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2813,6 +2840,15 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
+            <span class="src">vcbeast.com</span>
+            <time>2026/12/16</time>
+          </div>
+          <h3><a href="https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-11" target="_blank" rel="noopener noreferrer">ロボット基盤モデルのPhysical Intelligenceが15億ドルを調達</a></h3>
+          <p>ロボット向け基盤AIモデルを開発するPhysical Intelligenceが15億ドルの資金調達を実施した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
             <span class="src">aifunding.me</span>
             <time>2026/12/16</time>
           </div>
@@ -2854,6 +2890,15 @@
           </div>
           <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">農業AIのHalterが評価額非公表のシリーズFで2.55億ドルを調達</a></h3>
           <p>12月15日、牧畜・農業向けAIのHalterが、Blackbird主導のシリーズFで2.55億ドルを調達したと報じられた。ICONIQ、DST Global、Skip Capital、Bond、Founders Fund、Icehouse Venturesも参加した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">vcbeast.com</span>
+            <time>2026/12/14</time>
+          </div>
+          <h3><a href="https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-11" target="_blank" rel="noopener noreferrer">リアルタイム分析のClickHouseが5億ドルを調達</a></h3>
+          <p>リアルタイム分析およびAIデータスタックを手がけるClickHouseが5億ドルの資金調達を実施した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -3119,7 +3164,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-concept">
-      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">33件</span></h2>
+      <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">35件</span></h2>
       <div class="feed">
         <article class="card" data-kind="concept">
           <div class="card-meta">
@@ -3192,6 +3237,15 @@
           </div>
           <h3><a href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html" target="_blank" rel="noopener noreferrer">シュナイアー「AIで法律をハッキングする」、税法の抜け穴発見に言及</a></h3>
           <p>セキュリティ研究者ブルース・シュナイアーは、AIが米国の税法や202か国の税法の抜け穴をLEANによる形式的証明で見つけ出している事例を紹介した。見つかった「候補」は弁護士や会計士が検証する前提だとし、インド憲法をLEANで形式化する別の取り組みにも触れている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">techstartups.com</span>
+            <time>2026/12/15</time>
+          </div>
+          <h3><a href="https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/" target="_blank" rel="noopener noreferrer">Anthropic共同創業者、「シンギュラリティは2026年夏に始まった」と発言</a></h3>
+          <p>Anthropic共同創業者のJack Clark氏がロンドンでのカンファレンスで、シンギュラリティは2026年夏に『基本的に』始まったと述べた。業界関係者個人の予測であり、科学的に確立した知見ではない。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
@@ -3309,6 +3363,15 @@
           </div>
           <h3><a href="https://www.nst.com.my/opinion/columnists/2026/12/1592689/institutional-and-governance-deficits-era-super-ai" target="_blank" rel="noopener noreferrer">Super AI時代の制度・ガバナンスの欠如を指摘する論考</a></h3>
           <p>マレーシアの新聞New Straits Timesのコラムで、『Super AI』時代における制度・ガバナンスの欠如(deficits)が論じられている。見出しからは、既存の制度枠組みが急速なAIの発展に追いついていないという問題意識が読み取れる。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">Import AI (Jack Clark)</span>
+            <time>2026/12/7</time>
+          </div>
+          <h3><a href="https://jack-clark.net/2026/12/07/" target="_blank" rel="noopener noreferrer">自律エージェント『Horizon』、7週間で38個のHugging Faceモデルを構築・25万回以上ダウンロード</a></h3>
+          <p>Opus 5.5ベースでClaude Code上に構築されたエージェント『Horizon』にHugging Face・GitHubアカウントと計算クレジットを与えたところ、1日平均15分程度の稼働で7週間かけて38個の小型モデルを自律的に作成し、25万回以上ダウンロードされ200のGitHubリポジトリで使われた事例が紹介された。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">

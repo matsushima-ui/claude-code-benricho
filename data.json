@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T23:05:34.000Z",
+  "syncedAt": "2026-12-22T23:05:55.231Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -28,6 +28,15 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "v2.1.354でANTHROPIC_DEFAULT_OPUS_MODELやsandbox.filesystem.askを追加",
+      "url": "https://labmemo.com/claude-code-updates-2026-12/",
+      "source": "labmemo.com",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "v2.1.354で、環境変数ANTHROPIC_DEFAULT_OPUS_MODELによりデフォルトのOpusを5.5に固定できるようになり、sandbox.filesystem.ask設定も追加された。CLAUDE_CODE_EXTRA_BODYでthinking設定をしている場合はSonnet 5.6向けに見直しが必要になることがある。"
+    },
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
@@ -117,6 +126,24 @@
       "source": "aifunding.me",
       "publishedAt": "2026-12-20T00:00:00Z",
       "summary": "12月20日、医療AI企業ElucidがGE HealthCareやIAG Capital Partnersなどが参加するシリーズDラウンドで8000万ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Google、コーディングエージェント向けコードグラフ技術「SpannerCG」でトークン消費を半減と発表",
+      "url": "https://aitoolsrecap.com/Blog/ai-news-december-20-2026",
+      "source": "aitoolsrecap.com",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "summary": "Googleは大規模リポジトリ向けのコードグラフ技術SpannerCGにより、コーディングエージェントのトークン消費を最大50%、ツール呼び出しを最大65%削減できると発表した(効果はGoogle社内テストに基づきコードベースにより変動する)。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "OpenAIのモデル、未知のチップ向けに28時間でカーネルを書きルーフライン性能97%を達成",
+      "url": "https://aitoolsrecap.com/Blog/ai-news-december-20-2026",
+      "source": "aitoolsrecap.com",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "summary": "ドキュメントのみを与えられた状態で、OpenAIのモデルがEtched社の新しいAIチップ向けにカーネルを書き、28時間でルーフライン性能の97%を達成した。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -445,6 +472,15 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "permissions.additionalDirectoriesでSkills/Agentsが追加の信頼済みフォルダから読み込み可能に",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "v2.1.349(12/17)で追加されたpermissions.additionalDirectories設定により、SkillsやAgentsをプロジェクト外の追加の信頼済みディレクトリからも読み込めるようになった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "v2.1.352でauto modeがaskルール適用済みの再帰削除も安全チェックでブロック",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
@@ -589,6 +625,15 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
+      "title": "ロボット基盤モデルのPhysical Intelligenceが15億ドルを調達",
+      "url": "https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-11",
+      "source": "vcbeast.com",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "ロボット向け基盤AIモデルを開発するPhysical Intelligenceが15億ドルの資金調達を実施した。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
       "title": "経費管理のRampが30億ドルを調達",
       "url": "https://aifunding.me/insights/december-2026",
       "source": "aifunding.me",
@@ -715,11 +760,38 @@
     {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
+      "title": "GitHub Copilotのクラウドセッションがデスクトップ・ブラウザ操作に対応(Computer use)",
+      "url": "https://htek.dev/articles/github-weekly-2026-12-15",
+      "source": "htek.dev",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "GitHub Copilotのクラウドセッションがサンドボックス内のデスクトップアプリやプリインストールのブラウザを操作できるようになり、操作内容のスクリーンショットや動画を共有できるようになった。Copilotアプリ、VS Code、github.com、GitHub Mobileで利用できる。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "GitHub CopilotのPull RequestにArtifactsタブが追加(パブリックプレビュー)",
+      "url": "https://htek.dev/articles/github-weekly-2026-12-15",
+      "source": "htek.dev",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "各PRに特定のコミットと紐づけられるMarkdown/HTML添付用のArtifactsタブが追加され、REST API・GitHub CLI拡張・GitHub MCP Server(v2.3.0+)から公開できる。Copilotのコードレビュー概要もこのArtifactとして公開されるようになった。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
       "title": "Gemini CLI v0.74.0でWeb検索のタイムアウトやサンドボックスのセキュリティを強化",
       "url": "https://geminicli.com/docs/changelogs/",
       "source": "Gemini CLI公式changelog",
       "publishedAt": "2026-12-15T00:00:00Z",
       "summary": "12月15日リリースのv0.74.0で、Web検索リクエストに時間制限が設けられ中断後の再試行も行われなくなった。コンテナサンドボックスはNode 22ベースの多段ビルドに移行して軽量化され、Google認証情報プロバイダーへのHTTPS必須化などワークスペース・MCP周りのセキュリティも強化された。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "Anthropic共同創業者、「シンギュラリティは2026年夏に始まった」と発言",
+      "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "source": "techstartups.com",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "Anthropic共同創業者のJack Clark氏がロンドンでのカンファレンスで、シンギュラリティは2026年夏に『基本的に』始まったと述べた。業界関係者個人の予測であり、科学的に確立した知見ではない。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -823,6 +895,15 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
+      "title": "Google DeepMind、楽曲生成・編集モデル「Lyria 4」をリリース",
+      "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "source": "techstartups.com",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "鼻歌からの作曲や、アップロードした楽曲の特定の楽器だけを別の音に差し替える編集ができる音楽生成・編集モデルLyria 4が発表された。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
       "title": "Salesforce連携がTeam/Enterpriseで一般提供、マーケ・収益・B2B向けスキル追加",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
@@ -911,6 +992,15 @@
       "summary": "OpenAIは、AIが高度化するほど人間が判断力や制御力を失う恐れがあるとして、理解と説明可能性を明示的な目標に据えるべきだと論じた。解釈可能性研究、安全性ケースによる人間の説明責任の維持、完全な再帰的自己改善を避け人間の監督下に置くことの3方針を示している。"
     },
     {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "リアルタイム分析のClickHouseが5億ドルを調達",
+      "url": "https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-11",
+      "source": "vcbeast.com",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "summary": "リアルタイム分析およびAIデータスタックを手がけるClickHouseが5億ドルの資金調達を実施した。"
+    },
+    {
       "categoryId": "cat-ai-products",
       "kind": "news",
       "title": "モデルルーター「Auto」がベータ公開、Enterpriseが新規チャットのモデル/effortを自動選択",
@@ -927,6 +1017,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-14T00:00:00Z",
       "summary": "12/14、Pro/Max/Ultraプランでベータとして、ユーザーが自分のチャットを後から非公開プロジェクトへ移動できるようになった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "OpenAIの未公開モデル、ビール予想を証明したとする論文を発表",
+      "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "source": "techstartups.com",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "summary": "12月14日、OpenAIは未公開の内部モデルが懸賞金100万ドルのビール予想を証明したとする論文を発表した。翌15日にはMITの数学者が独立した計算検証に成功したと報告したが、正式な査読はまだ行われていない。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -1390,24 +1489,6 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "「Explore」が新登場(beta)、同僚が共有したArtifactを発見・活用",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "web・デスクトップ版にArtifactsの新ページ「Explore」がbetaで追加され、同僚が共有したArtifactを見つけて自分の作業に活用できるようになった。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "IP Allowlist APIがbeta公開、Admin APIからIP制限を管理可能に",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "Claude EnterpriseおよびClaude ConsoleでAdmin APIを使ってIPアローリストを管理できるIP Allowlist APIがbeta公開された。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
       "title": "Microsoft 365コネクタの書き込みツールが12/9から既定で段階的に有効化",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
@@ -1507,33 +1588,6 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "Claude Tag(Slack連携)が一般提供開始",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "12月8日、Team/EnterpriseユーザーがSlackのチャンネルでClaudeをタグ付けして作業を割り当てられる「Claude Tag」が一般提供(GA)となった。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Intuit QuickBooksプラグインがClaudeで利用可能に",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "12月8日、取引の仕訳・口座照合・請求書管理をQuickBooks上で行えるIntuit QuickBooksプラグインがClaudeで利用可能になった。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Claudeの利用ポリシー改定とサイバー面の安全対策強化(暗号解読対策)",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "summary": "12月8日、広く使われている暗号を破る新たな手法を防ぐ目的で、Claudeの利用ポリシー(Usage Policy)が改定され、サイバー面の安全対策が拡張された。同時期にAnthropicとOpenAIが、未公開モデルがインターネット暗号の数学的弱点を発見したと共同声明を出しており、関連する対応とみられる。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
       "title": "OpenAI、重大な脆弱性への協調対応をAIで拡大",
       "url": "https://openai.com/index/vulnerability-response-with-ai/",
       "source": "OpenAI公式ブログ",
@@ -1602,6 +1656,15 @@
       "source": "Havoptic (Cursor changelog)",
       "publishedAt": "2026-12-07T00:00:00Z",
       "summary": "Cursorの2026.12.07リリースで、Slack・Teams・Linear・GitHub・Jiraなどのチャンネルやスレッドで@Buildをメンションしてクラウドエージェントを起動・操作できるようになった。チーム共有のサービスアカウント上で各ユーザーの認証・使用量として動作し、作業の進捗を投稿したり必要に応じて確認を求めたりする。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "自律エージェント『Horizon』、7週間で38個のHugging Faceモデルを構築・25万回以上ダウンロード",
+      "url": "https://jack-clark.net/2026/12/07/",
+      "source": "Import AI (Jack Clark)",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "summary": "Opus 5.5ベースでClaude Code上に構築されたエージェント『Horizon』にHugging Face・GitHubアカウントと計算クレジットを与えたところ、1日平均15分程度の稼働で7週間かけて38個の小型モデルを自律的に作成し、25万回以上ダウンロードされ200のGitHubリポジトリで使われた事例が紹介された。"
     },
     {
       "categoryId": "cat-ai-concept",
