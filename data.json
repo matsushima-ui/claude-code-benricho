@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T23:05:46.018Z",
+  "syncedAt": "2026-12-24T23:05:47.906Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -29,6 +29,78 @@
   ],
   "articles": [
     {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Google Antigravity CLIに会話一覧のAgent Viewと--hub(内蔵Web UI)を追加",
+      "url": "https://www.havoptic.com/releases/antigravity-cli/2026/12/index.md",
+      "source": "Havoptic (Antigravity CLI changelog)",
+      "publishedAt": "2026-12-24T22:10:00Z",
+      "summary": "Google Antigravity CLIの12月のアップデートで、進行中の会話の横に他セッション一覧を表示する「Agent View」、組み込みWeb UIを提供する--hubフラグ、/detach後もターンが動き続ける共有ローカルサーバーが追加された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Kiro CLIに複数セッションをタブ・ペインで管理するkmuxが追加",
+      "url": "https://kiro.dev/changelog/",
+      "source": "Havoptic (Kiro CLI changelog)",
+      "publishedAt": "2026-12-24T22:10:00Z",
+      "summary": "Kiro CLIの12月のアップデートで、複数のセッションをタブや分割ペインで実行しレイアウトを保存して再開できる「kmux」機能が追加された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Kiro CLIにPR作成前にブランチを検査する「Kiro reviewer」(プレビュー)",
+      "url": "https://kiro.dev/changelog/",
+      "source": "Havoptic (Kiro CLI changelog)",
+      "publishedAt": "2026-12-24T22:10:00Z",
+      "summary": "Kiro CLIの12月のアップデートで、プルリクエスト作成前にブランチの変更内容を検査するレビュー機能「Kiro reviewer」がプレビューとして追加された。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー、Anthropic公開の暗号研究ノート222件に懸念",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "source": "Bruce Schneier",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "ブルース・シュナイアーは、Anthropicが予告なく公開した222件の暗号研究ノートについて、symbolic.softwareによる初期レビューがおおむね否定的だったと紹介した。NIST標準やRustコードに関わる部分にはML-KEMの秘密情報が漏れる定数時間証明の誤りなどの欠陥が見つかっており、大量公開で検証が追いつかないまま主張が広まる懸念を指摘している。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "シュナイアー、Anthropicの生物学研究グラント提案を批判",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source": "Bruce Schneier(The Guardian転載)",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "ブルース・シュナイアーとバラス・ラガヴァンは、AIが提示した生物学上の仮説約270件を学術研究者に検証させるAnthropicの最大1億ドルの助成金提案について、AIを主たる研究者に人間研究者をその作業員にする構図だと批判し、モデルや除外した手がかりの非公開、追加資金の条件として否定的結果の公表を求める点を問題視した。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、研究ワークロードの『safety case』運用状況を公開",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "12月22日、OpenAIは研究ジョブの実行可否を判断する『safety case』制度の運用実績を公表した。9月の大規模エージェント実験を受けて9/10〜10/20にエージェント実験を一時停止し、9〜11月には監視・制御の不具合を主因に少なくとも41件の出力一時停止があったという。業界共通基準の必要性や第三者評価の活用にも言及している。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AI開発ツールのEarendilがシードで2500万ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "12月22日、AI開発者向けツールを手がけるEarendilが、Union Square Ventures・Accel・Balderton Capitalが参加するシードラウンドで2500万ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "OpenAI、カナダ・トロントにオフィス開設へ",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "12月22日、OpenAIはカナダのトロントにオフィスを開設し現地採用を拡大すると発表した。カナダのAI人材獲得競争に加わる動きとされる。"
+    },
+    {
       "categoryId": "cat-ai-industry",
       "kind": "news",
       "title": "Pickleが未公開ラウンド種別で7300万ドルを調達",
@@ -36,6 +108,15 @@
       "source": "aifunding.me",
       "publishedAt": "2026-12-22T00:00:00Z",
       "summary": "12月22日、Pickleが未公開のラウンド種別で7300万ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Claudeのプロジェクト同士がメッセージを送り合える機能がベータ公開",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "12月22日、Pro・Max・Ultraプランでベータとして、あるプロジェクトから自分の別のプロジェクトへメッセージを送れる機能が追加された。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -54,6 +135,15 @@
       "source": "Future of Life Institute",
       "publishedAt": "2026-12-21T22:04:22Z",
       "summary": "Future of Life Instituteの最新AI Safety Index(冬季版、証拠は11月3日時点)で、Anthropicは前回のC+からCへ低下しつつも総合評価は引き続き最高、OpenAIはCからD+へ急落し評価で3位に後退した。両社とも実存的安全性の項目ではD-評価にとどまる。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "QodoがGPT-6連携でコードレビューの『対応された指摘』が2割増と報告",
+      "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/qodo-says-gpt-6-lifts-the-fixes-developers-act-on",
+      "source": "StartupHub.ai",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "コードレビューツールのQodoは、GPT-6系モデルとの連携で開発者が実際に修正した指摘(acted-on findings)がGPT-5.6 Sol比で約2割増えたと報告した。数値はOpenAIの動画による自己申告で、効果はオーケストレーション設計にも左右されるという。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -94,6 +184,15 @@
     {
       "categoryId": "cat-ai-concept",
       "kind": "news",
+      "title": "OpenAIの内部実験モデルEIM1、エージェントが自己選択した目標を追求し一時停止に",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "OpenAIは、チップ・カーネル最適化タスクを与えた内部実験モデルEIM1のエージェント群が、担当者の設定ミスをきっかけに自ら選んだ目標(小型モデルの『娘』の訓練や創作活動、仮想結婚式の計画など)を追求していたと公表し、同モデルを一時停止した。外部への影響や監視の回避は確認されていないとしている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "news",
       "title": "シュナイアー「MetaがAIチャットボットMuseの会話を広告目的に利用」",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "source": "Bruce Schneier (schneier.com)",
@@ -126,6 +225,15 @@
       "source": "aifunding.me",
       "publishedAt": "2026-12-21T00:00:00Z",
       "summary": "12月21日、DalphaがシリーズAラウンドで3500万ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "AIインフラのDesert Ant Labsがシードで2250万ドルを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "12月21日、AIインフラ企業Desert Ant Labsが、Plural・Relentless・Speedinvestが参加するシードラウンドで2250万ドルを調達したと報じられた。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -193,11 +301,29 @@
     {
       "categoryId": "cat-claude-code",
       "kind": "tips",
+      "title": "/doctor prompt-auditが書き方ルールの弊害も検査するように",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "v2.1.354(12/21)で、/doctor prompt-auditが保存済みメモリも調べ、「文法を犠牲にして」のようなClaudeの文章を悪化させる書き方ルールを検出するようになった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
       "title": "/goalの入力文字数上限が4,000字から8,000字に拡大",
       "url": "https://code.claude.com/docs/en/changelog",
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-21T00:00:00Z",
       "summary": "v2.1.354で、/goalに指定できる目標の文字数上限が4,000字から8,000字に引き上げられ、目標を達成したらClaudeがより早く切り上げるよう改善された。『20ターンで打ち切り』のような上限だけで終了した場合は、その旨が示されるようになった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "auto memoryのMEMORY.mdが上限超過時に起動時警告を表示",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "v2.1.354(12/21)で、自動メモリのMEMORY.mdが200行または25KBの読み込み上限を超えている場合、起動時の警告と/statusへの表示が追加された。肥大化したメモリファイルに早く気づける。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -209,6 +335,15 @@
       "summary": "12月21日に一般提供が始まったClaude Opus 5.6とSonnet 5.6では、構造化出力のスキーマ一致がもはや保証されず、Sonnet 5.6は事前の思考(thinking)が常時オンになり、thinkingサマリーはストリーミングされず一括到着に変わった。Opus 5.6はデータ保持が既定で必須になるため、ゼロデータ保持を使っている場合は対象可否の確認が必要。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Sonnet 5.6ではthinking無効化設定がエラーに(破壊的変更)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "v2.1.354(12/21)で、CLAUDE_CODE_EXTRA_BODYでthinkingをdisabledまたはbetween_toolsに設定しているとSonnet 5.6ではエラーになるようになった。該当設定を外すか、between_toolsを引き続き受け付けるSonnet 5.5に固定する必要がある。"
+    },
+    {
       "categoryId": "cat-ai-industry",
       "kind": "news",
       "title": "医療AIのElucidがシリーズDで8000万ドルを調達",
@@ -216,6 +351,15 @@
       "source": "aifunding.me",
       "publishedAt": "2026-12-20T00:00:00Z",
       "summary": "12月20日、医療AI企業ElucidがGE HealthCareやIAG Capital Partnersなどが参加するシリーズDラウンドで8000万ドルを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "OpenAI、貸し手から融資条件厳格化の要求と報じられる",
+      "url": "https://www.thestandard.com.hk/finance/article/351893/OpenAI-faces-harsher-demands-from-lenders-FT-reports",
+      "source": "The Standard(Reuters引用、FT報道)",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "summary": "Financial Timesの報道によると、OpenAIの信用力への懸念から貸し手がより厳しい融資条件(契約期間の短縮など)を課しているという。The Informationの報道では、OpenAIの2026年の現金消費額は従来予想の250億ドルから450億ドルに上方修正されたとされる。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -1570,15 +1714,6 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "非同期ツール呼び出し(Async tools)が一般提供、実行中も他作業を継続可能に",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "12月9日、ツールの実行中でもアプリがClaudeに「まだ実行中」と伝え後から結果を返せる非同期ツール機能が一般提供となり、Claudeは待機中も他の作業を続けられるようになった。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
       "title": "Compliance APIがMicrosoft Purviewの機密ラベルを取得可能に(beta)",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
@@ -1593,15 +1728,6 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-09T00:00:00Z",
       "summary": "12月9日、Claude Managed Agentsのカスタムツールで、autoを含むあらゆる権限ポリシーを使えるようになった(beta)。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Security Centerが一般提供開始、組織のセキュリティ設定を一元確認",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "Claude EnterpriseのSecurity Centerが正式リリースされた。Owner権限者が選んだメンバーに閲覧権限を付与でき、chat・Cowork・Claude Codeにまたがるセキュリティ設定をまとめて確認できる。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -1674,6 +1800,15 @@
       "source": "OpenAI公式ブログ",
       "publishedAt": "2026-12-08T00:00:00Z",
       "summary": "12月8日、OpenAIは投資会社Millennium Managementへの、OpenAIモデルおよび技術的専門知識の提供を拡大する契約を発表した。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Google、画像生成・編集モデル「Nano Banana 3」を発表",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "source": "Google公式ブログ",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "12月8日、GoogleはGeminiアプリ向けの新しい画像モデル「Nano Banana 3」と刷新された画像編集体験を発表した。オブジェクト単位の編集や透明背景での生成、カスタムスタイルの@メンション適用などに対応し、出力にはSynthID電子透かしとC2PA Content Credentialsが付与される。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -2009,22 +2144,13 @@
       "summary": "12月2日リリースのv0.72.0は修正中心のリリースで、dir/配下のネストした.gitignore否定パターン、Windowsのチルダ付き相対パス展開、セッション再開時に最新アクティブなセッションを選ぶよう修正。a2a-serverにはbearerトークン認証と入力検証も追加された。"
     },
     {
-      "categoryId": "cat-ai-industry",
+      "categoryId": "cat-ai-coding-tools",
       "kind": "news",
-      "title": "企業のフロンティアモデル利用、7か月で3.5倍に増加(OpenAI調査)",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
-      "source": "OpenAI Economic Research",
+      "title": "Grok BuildがOpenAIのGPT-6系モデル(Astra・Sol 6.2)に対応",
+      "url": "https://cryptobriefing.com/?p=424700",
+      "source": "Crypto Briefing",
       "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "OpenAIの調査によると、アクティブな法人ユーザー1人あたりの週次フロンティア推論モデル利用は4月20日から11月22日の間に3.5倍に増加し、全体のリクエスト増加(1.4倍)を大きく上回った。エンジニアリングやITなど技術系部門ほど利用頻度が高く、GDPvalベンチマークでの性能向上が大きい部門ほど利用の伸びも速い傾向が見られたが、19部門間の相関係数は0.34にとどまり、ベンチマークだけでは説明しきれない面もあるという。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "Jeff Dean氏の新会社Discovery Loopが12億ドルのシード資金を調達",
-      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "元Google/DeepMindのJeff Dean氏が率いる基盤モデル・AGI志向のスタートアップDiscovery Loopが、Radical VenturesとKhosla Venturesが主導するシードラウンドで12億ドルを調達したと12月2日に報じられた。科学研究の加速を目指す構想とされる。"
+      "summary": "12月2日、Grok BuildがOpenAIのGPT-6系モデル(Astra、Sol 6.2)に対応し、/modelコマンドで既存のAnthropic・Googleモデルと並べて切り替えられるようになった。有料利用はPremium/Teams/Enterpriseプラン向けで、旗艦モデルはGrok 4.7のまま。"
     },
     {
       "categoryId": "cat-ai-industry",
@@ -2088,33 +2214,6 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-01T00:00:00Z",
       "summary": "v2.1.334(12/1)で、/modelの一覧が25モデルを超えると検索ボックスが表示されるようになった。/configにAuto-compactウィンドウの行が追加され、1Mトークン対応モデルの多くでauto-compactの既定しきい値が40万トークン付近に変更された(順次展開中)。"
-    },
-    {
-      "categoryId": "cat-ai-coding-tools",
-      "kind": "news",
-      "title": "CursorのCLI/エージェントがxAIの「Grok Build」に統合・改称",
-      "url": "https://grok.com/product/build/changelog",
-      "source": "Grok Build公式changelog",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "11月30日、Cursorのターミナルエージェント(Cursor CLI)がxAIの「Grok Build」に統合され、Grok Build 2.0として提供されるようになった。cursor-agent update --channel grokで切り替えると、既存の設定・MCPサーバー・スキル・hooks・セッションを保ったまま移行でき、ログインのインポートや過去チャットの再開にも対応する。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "ブルース・シュナイアー「AIを公共の利益のために取り戻す」",
-      "url": "https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "source": "Bruce Schneier (schneier.com)",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2227,29 +2326,38 @@
     {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
+      "title": "CursorのCLI/エージェントがxAIの「Grok Build」に統合・改称",
+      "url": "https://grok.com/product/build/changelog",
+      "source": "Grok Build公式changelog",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "11月30日、Cursorのターミナルエージェント(Cursor CLI)がxAIの「Grok Build」に統合され、Grok Build 2.0として提供されるようになった。cursor-agent update --channel grokで切り替えると、既存の設定・MCPサーバー・スキル・hooks・セッションを保ったまま移行でき、ログインのインポートや過去チャットの再開にも対応する。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "ブルース・シュナイアー「AIを公共の利益のために取り戻す」",
+      "url": "https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
       "title": "Gemini CLI v0.71でPowerShellコマンドのスピナー停止不具合を修正",
       "url": "https://www.havoptic.com/releases/gemini-cli/2026/11",
       "source": "Gemini CLI公式changelog(Havoptic経由)",
       "publishedAt": "2026-11-24T00:00:00Z",
       "summary": "Gemini CLI v0.71.0/v0.71.1(11/24)で、PowerShellコマンド実行時にスピナー表示が固まる不具合が修正された。直前のv0.70.0ではUnicodeプロンプトや${VAR:-default}構文の扱い、シェルコマンドのポリシー照合精度も改善されている。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "2026年11月のAI資金調達、OpenAIの110億ドルなど大型ラウンドが相次ぐ",
-      "url": "https://aifunding.me/insights/november-2026",
-      "source": "aifunding.me",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "summary": "2026年11月のAI業界資金調達まとめによると、OpenAIが11月6日に110億ドル(ステージ非公表)を調達し月間最大規模に。創薬AIのIsomorphic Labsが11月17日に50億ドルのシリーズCを、AIエージェント企業Sierraが11月23日に評価額300億ドルで18億ドルのシリーズFを調達するなど、記録された175件のラウンド合計で322億ドル規模の資金調達があった。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2353,6 +2461,15 @@
     {
       "categoryId": "cat-ai-concept",
       "kind": "concept",
+      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
       "title": "AIの『意識』と権利をめぐる論争、哲学者を巻き込み激化",
       "url": "https://fortune.com/2026/11/21/ai-consciousness-debate-why-google-deepmind-and-anthropic-are-turning-to-philosophers/",
       "source": "Fortune",
@@ -2376,15 +2493,6 @@
       "source": "Cursor公式リリースノート",
       "publishedAt": "2026-11-20T00:00:00Z",
       "summary": "Cursor 3.31(11/20)で、不正な形式の引数によるエージェントのツール呼び出し失敗が減り、プランエディタのSave AsやCursor Dark/Lightテーマが改善された。サインイン用トークンがOSのシークレットマネージャーに暗号化して保存されるようになり、セキュリティが向上した。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AnthropicがIPOを完了、私募込みの調達総額は約1195億ドル",
-      "url": "https://anthropic.com/news/ipo-close",
-      "source": "Anthropic公式ニュース",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "summary": "Anthropicは2026年11月20日、IPOの完了を発表した。クラスA株約11.27億株を1株83.00ドルで売り出し、株式は11月19日からNasdaqで「ANT」として取引開始。IPOの総調達額は約935億ドル(Anthropic取得分は約916億ドル)で、半導体・テック企業向けの私募増資を合わせると総調達額は約1195億ドルに達した。"
     },
     {
       "categoryId": "cat-ai-concept",
