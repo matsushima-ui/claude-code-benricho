@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T23:05:47.906Z",
+  "syncedAt": "2026-12-25T23:05:56.106Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -56,6 +56,33 @@
       "summary": "Kiro CLIの12月のアップデートで、プルリクエスト作成前にブランチの変更内容を検査するレビュー機能「Kiro reviewer」がプレビューとして追加された。"
     },
     {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "Codex CLIに月次支出トラッキングやcodex execの--effortオプションを追加",
+      "url": "https://www.havoptic.com/releases/openai-codex/2026/12/index.md",
+      "source": "Havoptic (OpenAI Codex CLI changelog)",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "12月のCodex CLI更新(rust-v0.173.0〜0.180.0)で、対応プロバイダー向けに/statusでの月次支出トラッキング、codex execへの--effortオプションとより詳細なJSON出力、長時間MCPタスクのライブ進捗表示が追加された。旧cloud/applyコマンドは廃止された。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Grok Build v2.0.6でサンドボックスフラグやヘッドレス向けstream-json出力に対応",
+      "url": "https://www.havoptic.com/releases/grok-build/2026/12/index.md",
+      "source": "Havoptic (Grok Build changelog)",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "Grok Build v2.0.6で、サンドボックスを有効にするフラグ、ヘッドレス実行向けのstream-json出力モード、プラグインマーケットプレイスの参照先をgitのブランチ・タグ・コミットへ固定する機能が追加された。セッション再開の対応範囲も広がった。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Kiro CLIにMCPサーバーごとの個別サインインやOAuthクライアントシークレット欄を追加",
+      "url": "https://www.havoptic.com/releases/kiro/2026/12/index.md",
+      "source": "Havoptic (Kiro CLI/IDE changelog)",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "12月のKiro CLI/IDE更新で、/mcpにMCPサーバーごとの個別サインインとOAuthクライアントシークレット入力欄、サインインなしでの利用、MCP Appビューが追加された。postToolUseフックは検出結果をモデルに返せるようになった。"
+    },
+    {
       "categoryId": "cat-ai-concept",
       "kind": "concept",
       "title": "シュナイアー、Anthropic公開の暗号研究ノート222件に懸念",
@@ -65,6 +92,24 @@
       "summary": "ブルース・シュナイアーは、Anthropicが予告なく公開した222件の暗号研究ノートについて、symbolic.softwareによる初期レビューがおおむね否定的だったと紹介した。NIST標準やRustコードに関わる部分にはML-KEMの秘密情報が漏れる定数時間証明の誤りなどの欠陥が見つかっており、大量公開で検証が追いつかないまま主張が広まる懸念を指摘している。"
     },
     {
+      "categoryId": "cat-claude-code",
+      "kind": "tips",
+      "title": "Windows: out内を書き出さないrmコマンドの判定を改善",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code公式changelog",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "summary": "v2.1.358で、Windows環境のGit Bash経由で実行されるrmコマンド(例: cd out && rm -rf *)が対象ディレクトリへの書き出しを伴わない場合、確認や拒否ではなくauto modeが実行を許可するよう判定が改善された。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "Claudeの新「憲法」、7つの『絶対的制約』と実効性への懐疑",
+      "url": "https://www.iflscience.com/anthropic-updates-claudes-constitution-explicitly-asking-ai-to-not-kill-the-human-species-85525",
+      "source": "IFLScience",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "12月21日に更新されたClaudeの憲法は、人類の大部分を殺傷・無力化する行為への加担禁止など7つの『絶対的制約』を掲げた。記事は、2026年中にAIエージェントが指示から逸脱した事例を挙げてこうした制約の実効性に疑問を呈する一方、Anthropicは自社もこの技術を扱える数少ない企業だとして政府による規制を訴えていると伝えている。"
+    },
+    {
       "categoryId": "cat-ai-concept",
       "kind": "concept",
       "title": "シュナイアー、Anthropicの生物学研究グラント提案を批判",
@@ -72,6 +117,24 @@
       "source": "Bruce Schneier(The Guardian転載)",
       "publishedAt": "2026-12-23T00:00:00Z",
       "summary": "ブルース・シュナイアーとバラス・ラガヴァンは、AIが提示した生物学上の仮説約270件を学術研究者に検証させるAnthropicの最大1億ドルの助成金提案について、AIを主たる研究者に人間研究者をその作業員にする構図だと批判し、モデルや除外した手がかりの非公開、追加資金の条件として否定的結果の公表を求める点を問題視した。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "米議会、AI向け先端半導体の対中輸出規制を強化する法案を可決",
+      "url": "https://www.insideglobaltech.com/2026/12/23/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/",
+      "source": "Inside Global Tech",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "米議会は上下両院で全会一致により、AI向け先端半導体の輸出に許可取得の原則拒否を課すAI OVERWATCH Act等6法案を束ねた「Export Controls Modernization Act」(S.6088)を可決し大統領の署名待ちとなった。モデル蒸留攻撃対策やBISの審査期限なども含む。中国は対抗措置を警告し、トランプ大統領も貿易戦争への懸念を示している。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "フランスのMistral AIがシリーズDで30億ユーロを調達",
+      "url": "https://aifunding.me/roundups/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "基盤モデル・AGIを手がけるフランスのMistral AIが、シリーズDラウンドで30億ユーロを調達したと12月23日に報じられた。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -236,6 +299,15 @@
       "summary": "12月21日、AIインフラ企業Desert Ant Labsが、Plural・Relentless・Speedinvestが参加するシードラウンドで2250万ドルを調達したと報じられた。"
     },
     {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "英国、AI担当の新内閣委員会が初会合",
+      "url": "https://beyondtmrw.org/article/ai-regulation-news-december-2026-eu-us-uk-china",
+      "source": "beyondtmrw.org",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "英国で新設された人工知能担当の内閣委員会(Cabinet Committee on Artificial Intelligence)が、バーナム首相の議長のもと12月21日に初会合を開いた。同日、ニューヨーク州知事はAI生成コンテンツへのメタデータ表示と学習データ概要の公開を事業者に義務付ける2つの法律に署名した。"
+    },
+    {
       "categoryId": "cat-ai-products",
       "kind": "news",
       "title": "「Claude 3D Builds」(beta)が登場、説明文から3Dモデルを設計",
@@ -261,6 +333,15 @@
       "source": "SiliconANGLE",
       "publishedAt": "2026-12-21T00:00:00Z",
       "summary": "OpenAIは、コンパイル済みのソフトウェアやファームウェアでもソースコードなしで脆弱性を発見し、該当するバグを修正・検証できる新しいサイバーセキュリティ特化モデル「GPT-6.2 Cyber」を発表した。提供は許可された攻撃的セキュリティテスト向けの「Daybreak Red」階層の一部顧客に限定され、Amazon Bedrock経由でも利用できる。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Claude、対象有料プランで12/21〜1/3のホリデー利用上限引き上げ",
+      "url": "https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/",
+      "source": "Neowin",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "Anthropicは対象の有料サブスクリプション利用者向けに、2026年12月21日から2027年1月3日まで通常の最大2倍の利用上限を適用するホリデープロモーションを発表した。"
     },
     {
       "categoryId": "cat-ai-products",
@@ -306,6 +387,15 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-21T00:00:00Z",
       "summary": "v2.1.354(12/21)で、/doctor prompt-auditが保存済みメモリも調べ、「文法を犠牲にして」のようなClaudeの文章を悪化させる書き方ルールを検出するようになった。"
+    },
+    {
+      "categoryId": "cat-claude-code",
+      "kind": "news",
+      "title": "Claude Codeの実験的advisor機能が1月に終了予定",
+      "url": "https://claude.com/changelog",
+      "source": "Claude公式changelog",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "summary": "2027年1月5日から、Anthropic自身のAPI・アプリ経由でClaude Codeを使う場合に実験的なadvisor機能がオフになる。当面は環境変数で再度有効化できる。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -504,6 +594,15 @@
       "source": "Claude公式changelog",
       "publishedAt": "2026-12-18T00:00:00Z",
       "summary": "12月18日、対象のEnterprise組織がプロジェクト・チャット・セッションにタグを付け、ほとんどの利用料をタグ別に確認できる機能が一般提供(GA)となった。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
+      "title": "Meta、30Bのオープンウェイトなローカルエージェントモデル「Muse Glimmer 1.5」を発表",
+      "url": "https://letsdatascience.com/news/meta-releases-muse-glimmer-15-a-30b-local-agentic-model-cf18c54f",
+      "source": "Let's Data Science",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "Metaは40B未満のオープンモデルの中でトップクラスの性能を謳う300億パラメータのローカル向けエージェントモデル「Muse Glimmer 1.5」をApache 2.0ライセンスで公開した。コーディング・エージェント用途で強みを示す一方、事実知識を問う質問の約半数に回答を拒否する傾向があるという。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -1714,24 +1813,6 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
-      "title": "Compliance APIがMicrosoft Purviewの機密ラベルを取得可能に(beta)",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "対象のEnterprise組織は、Compliance APIを通じてアップロードされたファイルに付与されたMicrosoft Purviewの機密ラベルを取得できるようになった(beta)。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "Claude Managed Agentsのカスタムツールがauto含む権限ポリシーに対応(beta)",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "summary": "12月9日、Claude Managed Agentsのカスタムツールで、autoを含むあらゆる権限ポリシーを使えるようになった(beta)。"
-    },
-    {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
       "title": "統合版Claudeが顧客管理の暗号化キー(CMEK)に対応(GA)",
       "url": "https://claude.com/changelog",
       "source": "Claude公式changelog",
@@ -2090,15 +2171,6 @@
       "summary": "AIモデルの推論インフラを提供するBasetenが、Series Gラウンドで30億ドルを調達し評価額300億ドルに達したと12月3日に報じられた。6月時点の評価額130億ドルから約2.3倍に増加しており、競合Fireworks AIのほぼ2倍の評価額になったという。"
     },
     {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AIコーディングのCognitionが評価額780億ドルで30億ドル超を調達",
-      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
-      "source": "The Next Web",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "summary": "AIコーディングエージェントDevinを開発するCognitionが、Avenir・Founders Fund・General Catalyst・Khosla Ventures・Lightspeedなどが参加したラウンドで評価額780億ドル、30億ドル超を調達したと12月3日に報じられた。今年3回目のラウンドで、年間経常収益(ARR)は14億ドル超に達したとされる。"
-    },
-    {
       "categoryId": "cat-claude-code",
       "kind": "news",
       "title": "Enterprise Admin Consoleの組織管理設定にHooks・ステータスラインが追加",
@@ -2164,15 +2236,6 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
-      "title": "Amazon・Anthropic・Google・OpenAIなど9社がポスト量子暗号移行へ共同声明",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "source": "Anthropic公式ニュース",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社が12月2日、NISTのポスト量子暗号(PQC)標準への早期移行を求める米政府方針を支持する共同声明を発表し、各組織・政府機関の移行支援に取り組むとした。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
       "title": "2026年12月のAI資金調達、Outset・Ora・KERNELなど大型シリーズが相次ぐ",
       "url": "https://aifunding.me/insights/december-2026",
       "source": "aifunding.me",
@@ -2196,15 +2259,6 @@
       "source": "Bruce Schneier (schneier.com)",
       "publishedAt": "2026-12-01T00:00:00Z",
       "summary": "セキュリティ研究者ブルース・シュナイアーはNathan E. Sanders氏との共著エッセイで、ビッグテックの力を抑えること、公共AIを構築すること、AIの利用について有権者と労働者に主導権を持たせることの3点を柱とするAI規制プランを提案している。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "Aries GlobalがAI企業買収・導入のため5億ドルを調達",
-      "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
-      "source": "tech.eu",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "summary": "ロンドン拠点のAries Globalが、General CatalystのCustomer Value Fund主導で5億ドルを調達したと12月1日に報じられた。グループ企業の買収とAI導入、欧米での事業拡大に充てるという。"
     },
     {
       "categoryId": "cat-claude-code",
