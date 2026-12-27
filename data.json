@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T23:05:49.374Z",
+  "syncedAt": "2026-12-27T23:05:51.650Z",
   "categories": [
     {
       "id": "cat-ai-coding-tools",
@@ -166,6 +166,24 @@
     {
       "categoryId": "cat-ai-industry",
       "kind": "news",
+      "title": "BionIT LabsがシリーズAで670万ユーロを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "12月23日、BionIT Labsがシリーズ Aラウンドで670万ユーロを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
+      "title": "自動運転EVトラックのEinrideが1872万ユーロを調達",
+      "url": "https://aifunding.me/insights/december-2026",
+      "source": "aifunding.me",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "12月23日、自動運転・電動トラックを手がけるスウェーデンのEinrideが、ラウンド種別非公表で1872万ユーロを調達したと報じられた。"
+    },
+    {
+      "categoryId": "cat-ai-industry",
+      "kind": "news",
       "title": "フランスのMistral AIがシリーズDで30億ユーロを調達",
       "url": "https://aifunding.me/roundups/december-2026",
       "source": "aifunding.me",
@@ -175,11 +193,29 @@
     {
       "categoryId": "cat-ai-products",
       "kind": "news",
+      "title": "OpenAI、Voyagerモデルで編集可能なアニメーションを作る「Animating worlds」を発表",
+      "url": "https://openai.com/index/animating-worlds/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "12月23日、OpenAIはGPT-Adaを含むVoyagerモデルを使い、アーティストがコードと3Dツールでキャラクター・環境・カメラワークを組み立て、物理演算や照明・音響までシミュレートできる、完全に編集可能なアニメーション制作のプレビューを公開した。"
+    },
+    {
+      "categoryId": "cat-ai-products",
+      "kind": "news",
       "title": "OpenAI、未公開の社内モデル7種を『Research acceleration』更新で開示",
       "url": "https://cryptobriefing.com/openai-seven-unpublished-internal-models/",
       "source": "Crypto Briefing",
       "publishedAt": "2026-12-23T00:00:00Z",
       "summary": "12月23日、OpenAIは『Research acceleration: The jagged frontier』と題した更新の中で、顧客には未提供で社内テスト中とみられる7つの未公開モデルをチャートで明らかにした。数値はOpenAI自身の測定に基づくため外部による検証はできないという。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "tips",
+      "title": "Kiro CLI 3.14.0でkmuxのレイアウトを自然言語で指示可能に",
+      "url": "https://www.havoptic.com/r/kiro-3.14.0",
+      "source": "Havoptic (Kiro CLI changelog)",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "12月22日リリースのKiro CLI 3.14.0で、macOS/Linux版kmuxにおいてタブやペインの表示・移動・入れ替えを自然言語でKiroに指示できるようになり、同じ操作をkiro-cli kmux layout等のコマンドでスクリプト化することもできる。Windowsではkmuxの実行がKiroホームディレクトリが本人専用の場合に限定され、12月限定のクリスマステーマも追加された。"
     },
     {
       "categoryId": "cat-ai-coding-tools",
@@ -198,6 +234,15 @@
       "source": "Wccftech",
       "publishedAt": "2026-12-22T00:00:00Z",
       "summary": "12月22日、ハーバード大学とスタンフォード大学の研究者らが、Anthropicの生物学的仮説カタログ中の『Claude Conjecture #163』を検証し、酵素と標的タンパク質の細胞内局在の不整合や酵素サイズの過小評価などの誤りを指摘する技術的批判を発表した。270件のうち1件への指摘にとどまる。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "「技術的AI安全性の浅いレビュー2026」が公開、約450本の論文を51のアジェンダに整理",
+      "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1",
+      "source": "LessWrong (Stephen McAleeseほか)",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "12月22日公開の第4回年次レビュー記事で、2026年の技術的AI安全性に関する論文・記事約450本を6つのメタアジェンダの下に51のアジェンダとして整理した。多くの領域で新機軸より2025年からのアジェンダの深化が目立ったと総括している。"
     },
     {
       "categoryId": "cat-ai-concept",
@@ -1793,15 +1838,6 @@
       "summary": "12月10日、ZaiNarがシリーズA2ラウンドで1.9億ドルを調達したと報じられた。"
     },
     {
-      "categoryId": "cat-ai-products",
-      "kind": "news",
-      "title": "既存アカウントでのArtifact招待受諾とプロジェクトタグ管理APIがベータ公開",
-      "url": "https://claude.com/changelog",
-      "source": "Claude公式changelog",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "summary": "12月10日、Artifactの招待を送信先と異なるメールアドレスの既存Claudeアカウントでも承認できるようになった。あわせて、Enterprise管理者が自社システムからプロジェクトタグを設定できるAdmin APIがベータ公開され、使用量・コストレポートを既存の社内コード体系でグループ化できるようになった。"
-    },
-    {
       "categoryId": "cat-claude-code",
       "kind": "tips",
       "title": "Auto Modeがスキル・コマンド・エージェント自身のフックによる承認を無視するように",
@@ -2171,15 +2207,6 @@
       "summary": "12月5日リリースのGrok Build 2.0.13で、旧Cursorプロジェクトのルールファイルである.cursor/rulesを引き続き読み込めるようになった。Cursorから移行した既存プロジェクトでもルール設定をそのまま使い続けられる。"
     },
     {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AnthropicとOpenAI、未公開モデルがインターネット暗号の数学的弱点を発見したと共同声明",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "source": "OpenAI/Anthropic共同声明",
-      "publishedAt": "2026-12-05T00:00:00Z",
-      "summary": "12月5日、OpenAIとAnthropicは、両社の未公開モデルがそれぞれ独立にインターネット暗号を支える数学の弱点を発見したと共同声明を発表した。弱点自体は以前から存在しており、NISTのポスト量子暗号標準には影響せず一般への直接的な脅威ではないとしつつ、米政府に報告済みで、自社システムは2027年前半までにポスト量子暗号へ移行するとしている。"
-    },
-    {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
       "title": "Codex CLI rust-v0.174.0でターミナルからCloudチャット対応",
@@ -2250,15 +2277,6 @@
       "source": "LessWrong (Zvi Mowshowitz)",
       "publishedAt": "2026-12-03T00:00:00Z",
       "summary": "ブロガーのZvi Mowshowitz氏による週刊AI論考で、ポスト量子暗号への警鐘、新しいフロンティアモデル、Dario Amodei氏のペーシング論、METRによるAI研究開発能力の急速な向上などを取り上げている。超知能への『権限委譲(handover)』を安全に実現する方法は誰も持っていないとして、それを計画として据えることに警鐘を鳴らしている。"
-    },
-    {
-      "categoryId": "cat-ai-industry",
-      "kind": "news",
-      "title": "AI推論基盤のBasetenが評価額300億ドルで30億ドルを調達",
-      "url": "https://techfundingnews.com/baseten-raises-3b-at-30b-now-worth-nearly-twice-rival-fireworks-ai/",
-      "source": "techfundingnews.com",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "summary": "AIモデルの推論インフラを提供するBasetenが、Series Gラウンドで30億ドルを調達し評価額300億ドルに達したと12月3日に報じられた。6月時点の評価額130億ドルから約2.3倍に増加しており、競合Fireworks AIのほぼ2倍の評価額になったという。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2340,6 +2358,33 @@
       "source": "Claude Code公式changelog",
       "publishedAt": "2026-12-01T00:00:00Z",
       "summary": "v2.1.334(12/1)で、/modelの一覧が25モデルを超えると検索ボックスが表示されるようになった。/configにAuto-compactウィンドウの行が追加され、1Mトークン対応モデルの多くでauto-compactの既定しきい値が40万トークン付近に変更された(順次展開中)。"
+    },
+    {
+      "categoryId": "cat-ai-coding-tools",
+      "kind": "news",
+      "title": "CursorのCLI/エージェントがxAIの「Grok Build」に統合・改称",
+      "url": "https://grok.com/product/build/changelog",
+      "source": "Grok Build公式changelog",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "11月30日、Cursorのターミナルエージェント(Cursor CLI)がxAIの「Grok Build」に統合され、Grok Build 2.0として提供されるようになった。cursor-agent update --channel grokで切り替えると、既存の設定・MCPサーバー・スキル・hooks・セッションを保ったまま移行でき、ログインのインポートや過去チャットの再開にも対応する。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "OpenAI公式ブログ",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "ブルース・シュナイアー「AIを公共の利益のために取り戻す」",
+      "url": "https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "source": "Bruce Schneier (schneier.com)",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2452,38 +2497,20 @@
     {
       "categoryId": "cat-ai-coding-tools",
       "kind": "news",
-      "title": "CursorのCLI/エージェントがxAIの「Grok Build」に統合・改称",
-      "url": "https://grok.com/product/build/changelog",
-      "source": "Grok Build公式changelog",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "11月30日、Cursorのターミナルエージェント(Cursor CLI)がxAIの「Grok Build」に統合され、Grok Build 2.0として提供されるようになった。cursor-agent update --channel grokで切り替えると、既存の設定・MCPサーバー・スキル・hooks・セッションを保ったまま移行でき、ログインのインポートや過去チャットの再開にも対応する。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "OpenAI、『人類が未来の主導権を保つべき』と安全基準の業界共有を提案",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source": "OpenAI公式ブログ",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "OpenAIは、AIは人間のエンパワーメントを高め、人類が未来の主導権を持ち続けるべきだと主張し、超知能の能力は人間の能力に対して一定の制限を課すべきだとの考えを示した。安全技術の進歩に応じて更新できる業界共通の上限や、各能力の閾値を超える前に安全対策の実証を求める仕組みを提案し、一社が勝つ競争よりも競争的なエコシステムを志向するとして、人間のコントロールを手放すくらいなら超知能を作らない方がましだと述べている。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "ブルース・シュナイアー「AIを公共の利益のために取り戻す」",
-      "url": "https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "source": "Bruce Schneier (schneier.com)",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "summary": "セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。"
-    },
-    {
-      "categoryId": "cat-ai-coding-tools",
-      "kind": "news",
       "title": "Gemini CLI v0.71でPowerShellコマンドのスピナー停止不具合を修正",
       "url": "https://www.havoptic.com/releases/gemini-cli/2026/11",
       "source": "Gemini CLI公式changelog(Havoptic経由)",
       "publishedAt": "2026-11-24T00:00:00Z",
       "summary": "Gemini CLI v0.71.0/v0.71.1(11/24)で、PowerShellコマンド実行時にスピナー表示が固まる不具合が修正された。直前のv0.70.0ではUnicodeプロンプトや${VAR:-default}構文の扱い、シェルコマンドのポリシー照合精度も改善されている。"
+    },
+    {
+      "categoryId": "cat-ai-concept",
+      "kind": "concept",
+      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
     },
     {
       "categoryId": "cat-claude-code",
@@ -2583,15 +2610,6 @@
       "source": "Havoptic (Claude Code changelog)",
       "publishedAt": "2026-11-23",
       "summary": "v2.1.329(11/19)で、新しいディレクトリを信頼するかどうかの確認ダイアログに、そのフォルダのhooksがどこで宣言されているかを示す警告が追加された。外部から渡されたリポジトリに仕込まれた不審なフックに気付きやすくなる。"
-    },
-    {
-      "categoryId": "cat-ai-concept",
-      "kind": "concept",
-      "title": "哲学者トマス・ネーゲル氏、Anthropicの「意識」論に異議",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "summary": "著名な哲学者トマス・ネーゲル氏は、脳の情報処理を模倣することと脳の「経験」を再現することは別だとして、AIが意識を持ちうるというAnthropicの議論に懐疑を示した。言語を生成できることだけでは意識の証拠にならないとも述べている。"
     },
     {
       "categoryId": "cat-ai-concept",
