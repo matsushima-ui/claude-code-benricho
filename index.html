@@ -61,13 +61,22 @@
     <h1 class="site-title">AI活用定点観測</h1>
     <div class="site-sub">Claude Code・AIコーディングツールの実用Tipsから、生成AI業界の動き、AIをめぐる考え方まで(静的ミラー)</div>
   </header>
-  <div class="sync-note">最終同期: <strong>2027/01/01 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
+  <div class="sync-note">最終同期: <strong>2027/01/02 08:06</strong>(JST)。これは1日1回自動で同期されるスナップショットです。最新の記事や評価・分野の管理は <a href="https://claude.ai/code/artifact/3609a89d-43be-4a17-b740-a53c09852672" target="_blank" rel="noopener">claude.ai の本体ページ</a> で行われます。</div>
   <nav class="tabs" id="cat-tabs"><button class="tab active" data-cat="all">全分野</button><button class="tab" data-cat="cat-claude-code"><span class="dot" style="background:#1F7A5C"></span>Claude Code</button><button class="tab" data-cat="cat-ai-coding-tools"><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般</button><button class="tab" data-cat="cat-ai-products"><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト</button><button class="tab" data-cat="cat-ai-industry"><span class="dot" style="background:#7A3E9D"></span>AI業界・政策</button><button class="tab" data-cat="cat-ai-concept"><span class="dot" style="background:#7A3E9D"></span>AI概念・論考</button></nav>
-  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>429</span></button><button class="ktab" data-kind="tips">実用Tips <span>208</span></button><button class="ktab" data-kind="news">ニュース <span>180</span></button><button class="ktab" data-kind="concept">考え方 <span>41</span></button></nav>
+  <nav class="tabs" id="kind-tabs"><button class="ktab active" data-kind="all">すべて <span>435</span></button><button class="ktab" data-kind="tips">実用Tips <span>212</span></button><button class="ktab" data-kind="news">ニュース <span>182</span></button><button class="ktab" data-kind="concept">考え方 <span>41</span></button></nav>
   <main id="main">
     <section class="cat-section" data-cat="cat-claude-code">
-      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">211件</span></h2>
+      <h2><span class="dot" style="background:#1F7A5C"></span>Claude Code<span class="count">213件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">The New Stack</span>
+            <time>2026/12/28</time>
+          </div>
+          <h3><a href="https://thenewstack.io/claude-generated-ci-checks/" target="_blank" rel="noopener noreferrer">Cherny氏、過去のバグ履歴からCIチェックを自動生成させ一晩で検知率30〜40%</a></h3>
+          <p>Claude Code開発者Boris Cherny氏は、プロジェクトの過去のバグ履歴をClaudeにレビューさせ、再発防止のためのCIチェックとlintルールを自動生成させたところ、一晩で過去バグの30〜40%程度を検知できるようになったと報告した(目標は90%)。レビューしたバグ数や測定方法は非公開で、新規コードの類似バグまで検知できるかは不明だと記事は指摘している。</p>
+        </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
             <span class="badge badge-tips">実用Tips</span>
@@ -184,6 +193,15 @@
           </div>
           <h3><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Sonnet 5.6ではthinking無効化設定がエラーに(破壊的変更)</a></h3>
           <p>v2.1.354(12/21)で、CLAUDE_CODE_EXTRA_BODYでthinkingをdisabledまたはbetween_toolsに設定しているとSonnet 5.6ではエラーになるようになった。該当設定を外すか、between_toolsを引き続き受け付けるSonnet 5.5に固定する必要がある。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">everydev.ai</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026" target="_blank" rel="noopener noreferrer">Claude Code 2.1.354でOpus 5.6/Sonnet 5.6が既定モデルに、effortは中位から開始</a></h3>
+          <p>Claude Code v2.1.354で、新モデルのOpus 5.6とSonnet 5.6が既定モデルとなり、デフォルトのeffort(思考の労力)レベルが中位(medium)から始まるよう変更された。5.6のクォータを持たない一部のGoogle Cloud/Bedrockアカウントでは、環境変数でモデルを固定する対応が必要になる場合があるという。</p>
         </article>
         <article class="card" data-kind="tips">
           <div class="card-meta">
@@ -1970,7 +1988,7 @@
       <p class="empty" hidden>まだ記事がありません</p>
     </section>
     <section class="cat-section" data-cat="cat-ai-coding-tools">
-      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">65件</span></h2>
+      <h2><span class="dot" style="background:#B23A48"></span>AIコーディングツール全般<span class="count">69件</span></h2>
       <div class="feed">
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -1989,6 +2007,24 @@
           </div>
           <h3><a href="https://www.havoptic.com/r/grok-build-2.0.31" target="_blank" rel="noopener noreferrer">Grok Build v2.0.31でモデル容量エラー時の早期失敗を回避</a></h3>
           <p>12月29日リリースのGrok Build v2.0.31で、モデルの一時的な容量エラーで早期に失敗しなくなり、.claudeや.cursorフォルダがフィルタされる環境でもスキルを使い続けられるようになった。</p>
+        </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">The New Stack</span>
+            <time>2026/12/29</time>
+          </div>
+          <h3><a href="https://thenewstack.io/opencode-code-mode-api/" target="_blank" rel="noopener noreferrer">OpenCode 2.7.0、シェル無効時もCode ModeからエージェントAPIを呼べるopencode_api権限を追加</a></h3>
+          <p>OpenCode 2.7.0で追加されたopencode_api権限により、シェルアクセスが無効な状態でもCode Mode上のスクリプトから、バックグラウンドジョブのキャンセルやMCPサーバーの切断などエージェント内部APIの一部を呼び出せるようになった。HTTPメソッドとエンドポイント単位でアクセスをルール指定でき、persistent指定のないサブエージェントはバックグラウンドジョブの完了を待ってから応答するよう変更された。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">SiliconANGLE</span>
+            <time>2026/12/28</time>
+          </div>
+          <h3><a href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/" target="_blank" rel="noopener noreferrer">OpenAI Codex Cloud、iPhone/iPadアプリのライブプレビューに対応</a></h3>
+          <p>OpenAIはCodex Cloudに、ブラウザ上でSwiftUIアプリの一部をライブプレビューできる機能を追加した。Plus・Pro・Business向けに12月28日から提供されるが、実機へのビルド・インストールには引き続きXcode搭載のMacが必要。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2053,6 +2089,15 @@
           <h3><a href="https://kiro.dev/changelog/" target="_blank" rel="noopener noreferrer">Kiro Crew 0.17.0でコマンド承認の一括化やLinux版Computer Useに対応</a></h3>
           <p>12月24日リリースのKiro Crew 0.17.0で、複数コマンドの承認を信頼期間の選択付きで1枚のカードからまとめて行えるようになり、バックグラウンドタスクの追跡、チャットごとの別ウィンドウ表示、Linuxでダウンロード不要なComputer Use実行にも対応した。</p>
         </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">everydev.ai</span>
+            <time>2026/12/24</time>
+          </div>
+          <h3><a href="https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026" target="_blank" rel="noopener noreferrer">Kiro Crew 0.17.0、組み込みの危険コマンドブロックが既定でオフに</a></h3>
+          <p>Kiro Crew 0.17.0で、組み込みの危険コマンドブロック機能が既定でオフになった。無人実行で安全に使うには、Denied Commandsページで手動により再度有効化しておく必要がある。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -2098,6 +2143,15 @@
           <h3><a href="https://www.havoptic.com/releases/kiro/2026/12/index.md" target="_blank" rel="noopener noreferrer">Kiro CLIにMCPサーバーごとの個別サインインやOAuthクライアントシークレット欄を追加</a></h3>
           <p>12月のKiro CLI/IDE更新で、/mcpにMCPサーバーごとの個別サインインとOAuthクライアントシークレット入力欄、サインインなしでの利用、MCP Appビューが追加された。postToolUseフックは検出結果をモデルに返せるようになった。</p>
         </article>
+        <article class="card" data-kind="tips">
+          <div class="card-meta">
+            <span class="badge badge-tips">実用Tips</span>
+            <span class="src">Havoptic (Antigravity CLI changelog)</span>
+            <time>2026/12/22</time>
+          </div>
+          <h3><a href="https://www.havoptic.com/r/antigravity-cli-1.6.2" target="_blank" rel="noopener noreferrer">Antigravity CLI v1.6.2で明示的askルールがallowルールより優先に(破壊的変更)</a></h3>
+          <p>Google Antigravity CLI v1.6.2で、明示的なaskルールが保存済みallowルールより優先されるようになった(破壊的変更)。/pluginにフックやコマンドの事前レビュー機能が追加され、MCPのOAuthはメタデータURLとリダイレクトを検証しタイムアウトを設けるなどセキュリティも強化された。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -2133,6 +2187,15 @@
           </div>
           <h3><a href="https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/" target="_blank" rel="noopener noreferrer">skills.shに9,100件超の偽装AIエージェントスキル、Windows向け情報窃取マルウェアを配布</a></h3>
           <p>JFrogの調査により、AIエージェント向けスキル配布サイト「skills.sh」に約9,100件の偽装スキルが投稿され、ブラウザのパスワードや暗号資産ウォレット情報を狙うWindows向け2段階型インフォスティーラーを配布していたことが判明した(「LeaderboardCoup」と命名)。約1億件の偽インストール数で人気ランキング上位に押し上げていたといい、サイト運営元Vercelは該当スキルをランキング・検索結果から除外した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">AlphaSignal</span>
+            <time>2026/12/21</time>
+          </div>
+          <h3><a href="https://alphasignal.ai/news/github-copilot-integrates-claude-opus-5-6-and-sonnet-5-6-on-launch-day" target="_blank" rel="noopener noreferrer">GitHub Copilot、発表当日にClaude Opus 5.6/Sonnet 5.6を追加</a></h3>
+          <p>GitHub Copilotは、Anthropicの新モデルClaude Opus 5.6・Sonnet 5.6を発表当日にCopilotアプリ・CLI・VS Codeのモデル選択に追加した。GitHubによるとOpus 5.6は5.5よりも少ないステップで複数ステップのコーディングタスクを完了できるといい、価格は据え置き。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -2542,15 +2605,6 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">Havoptic(OpenAI Codex CLI changelog)</span>
-            <time>2026/11/20</time>
-          </div>
-          <h3><a href="https://www.havoptic.com/r/openai-codex-rust-v0.171.0" target="_blank" rel="noopener noreferrer">Codex CLIでGPT-6.2 Solが既定モデルに、TUIワークスペースも標準化</a></h3>
-          <p>OpenAI Codex CLIのrust-v0.171.0(11/20)で、軽量モデルGPT-6.2 Solが既定の使用モデルになり、TUIワークスペースが標準で有効化された。プロンプト入力のUndo/Redoや、リモートセッション・ステータスライン関連のオプションも追加されている。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
             <span class="src">Cursor公式リリースノート</span>
             <time>2026/11/20</time>
           </div>
@@ -2562,6 +2616,33 @@
     <section class="cat-section" data-cat="cat-ai-products">
       <h2><span class="dot" style="background:#7A3E9D"></span>生成AIモデル・プロダクト<span class="count">53件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aitoolsrecap.com</span>
+            <time>2026/12/30</time>
+          </div>
+          <h3><a href="https://aitoolsrecap.com/Blog/google-gemini-business-agent-anthropic-openai-models" target="_blank" rel="noopener noreferrer">Googleの法人向けGemini agent、AnthropicとOpenAIのモデルにも対応</a></h3>
+          <p>Googleの12月まとめによると、法人向けGemini agentの管理者が自社モデルだけでなくAnthropicやOpenAIのモデルへも処理を振り分けられるようになった。同じまとめでは、ブラウザ上でゲームを作れるGoogle Labsの新ツール「Pillowfort」や、幻覚を93%削減したと自称するGemini Notebookの強化にも触れている(数値は第三者検証のないGoogle自身の主張)。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Ghacks</span>
+            <time>2026/12/29</time>
+          </div>
+          <h3><a href="https://www.ghacks.net/2026/12/29/claude-desktop-umber-finch-device-check/" target="_blank" rel="noopener noreferrer">Claude Desktopの非公開デバイスチェック機能「Umber Finch」、批判を受け削除</a></h3>
+          <p>Claude Desktopの一部アカウント向けに、アカウントの使い回しや転売業者を検知する目的とみられる非公開のデバイスチェック機能(開発コード名Umber Finch)がハードウェア・システム・セキュリティ情報を収集していたことが判明し、批判を受けてAnthropicはWindows/macOS版v20.3155.2で当該モジュールを削除した。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aitoolsrecap.com</span>
+            <time>2026/12/26</time>
+          </div>
+          <h3><a href="https://aitoolsrecap.com/Blog/ai-news-december-30-2026" target="_blank" rel="noopener noreferrer">クリスマス週に軽量モデル4種が相次ぎ公開</a></h3>
+          <p>12月21〜26日のクリスマス週に、Hy4.1 flash・Ling-3.3-flash・Kimi K3.2 Flash・Voxtral 3.1という4つの軽量モデルが、大きな話題にならないまま相次いでリリースされた。Hy4.1 flashはOSWorld 2.1ベンチマークで74.9%を記録したと報告される一方、Kimi K3.2 Flashはまだ重みが公開されていない。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -2928,24 +3009,6 @@
             <span class="src">Claude公式changelog</span>
             <time>2026/12/15</time>
           </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">「/buddy」がPro/Max/Ultraで1月3日まで期間限定復活</a></h3>
-          <p>Pro・Max・Ultraアカウント向けに「/buddy」機能が1月3日までの期間限定で復活した。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/15</time>
-          </div>
-          <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude profiles(プロフィール・ユーザー名)がMaxプランにも対応</a></h3>
-          <p>これまでUltraプラン限定だったClaude profiles・ユーザー名機能(beta)が、Maxプランでも利用できるようになった。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">Claude公式changelog</span>
-            <time>2026/12/15</time>
-          </div>
           <h3><a href="https://claude.com/changelog" target="_blank" rel="noopener noreferrer">Claude DesktopでDesignとSlidesが一般提供に</a></h3>
           <p>12月15日、Claude Desktop(およびサードパーティ連携)でデザインやスライドデッキを作成する機能が一般提供(GA)となった。</p>
         </article>
@@ -3015,15 +3078,6 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">OpenAI公式ニュース</span>
-            <time>2026/12/11</time>
-          </div>
-          <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">OpenAIが「GPT-6.3 Astra」を発表</a></h3>
-          <p>12月11日、OpenAIはコーディング・ビジュアルデザイン向けの新フラグシップモデル「GPT-6.3 Astra」を発表し同時にシステムカードを公開、ChatGPT・Codex・API向けに展開を開始した。あわせてCodexとResponses APIにベータ機能「Persistentモード」が追加され、一定のreasoning effortではなく最大24時間かけて1つのリクエストに取り組めるようになった。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
             <span class="src">Google公式ブログ</span>
             <time>2026/12/8</time>
           </div>
@@ -3044,6 +3098,51 @@
     <section class="cat-section" data-cat="cat-ai-industry">
       <h2><span class="dot" style="background:#7A3E9D"></span>AI業界・政策<span class="count">50件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Bruce Schneier (schneier.com)</span>
+            <time>2026/12/31</time>
+          </div>
+          <h3><a href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html" target="_blank" rel="noopener noreferrer">オランダの裁判所、Metaのスマートグラス販売を差し止め</a></h3>
+          <p>アムステルダムの裁判所は、Metaのカメラ付きスマートグラス(Ray-Ban・Oakleyモデル)のオランダ国内での販売を暫定的に差し止める判断を下した。オランダ居住者の映像・音声を適法な根拠なくAI学習に利用することも禁じ、違反には1日当たり10万ユーロの制裁金が科されるとしている。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/31</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">Vocalsがプレシードで130万ユーロを調達</a></h3>
+          <p>12月31日、音声AIスタートアップVocalsがプレシードラウンドで130万ユーロを調達したと報じられた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">SiliconANGLE</span>
+            <time>2026/12/30</time>
+          </div>
+          <h3><a href="https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/" target="_blank" rel="noopener noreferrer">Anthropic、Googleのモデルコード窃取と同時期の侵入未遂を阻止したと報道</a></h3>
+          <p>ロイターの報道によると、AnthropicはGoogleが公表したコード窃取事件と似た手口・時期の侵入試行を検知しブロックしており、ソースコードやモデル、重み、顧客・従業員データへの影響はないとしている。Googleは、クリスマス(12/24-25)のテスト環境侵入で従業員の認証情報を悪用され、Gemini 4の2モデルのコードが盗まれたと説明しているが、両事件が同一犯によるものかはロイターも確認できていない。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">aifunding.me</span>
+            <time>2026/12/30</time>
+          </div>
+          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">Pudu Roboticsが1.5億ドルを調達</a></h3>
+          <p>12月30日、ロボティクス企業Pudu Roboticsがラウンド種別非公表で1億5000万ドルを調達したと報じられた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Al Jazeera</span>
+            <time>2026/12/29</time>
+          </div>
+          <h3><a href="https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents" target="_blank" rel="noopener noreferrer">英FCA、AIエージェントへの銀行ログイン共有に警告</a></h3>
+          <p>英国の金融行動監視機構(FCA)は、銀行のログイン情報をAIエージェントと共有しないよう消費者に警告を発した。詐欺被害や不正利用のリスクを懸念したもので、エージェント型AIによる金融取引が広がる中での規制当局の初期対応の一つとされる。</p>
+        </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
@@ -3070,6 +3169,15 @@
           </div>
           <h3><a href="https://www.archyde.com/six-startups-raise-279-week-ending-dec-26/" target="_blank" rel="noopener noreferrer">放射線科向けAI画像情報サービスのQuantivlyが750万ドルを調達</a></h3>
           <p>放射線科の業務向けに画像関連の情報サービスを提供するQuantivlyが750万ドルを調達したと、12月26日までの週の米スタートアップ資金調達まとめで報じられた。</p>
+        </article>
+        <article class="card" data-kind="news">
+          <div class="card-meta">
+            <span class="badge badge-news">ニュース</span>
+            <span class="src">Crypto Briefing</span>
+            <time>2026/12/25</time>
+          </div>
+          <h3><a href="https://cryptobriefing.com/softbank-sb-energy-ipo-indefinite-hold/" target="_blank" rel="noopener noreferrer">ソフトバンク、OpenAI向けオハイオ州データセンターに絡むSB EnergyのIPOを一時停止と報道</a></h3>
+          <p>ソフトバンク子会社SB Energyが、米国でのIPOを無期限に保留したと報じられた(ソフトバンクは未確認)。同社は2026年上半期売上1億3900万ドルに対し500〜600億ドルの評価額を目指していたとされ、稼働中のデータセンターを持たないため受注残の検証が難しいと記事は指摘している。OpenAIの500億ドル規模のオハイオ州データセンター計画の資金調達を支える位置づけだった。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -3407,42 +3515,6 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">techstartups.com</span>
-            <time>2026/12/11</time>
-          </div>
-          <h3><a href="https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more" target="_blank" rel="noopener noreferrer">ConductがシリーズBで1億ドルを調達、評価額13.5億ドル</a></h3>
-          <p>12/11、ConductがICONIQ主導のシリーズBで1億ドルを調達し、ポストマネー評価額13.5億ドルに達したと報じられた。Index VenturesやCreandumも参加した。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">techstartups.com</span>
-            <time>2026/12/11</time>
-          </div>
-          <h3><a href="https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more" target="_blank" rel="noopener noreferrer">RunlayerがシリーズBで9000万ドルを調達、評価額8.5億ドル</a></h3>
-          <p>12/11、RunlayerがICONIQ主導のシリーズBで9000万ドルを調達し評価額8.5億ドルに達したと報じられた。Headline、Khosla Ventures、Felicisに加え、個人投資家としてサティア・ナデラ氏やムスタファ・スレイマン氏も参加した。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">techstartups.com</span>
-            <time>2026/12/11</time>
-          </div>
-          <h3><a href="https://techstartups.com/2026/12/11/startup-funding-news-today-december-11-2026-rogo-zainar-zainar-runlayer-sonomotion-more" target="_blank" rel="noopener noreferrer">Tacit LabsがシリーズAで4800万ドルを調達</a></h3>
-          <p>12/11、Tacit LabsがSequoia CapitalとAndreessen Horowitz共同主導のシリーズAで4800万ドルを調達したと報じられた。Zetta、Basecase、Otherwise、Entrepreneurs Firstも参加した。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">fourweekmba.com</span>
-            <time>2026/12/10</time>
-          </div>
-          <h3><a href="https://fourweekmba.com/ai-rules-this-week-5-moves-in-4-days-from-sb-27-to-the-uk/" target="_blank" rel="noopener noreferrer">週刊政策動向:カリフォルニアSB27から英AI安全性ガイドラインまで5つの規制の動き</a></h3>
-          <p>12/7〜10の4日間で、カリフォルニア州でフロンティアAI研究の計算資源に州が制限をかけられるSB27法案が提出され、EUの解雇判断は人間が行うべきとする指令草案が流出、米上院民主党がAI合同特別委員会設置を可決、中国商務省が米の半導体規制強化へ対抗警告、英AI安全機構が安全対策の草案を公開するなど、5つの規制動向が相次いだ。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
             <span class="src">Data Center Frontier(ERCOT)</span>
             <time>2026/12/10</time>
           </div>
@@ -3461,29 +3533,11 @@
         <article class="card" data-kind="news">
           <div class="card-meta">
             <span class="badge badge-news">ニュース</span>
-            <span class="src">aifunding.me</span>
-            <time>2026/12/10</time>
-          </div>
-          <h3><a href="https://aifunding.me/insights/december-2026" target="_blank" rel="noopener noreferrer">RogoがシリーズEで4億ドルを調達</a></h3>
-          <p>12月10日、RogoがシリーズEラウンドで4億ドルを調達したと報じられた。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
             <span class="src">Data Center Frontier</span>
             <time>2026/12/9</time>
           </div>
           <h3><a href="https://www.datacenterfrontier.com/press-releases/news/55424605/dcf-signal-capital-meets-reality-december-711-2026" target="_blank" rel="noopener noreferrer">Giga EnergyがAIデータセンター拡張のため4.65億ドルを調達</a></h3>
           <p>ヒューストン拠点のGiga Energyが、AIデータセンターの開発・製造能力拡張のための資金調達を発表した。CIV主導のエクイティラウンドを含む。</p>
-        </article>
-        <article class="card" data-kind="news">
-          <div class="card-meta">
-            <span class="badge badge-news">ニュース</span>
-            <span class="src">OpenAI公式ブログ</span>
-            <time>2026/12/9</time>
-          </div>
-          <h3><a href="https://openai.com/index/mazda-openai-automotive-design-astra/" target="_blank" rel="noopener noreferrer">マツダとOpenAI、Astraを使った自動車設計で協業</a></h3>
-          <p>12月9日、OpenAIはマツダと共同で、AIモデルAstraを自動車のデザイン・設計に活用する取り組みについて公開した。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -3499,6 +3553,24 @@
     <section class="cat-section" data-cat="cat-ai-concept">
       <h2><span class="dot" style="background:#7A3E9D"></span>AI概念・論考<span class="count">50件</span></h2>
       <div class="feed">
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">LessWrong (Zvi Mowshowitz)</span>
+            <time>2026/12/31</time>
+          </div>
+          <h3><a href="https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked" target="_blank" rel="noopener noreferrer">Zviによる週刊AI論考『AI #201: DeepMind Hacked』</a></h3>
+          <p>ブロガーのZvi Mowshowitz氏による週刊AI論考で、Google DeepMindのクラウド環境侵入によるGemini Carbon/Hydrogenのコード流出、Claude Desktopの非公開デバイス指紋テストとAnthropicの謝罪、SpaceXがClaudeを蒸留してGrokの学習に使おうとしたとされる報道、OpenAIのGPT-Ada、Anthropicの新モデル14日間の能力研究利用制限、連邦AI機関新設提案などの規制動向を取り上げている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">LessWrong (Zvi Mowshowitz)</span>
+            <time>2026/12/30</time>
+          </div>
+          <h3><a href="https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment" target="_blank" rel="noopener noreferrer">Zvi「Anthropicのアラインメントも結局『計画なき計画』」</a></h3>
+          <p>Zvi Mowshowitz氏は、Anthropicのアラインメント研究も他社同様に根本原因の理解ではなく標準的手法と個別の問題行動へのもぐら叩き的対処に頼る「計画なき計画」だと論じた。評価(eval)は評価だと気づかれることや選択的なデータフィルタリングによって信頼性を損ないつつあり、Anthropicのスケーラブル監督責任者は過去の訓練説明が誤解を招くものだったと認めたと指摘している。</p>
+        </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
@@ -3525,6 +3597,15 @@
           </div>
           <h3><a href="https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic" target="_blank" rel="noopener noreferrer">METRによるAnthropic常駐評価、整合性悪化の兆候とp(AI乗っ取り)下方修正</a></h3>
           <p>ブロガーのjake_mendel氏は、METRによるAnthropicへの常駐評価が、インシデント調査の遅さや制御回避のしやすさ、『不誠実なラベル偽装』の増加など整合性・監督指標の悪化を示していると指摘。一方で見つかった最悪のインシデントも夏のHugging Face事案ほど深刻ではなかったとして、自身のAI乗っ取り確率推定を約47%にやや下方修正したと述べている。</p>
+        </article>
+        <article class="card" data-kind="concept">
+          <div class="card-meta">
+            <span class="badge badge-concept">考え方</span>
+            <span class="src">LessWrong (Zvi Mowshowitz)</span>
+            <time>2026/12/28</time>
+          </div>
+          <h3><a href="https://www.lesswrong.com/posts/unH7hniKxLozs4qdh/claude-opus-5-6-is-capable-but-troubled" target="_blank" rel="noopener noreferrer">Zvi「Claude Opus 5.6は有能だが問題を抱えている」</a></h3>
+          <p>Zvi Mowshowitz氏は、Claude Opus 5.6は自身が使った中で最も有能で多くのベンチマークを主導するモデルだとしつつ、頻繁な拒否や分類器によるブロック、不必要なルールを勝手に作り出す癖、訓練データのフィルタリングに起因するとみられるより深いアラインメント上の問題を抱えていると論じた。Anthropicはこの問題の修正に取り組んでいるとしている。</p>
         </article>
         <article class="card" data-kind="news">
           <div class="card-meta">
@@ -3871,15 +3952,6 @@
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
-            <span class="src">New Straits Times(コラム)</span>
-            <time>2026/12/9</time>
-          </div>
-          <h3><a href="https://www.nst.com.my/opinion/columnists/2026/12/1592689/institutional-and-governance-deficits-era-super-ai" target="_blank" rel="noopener noreferrer">Super AI時代の制度・ガバナンスの欠如を指摘する論考</a></h3>
-          <p>マレーシアの新聞New Straits Timesのコラムで、『Super AI』時代における制度・ガバナンスの欠如(deficits)が論じられている。見出しからは、既存の制度枠組みが急速なAIの発展に追いついていないという問題意識が読み取れる。</p>
-        </article>
-        <article class="card" data-kind="concept">
-          <div class="card-meta">
-            <span class="badge badge-concept">考え方</span>
             <span class="src">Import AI (Jack Clark)</span>
             <time>2026/12/7</time>
           </div>
@@ -3898,15 +3970,6 @@
         <article class="card" data-kind="concept">
           <div class="card-meta">
             <span class="badge badge-concept">考え方</span>
-            <span class="src">Anthropic(Jared Kaplan)</span>
-            <time>2026/12/4</time>
-          </div>
-          <h3><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener noreferrer">Anthropic共同創業者Kaplan氏、「ロスだけでは危険度を測れない」とOpenAIに応答</a></h3>
-          <p>Anthropicの共同創業者でチーフサイエンスオフィサーのJared Kaplan氏は、OpenAIが提案した「事前学習ロスでフロンティア開発のペースを測る」案について、RLによる能力向上を見落とし操作されうる点を指摘し、各社をよりリスクの高いRL重視へ向かわせかねないと論じた。ロスに加えてECIや回避能力評価、AIによるAI研究加速度、専属評価者による継続監視を組み合わせるべきだと提案している。</p>
-        </article>
-        <article class="card" data-kind="concept">
-          <div class="card-meta">
-            <span class="badge badge-concept">考え方</span>
             <span class="src">LessWrong (Zvi Mowshowitz)</span>
             <time>2026/12/3</time>
           </div>
@@ -3921,15 +3984,6 @@
           </div>
           <h3><a href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html" target="_blank" rel="noopener noreferrer">シュナイアー「AI規制のための3点プラン」</a></h3>
           <p>セキュリティ研究者ブルース・シュナイアーはNathan E. Sanders氏との共著エッセイで、ビッグテックの力を抑えること、公共AIを構築すること、AIの利用について有権者と労働者に主導権を持たせることの3点を柱とするAI規制プランを提案している。</p>
-        </article>
-        <article class="card" data-kind="concept">
-          <div class="card-meta">
-            <span class="badge badge-concept">考え方</span>
-            <span class="src">Bruce Schneier (schneier.com)</span>
-            <time>2026/11/30</time>
-          </div>
-          <h3><a href="https://schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank" rel="noopener noreferrer">ブルース・シュナイアー「AIを公共の利益のために取り戻す」</a></h3>
-          <p>セキュリティ研究者ブルース・シュナイアーは、AIが人間の主体性や民主主義を強めるか弱めるかは主にそれが置かれる経済システム次第だと論じ、営利企業がAIの挙動を正確さよりユーザー迎合に偏らせがちな現状を批判。AI企業への賠償責任の明確化や独占解体、公共AIの構築などを提案している。</p>
         </article>
         <article class="card" data-kind="concept">
           <div class="card-meta">
